@@ -38,7 +38,8 @@ main{padding:24px max(5vw,16px) 56px;display:grid;gap:48px;max-width:1240px;marg
 .name{font:900 20.52cqi/1 "Noto Serif TC",serif;letter-spacing:.12em;padding-left:.12em;margin-top:4%}
 .noimg{justify-content:center}.noimg .name{margin-top:0}.noimg .alias{margin-top:6cqi}
 .alias{margin-top:2.74cqi;font-size:3.76cqi;line-height:1.5;text-align:center;color:var(--cmute)}.alias b{color:var(--red);font-weight:500}
-.back{padding:7% 7.5% 5%;font-family:"Noto Serif TC",serif}
+.tox-mark{position:absolute;top:4.5%;right:calc(6% + 12.5cqi);width:10.26cqi;height:10.26cqi;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:900 5.7cqi/1 "Noto Serif TC",serif}
+.back{display:flex;flex-direction:column;padding:7% 7.5% 5%;font-family:"Noto Serif TC",serif}
 .src{display:flex;align-items:baseline;gap:2.28cqi;margin:0 0 1.6cqi;font:600 3.76cqi/1.4 "Noto Sans TC",sans-serif;color:var(--red)}
 .src span{color:var(--cmute);font-weight:400;font-size:3.42cqi}
 .full{margin-left:auto;color:var(--red);font-weight:500;font-size:3.42cqi;white-space:nowrap;text-underline-offset:.2em;position:relative}
@@ -50,10 +51,15 @@ main{padding:24px max(5vw,16px) 56px;display:grid;gap:48px;max-width:1240px;marg
 dl{margin:0;display:grid;grid-template-columns:4.2em 1fr;gap:1.14cqi 2.74cqi;font-size:3.53cqi;line-height:1.5}
 dt{font:500 3.31cqi/1.6 "Noto Sans TC",sans-serif;color:var(--cmute);border-top:1px solid var(--line);padding-top:1.14cqi}
 dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
+.warn{margin-top:auto;display:flex;align-items:center;gap:2.4cqi;border:.3cqi solid var(--w);border-radius:1.6cqi;padding:1.6cqi 2.2cqi;font-family:"Noto Sans TC",sans-serif}
+.warn b{flex:none;width:8cqi;height:8cqi;border-radius:50%;background:var(--w);color:#fff;display:grid;place-items:center;font:900 4.6cqi/1 "Noto Serif TC",serif}
+.warn p{margin:0;font-size:3.42cqi;line-height:1.45}.warn small{display:block;font-size:2.85cqi;color:var(--w)}
+.tox{--w:var(--red)}.care{--w:#75603f}
 @page{size:105mm 148mm;margin:0}
 @media print{
  :root{color-scheme:light} body{background:#fff} header,.totop,.full{display:none}
  main{display:block;padding:0;max-width:none} .pair{display:block}
+ .tox-mark,.warn b{print-color-adjust:exact;-webkit-print-color-adjust:exact}
  .card{width:105mm;height:148mm;aspect-ratio:auto;border-radius:0;box-shadow:none;break-after:page;overflow:hidden}
 }
 </style>
@@ -62,7 +68,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 <header id="top">
  <a class="home" href="https://kwhou.github.io/tcm-study/">← 中醫學習首頁</a>
  <h1>中藥卡片</h1>
- <p>共 338 張，依清．汪昂《本草備要》的分部與條目順序排列。正面為藥名與插畫，背面為明．龔廷賢《萬病回春》或《壽世保元》的藥性歌訣，與《本草備要》摘錄；兩書沒有歌訣的 32 味，用後人增補入〈藥性歌括〉的歌訣，背面標明「後人增補，非龔廷賢原作」。列印時每面一頁（A6），依正、背面順序雙面列印。</p>
+ <p>共 338 張，依清．汪昂《本草備要》的分部與條目順序排列。正面為藥名與插畫，背面為明．龔廷賢《萬病回春》或《壽世保元》的藥性歌訣，與《本草備要》摘錄；兩書沒有歌訣的 32 味，用後人增補入〈藥性歌括〉的歌訣，背面標明「後人增補，非龔廷賢原作」。部分卡片背面下方有現代用藥提醒，非古籍原文；未標示者不表示沒有風險。列印時每面一頁（A6），依正、背面順序雙面列印。</p>
  <h2>草部 <span>170 張</span></h2>
  <nav aria-label="草部"><a href="#黃耆">黃耆</a><a href="#甘草">甘草</a><a href="#人參">人參</a><a href="#沙參">沙參</a><a href="#丹參">丹參</a><a href="#玄參">玄參</a><a href="#白朮">白朮</a><a href="#蒼朮">蒼朮</a><a href="#玉竹">玉竹</a><a href="#黃精">黃精</a><a href="#狗脊">狗脊</a><a href="#石斛">石斛</a><a href="#遠志">遠志</a><a href="#石菖蒲">石菖蒲</a><a href="#牛膝">牛膝</a><a href="#菊花">菊花</a><a href="#五味子">五味子</a><a href="#天門冬">天門冬</a><a href="#麥門冬">麥門冬</a><a href="#款冬花">款冬花</a><a href="#紫菀">紫菀</a><a href="#旋覆花">旋覆花</a><a href="#百部">百部</a><a href="#桔梗">桔梗</a><a href="#馬兜鈴">馬兜鈴</a><a href="#白前">白前</a><a href="#白芨">白芨</a><a href="#半夏">半夏</a><a href="#天南星">天南星</a><a href="#貝母">貝母</a><a href="#瓜蔞仁">瓜蔞仁</a><a href="#天花粉">天花粉</a><a href="#夏枯草">夏枯草</a><a href="#海藻">海藻</a><a href="#昆布">昆布</a><a href="#獨活">獨活</a><a href="#羌活">羌活</a><a href="#防風">防風</a><a href="#藁本">藁本</a><a href="#葛根">葛根</a><a href="#升麻">升麻</a><a href="#白芷">白芷</a><a href="#細辛">細辛</a><a href="#柴胡">柴胡</a><a href="#前胡">前胡</a><a href="#麻黃">麻黃</a><a href="#荊芥">荊芥</a><a href="#連翹">連翹</a><a href="#紫蘇">紫蘇</a><a href="#蘇子">蘇子</a><a href="#薄荷">薄荷</a><a href="#木賊">木賊</a><a href="#浮萍">浮萍</a><a href="#蒼耳子">蒼耳子</a><a href="#天麻">天麻</a><a href="#秦艽">秦艽</a><a href="#豨薟草">豨薟草</a><a href="#威靈仙">威靈仙</a><a href="#鉤藤">鉤藤</a><a href="#當歸">當歸</a><a href="#川芎">川芎</a><a href="#白芍">白芍</a><a href="#赤芍">赤芍</a><a href="#生地">生地</a><a href="#熟地">熟地</a><a href="#何首烏">何首烏</a><a href="#牡丹皮">牡丹皮</a><a href="#續斷">續斷</a><a href="#骨碎補">骨碎補</a><a href="#益母草">益母草</a><a href="#澤蘭">澤蘭</a><a href="#白薇">白薇</a><a href="#艾葉">艾葉</a><a href="#延胡索">延胡索</a><a href="#紅花">紅花</a><a href="#茜草">茜草</a><a href="#紫草">紫草</a><a href="#凌霄花">凌霄花</a><a href="#大小薊">大小薊</a><a href="#三七">三七</a><a href="#地榆">地榆</a><a href="#蒲黃">蒲黃</a><a href="#卷柏">卷柏</a><a href="#鬱金">鬱金</a><a href="#薑黃">薑黃</a><a href="#莪朮">莪朮</a><a href="#三稜">三稜</a><a href="#白茅根">白茅根</a><a href="#蘆根">蘆根</a><a href="#大黃">大黃</a><a href="#黃芩">黃芩</a><a href="#黃連">黃連</a><a href="#胡黃連">胡黃連</a><a href="#苦參">苦參</a><a href="#知母">知母</a><a href="#龍膽草">龍膽草</a><a href="#青黛">青黛</a><a href="#大青">大青</a><a href="#牽牛子">牽牛子</a><a href="#防己">防己</a><a href="#葶藶子">葶藶子</a><a href="#甘遂">甘遂</a><a href="#大戟">大戟</a><a href="#商陸">商陸</a><a href="#芫花">芫花</a><a href="#常山">常山</a><a href="#木通">木通</a><a href="#通草">通草</a><a href="#澤瀉">澤瀉</a><a href="#車前子">車前子</a><a href="#燈心草">燈心草</a><a href="#瞿麥">瞿麥</a><a href="#萹蓄">萹蓄</a><a href="#地膚子">地膚子</a><a href="#石韋">石韋</a><a href="#海金沙">海金沙</a><a href="#茵陳">茵陳</a><a href="#香薷">香薷</a><a href="#青蒿">青蒿</a><a href="#附子">附子</a><a href="#川烏">川烏</a><a href="#白附子">白附子</a><a href="#補骨脂">補骨脂</a><a href="#肉蓯蓉">肉蓯蓉</a><a href="#鎖陽">鎖陽</a><a href="#巴戟天">巴戟天</a><a href="#胡蘆巴">胡蘆巴</a><a href="#仙茅">仙茅</a><a href="#淫羊藿">淫羊藿</a><a href="#蛇床子">蛇床子</a><a href="#菟絲子">菟絲子</a><a href="#覆盆子">覆盆子</a><a href="#蒺藜">蒺藜</a><a href="#使君子">使君子</a><a href="#益智仁">益智仁</a><a href="#砂仁">砂仁</a><a href="#白豆蔻">白豆蔻</a><a href="#肉豆蔻">肉豆蔻</a><a href="#草豆蔻">草豆蔻</a><a href="#草果">草果</a><a href="#香附">香附</a><a href="#木香">木香</a><a href="#藿香">藿香</a><a href="#小茴香">小茴香</a><a href="#大茴香">大茴香</a><a href="#甘松">甘松</a><a href="#高良薑">高良薑</a><a href="#蓽茇">蓽茇</a><a href="#金銀花">金銀花</a><a href="#蒲公英">蒲公英</a><a href="#紫花地丁">紫花地丁</a><a href="#山豆根">山豆根</a><a href="#牛蒡子">牛蒡子</a><a href="#漏蘆">漏蘆</a><a href="#貫眾">貫眾</a><a href="#射干">射干</a><a href="#白頭翁">白頭翁</a><a href="#王不留行">王不留行</a><a href="#冬葵子">冬葵子</a><a href="#白鮮皮">白鮮皮</a><a href="#萆薢">萆薢</a><a href="#土茯苓">土茯苓</a><a href="#白蘞">白蘞</a><a href="#旱蓮草">旱蓮草</a><a href="#劉寄奴">劉寄奴</a><a href="#穀精草">穀精草</a><a href="#青葙子">青葙子</a><a href="#決明子">決明子</a><a href="#馬勃">馬勃</a><a href="#木鱉子">木鱉子</a></nav>
  <h2>木部 <span>62 張</span></h2>
@@ -218,6 +224,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>甘草甘溫，調和諸藥，<br>炙則溫中，生則瀉火。</p><small>（解百藥毒，反甘遂、海藻、大戟、芫花。梢，去尿管澀痛；節，消癰、疽、厥、腫；子，除胸熱；身，生炙隨用。）</small></div>
   <h3 class="src">本草備要 <span>草部・甘草</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#甘草">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>有補有瀉，能表能里，可升可降</dd><dt>性味</dt><dd>味甘。生用氣平，補脾胃不足而瀉心火……炙用氣溫，補三焦元氣而散表寒。</dd><dt>功用</dt><dd>能協和諸藥，使之不爭。生肌止痛……通行十二經，解百藥毒……故有國老之稱。</dd><dt>禁忌</dt><dd>中滿證忌之</dd><dt>炮製</dt><dd>補中炙用，瀉火生用，達莖中……用梢</dd><dt>選品</dt><dd>大而結者良。</dd><dt>配伍</dt><dd>白朮、苦參、乾漆為使。惡遠志。反大戟、芫花、甘遂、海藻。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>大量或長期服用，可能造成低血鉀、水腫、血壓升高。</p></aside>
  </section>
 </article>
 <article class="pair" id="人參">
@@ -1045,6 +1052,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>牛膝味苦，除濕痹痿，<br>腰膝痠痛，益陰補髓。</p><small>（去蘆，酒洗用。）</small></div>
   <h3 class="src">本草備要 <span>草部・牛膝</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#牛膝">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>補肝腎，瀉惡血</dd><dt>性味</dt><dd>苦酸而平。足厥陰、少陰經藥（肝腎），能引諸藥下行。</dd><dt>功用</dt><dd>酒蒸則甘酸而溫，益肝腎，強筋骨……生用，則散惡血，破癥結</dd><dt>主治</dt><dd>治腰膝骨痛，足痿筋攣……淋痛尿血……經閉產難</dd><dt>禁忌</dt><dd>誤用墮胎……夢遺失精及脾虛下陷，因而腿膝腫痛者禁用。</dd><dt>選品</dt><dd>出西川及懷慶府，長大肥潤者良。</dd><dt>配伍</dt><dd>惡龜甲。畏白前。忌羊肉。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能活血下行，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="菊花">
@@ -1421,7 +1429,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 </article>
 <article class="pair" id="百部">
  <section class="card front">
-  <div class="no">草部 第 23 條</div><div class="seal">草<br>部</div>
+  <div class="no">草部 第 23 條</div><div class="seal">草<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="百部插畫：蔓生莖、葉四枚輪生且具弧形平行脈、淡綠色四瓣花梗貼生於葉中脈的植株；旁邊是數條紡錘形黃棕色塊根，表面有不規則深縱皺紋，並附縱切片">
 <defs>
 <g id="c23-lf"><path d="M0 -0C1.5 -0.6 7.2 -2.3 9.2 -3.4C11.3 -4.6 11.4 -5.7 12.2 -6.9C12.9 -8 13.2 -9.1 13.6 -10.3C13.9 -11.4 14 -12.6 14 -13.7C14.1 -14.9 14 -16 13.9 -17.1C13.7 -18.3 13.5 -19.4 13.2 -20.6C13 -21.7 12.6 -22.9 12.2 -24C11.8 -25.1 11.4 -26.3 10.9 -27.4C10.5 -28.6 10 -29.7 9.5 -30.9C8.9 -32 8.4 -33.1 7.8 -34.3C7.3 -35.4 6.7 -36.6 6.1 -37.7C5.5 -38.9 4.9 -40 4.2 -41.1C3.6 -42.3 3 -43.4 2.3 -44.6C1.6 -45.7 0.4 -47.4 0 -48C-0.4 -47.4 -1.6 -45.7 -2.3 -44.6C-3 -43.4 -3.6 -42.3 -4.2 -41.1C-4.9 -40 -5.5 -38.9 -6.1 -37.7C-6.7 -36.6 -7.3 -35.4 -7.8 -34.3C-8.4 -33.1 -8.9 -32 -9.5 -30.9C-10 -29.7 -10.5 -28.6 -10.9 -27.4C-11.4 -26.3 -11.8 -25.1 -12.2 -24C-12.6 -22.9 -13 -21.7 -13.2 -20.6C-13.5 -19.4 -13.7 -18.3 -13.9 -17.1C-14 -16 -14.1 -14.9 -14 -13.7C-14 -12.6 -13.9 -11.4 -13.6 -10.3C-13.2 -9.1 -12.9 -8 -12.2 -6.9C-11.4 -5.7 -11.3 -4.6 -9.2 -3.4C-7.2 -2.3 -1.5 -0.6 0 -0Z" fill="#6f8f4e" stroke="#4c6a34" stroke-width=".7" stroke-linejoin="round"/><path d="M0 0 Q0 -24 0 -45.6M0 0C0.5 -0.8 2.5 -3.2 3.2 -4.8C3.9 -6.4 3.8 -8 4 -9.6C4.2 -11.2 4.2 -12.8 4.2 -14.4C4.2 -16 4.2 -17.6 4.1 -19.2C4 -20.8 3.8 -22.4 3.7 -24C3.5 -25.6 3.3 -27.2 3.1 -28.8C2.9 -30.4 2.7 -32 2.4 -33.6C2.2 -35.2 2 -36.8 1.7 -38.4C1.5 -40 1.2 -42 0.9 -43.2C0.6 -44.4 0.2 -45.2 0 -45.6M0 0C-0.5 -0.8 -2.5 -3.2 -3.2 -4.8C-3.9 -6.4 -3.8 -8 -4 -9.6C-4.2 -11.2 -4.2 -12.8 -4.2 -14.4C-4.2 -16 -4.2 -17.6 -4.1 -19.2C-4 -20.8 -3.8 -22.4 -3.7 -24C-3.5 -25.6 -3.3 -27.2 -3.1 -28.8C-2.9 -30.4 -2.7 -32 -2.4 -33.6C-2.2 -35.2 -2 -36.8 -1.7 -38.4C-1.5 -40 -1.2 -42 -0.9 -43.2C-0.6 -44.4 -0.2 -45.2 0 -45.6M0 0C1.1 -0.8 5.2 -3.2 6.6 -4.8C8 -6.4 7.9 -8 8.3 -9.6C8.6 -11.2 8.7 -12.8 8.7 -14.4C8.7 -16 8.6 -17.6 8.4 -19.2C8.2 -20.8 7.9 -22.4 7.6 -24C7.3 -25.6 6.9 -27.2 6.4 -28.8C6 -30.4 5.5 -32 5.1 -33.6C4.6 -35.2 4.1 -36.8 3.5 -38.4C3 -40 2.5 -42 1.9 -43.2C1.3 -44.4 0.3 -45.2 0 -45.6M0 0C-1.1 -0.8 -5.2 -3.2 -6.6 -4.8C-8 -6.4 -7.9 -8 -8.3 -9.6C-8.6 -11.2 -8.7 -12.8 -8.7 -14.4C-8.7 -16 -8.6 -17.6 -8.4 -19.2C-8.2 -20.8 -7.9 -22.4 -7.6 -24C-7.3 -25.6 -6.9 -27.2 -6.4 -28.8C-6 -30.4 -5.5 -32 -5.1 -33.6C-4.6 -35.2 -4.1 -36.8 -3.5 -38.4C-3 -40 -2.5 -42 -1.9 -43.2C-1.3 -44.4 -0.3 -45.2 0 -45.6" fill="none" stroke="#4c6a34" stroke-width=".6" opacity=".6"/></g>
@@ -1466,6 +1474,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>百部味甘。骨蒸勞瘵。<br>殺疳蛔蟲。久嗽功大。</p></div>
   <h3 class="src">本草備要 <span>草部・百部</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#百部">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>潤肺，殺蟲</dd><dt>性味</dt><dd>甘苦微溫。</dd><dt>功用</dt><dd>能潤肺，治肺熱咳嗽……有小毒，殺蛔、蟯、蠅、蝨，一切樹木蛀蟲</dd><dt>主治</dt><dd>治骨蒸傳屍，疳積疥癬</dd><dt>說明</dt><dd>天冬寒，熱嗽宜之；百部溫，寒嗽宜之</dd><dt>炮製</dt><dd>根多成百故名。取肥實者，竹刀劈去心皮，酒浸焙用。</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>小毒，過量可致噁心、嘔吐，嚴重時抑制呼吸。</p></aside>
  </section>
 </article>
 <article class="pair" id="桔梗">
@@ -1509,7 +1518,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 </article>
 <article class="pair" id="馬兜鈴">
  <section class="card front">
-  <div class="no">草部 第 26 條</div><div class="seal">草<br>部</div>
+  <div class="no">草部 第 26 條</div><div class="seal">草<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="馬兜鈴插畫：纏繞的藤本植物，葉三角狀心形，葉腋開喇叭狀彎管形花，花管黃綠色、喉部暗紫色，並垂掛卵圓形有縱稜的蒴果；旁邊是兩顆黃綠至灰棕色、有6條縱稜的卵圓形果實藥材，和一顆由基部裂成6瓣、狀如吊籃的果實，內有層疊的扁平種子">
   <defs>
     <g id="c25-lf"><path d="M0 0 C-8 -2 -16 2 -18 -6 C-18 -16 -10 -28 0 -44 C10 -28 18 -16 18 -6 C16 2 8 -2 0 0 Z" fill="#7f9e5c" stroke="#567a3c" stroke-width=".9"/>
@@ -1569,6 +1578,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>兜鈴苦寒，能熏痔漏，<br>定喘消痰，肺熱久嗽。</p></div>
   <h3 class="src">本草備要 <span>草部・馬兜鈴</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#馬兜鈴">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉肺，下氣</dd><dt>性味</dt><dd>體輕而虛。熟則四開象肺，故入肺。寒能清肺熱。苦辛能降肺氣</dd><dt>功用</dt><dd>取其清熱降氣，則肺自安也</dd><dt>主治</dt><dd>治痰嗽喘促，血痔瘻瘡，大腸經熱……亦可吐蠱（湯劑中用之，多作吐）</dd><dt>炮製</dt><dd>去筋膜，取子用。</dd><dt>選品</dt><dd>蔓生，實如鈴</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>含馬兜鈴酸，可致腎衰竭與泌尿道癌症，台灣已禁用。</p></aside>
  </section>
 </article>
 <article class="pair" id="白前">
@@ -1698,7 +1708,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 </article>
 <article class="pair" id="半夏">
  <section class="card front">
-  <div class="no">草部 第 29 條</div><div class="seal">草<br>部</div>
+  <div class="no">草部 第 29 條</div><div class="seal">草<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="半夏插畫：葉柄長、葉片三出全裂、葉柄上生小珠芽，旁生綠色佛焰苞與細長鞭狀附屬器的小型植株；旁邊是類球形、白色、頂端有凹陷莖痕且周圍密布棕色點狀根痕的塊莖">
   <defs>
     <path id="c28-lt" d="M0 0 C8 -8 11 -22 9 -36 C7 -44 3 -50 0 -54 C-3 -50 -7 -44 -9 -36 C-11 -22 -8 -8 0 0 Z"/>
@@ -1751,11 +1761,12 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>半夏味辛，健脾燥濕，<br>痰痿頭疼，嗽吐堪入。</p><small>（生薑湯泡透；切片，再用薑汁浸，炒用。如治風疾，用牙皂、白礬、生薑煎湯泡透，炒乾用。）</small></div>
   <h3 class="src">本草備要 <span>草部・半夏</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#半夏">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>燥濕痰，潤腎燥，宣通陰陽</dd><dt>性味</dt><dd>辛溫有毒，體滑性燥，能走能散，能燥能潤。</dd><dt>功用</dt><dd>和胃健脾（去濕），補肝（辛散）潤腎，除濕化痰，發表開鬱，下逆氣，止煩嘔，發音聲，利水道</dd><dt>主治</dt><dd>治咳逆頭眩……痰厥頭痛，眉稜骨痛……胸脹……傷寒寒熱……痰瘧不眠……反胃吐食……散痞除癭</dd><dt>禁忌</dt><dd>孕婦忌之……按古有三禁，血家、汗家、渴家忌之</dd><dt>炮製</dt><dd>浸七日，逐日換水，瀝去涎，切片，薑汁拌</dd><dt>選品</dt><dd>圓白而大，陳久者良</dd><dt>配伍</dt><dd>柴胡、射干為使。畏生薑、秦皮、龜甲、雄黃。忌羊肉、海藻、飴糖。惡皂角。反烏頭</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>生品可致咽喉腫痛、窒息，須經炮製；孕婦慎用。</p></aside>
  </section>
 </article>
 <article class="pair" id="天南星">
  <section class="card front">
-  <div class="no">草部 第 30 條</div><div class="seal">草<br>部</div>
+  <div class="no">草部 第 30 條</div><div class="seal">草<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="天南星插畫：葉柄長、小葉多數呈鳥趾狀放射排列的單一葉，旁生綠色佛焰苞與細長鞭狀附屬器的植株；旁邊是扁球形、黃白色、頂端有凹陷莖痕且周圍密布點狀根痕的塊莖，與邊緣灰棕、切面黃白的類圓形薄片">
   <defs>
     <path id="c29-lt" d="M0 0 C4 -6 6 -18 5 -30 C4 -38 2 -44 0 -48 C-2 -44 -4 -38 -5 -30 C-6 -18 -4 -6 0 0 Z"/>
@@ -1797,6 +1808,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>南星性熱，能治風痰，<br>破傷跌打，風疾皆安，</p><small>（生薑湯泡透，切片，薑汁浸，炒。用一兩研末，臘月黑牯牛膽，將末入，攪勻，懸風處吹乾，名牛膽南星。）</small></div>
   <h3 class="src">本草備要 <span>草部・天南星</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#天南星">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>燥濕，宣，祛風痰</dd><dt>性味</dt><dd>味辛而苦，能治風散血……氣溫而燥，能勝濕除痰；性緊而毒，能攻積拔腫……為肝、脾、肺三經之藥。</dd><dt>主治</dt><dd>治驚癇風眩……身強口噤，喉痹舌瘡，結核疝瘕，癰毒疥癬，蛇蟲咬毒</dd><dt>禁忌</dt><dd>利水墮胎，性更烈於半夏……陰虛燥痰禁用。</dd><dt>炮製</dt><dd>以礬湯或皂角汁浸三晝夜，曝用</dd><dt>配伍</dt><dd>畏附子、乾薑、防風</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>生品可致咽喉腫痛、窒息，須經炮製；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="貝母">
@@ -1936,6 +1948,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>天花粉寒，止渴祛煩，<br>排膿消毒，善除熱痰。</p><small>（即栝蔞根。）</small></div>
   <h3 class="src">本草備要 <span>草部・天花粉</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#天花粉">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉火，潤燥，治熱</dd><dt>性味</dt><dd>酸能生津，甘不傷胃，微苦微寒。</dd><dt>功用</dt><dd>降火潤燥，滑痰解渴（古方多用治消渴），生肌排膿，消腫，行水通經</dd><dt>主治</dt><dd>治熱狂時疾，胃熱疸黃，口燥唇乾，腫毒發背，乳癰瘡痔。</dd><dt>禁忌</dt><dd>脾胃虛寒者禁用。</dd><dt>炮製</dt><dd>澄粉食，大宜虛熱人。</dd><dt>配伍</dt><dd>即栝蔞根，畏惡同。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>所含蛋白有引產作用，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="夏枯草">
@@ -2167,6 +2180,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>海藻鹹寒，消癭散癘，<br>除脹破癥，利水通閉。</p><small>（反甘草。）</small></div>
   <h3 class="src">本草備要 <span>草部・海藻</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#海藻">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉熱，軟堅痰，消癭瘤</dd><dt>性味</dt><dd>咸潤下而軟堅，寒行水以泄熱。</dd><dt>主治</dt><dd>故消癭瘤、結核、陰㿉之堅聚……痰飲腳氣水腫之濕熱。消宿食，治五膈。</dd><dt>炮製</dt><dd>洗去鹹水用（昂按：其用在咸，似不宜過洗）。</dd><dt>選品</dt><dd>山東海有大葉馬尾二種，亦作海菜食</dd><dt>配伍</dt><dd>反甘草（東垣治瘰癧、馬刀、海藻、甘草並用，蓋激之以潰堅也）。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>含碘量高，甲狀腺功能異常者可能因此加重病情。</p></aside>
  </section>
 </article>
 <article class="pair" id="昆布">
@@ -2791,7 +2805,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 </article>
 <article class="pair" id="細辛">
  <section class="card front">
-  <div class="no">草部 第 45 條</div><div class="seal">草<br>部</div>
+  <div class="no">草部 第 45 條</div><div class="seal">草<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="細辛插畫：根莖橫走、具兩片長柄心形葉的植株，葉下貼地開壺形紫褐色花；旁邊是細長捲曲成團的黃褐色根">
   <defs>
     <path id="c43-lf" d="M0 0 C-6 8 -28 10 -33 -8 C-38 -28 -20 -48 0 -58 C20 -48 38 -28 33 -8 C28 10 6 8 0 0 Z"/>
@@ -2957,7 +2971,8 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <h3 class="src">萬病回春 <span>卷一・藥性歌 第 35 首</span></h3>
   <div class="poem"><p>細辛辛溫，少陰頭痛，<br>利竅通關，風濕皆用。</p><small>（去上葉。）</small></div>
   <h3 class="src">本草備要 <span>草部・細辛</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#細辛">讀全文 →</a></h3>
-  <dl><dt>綱要</dt><dd>宣散風濕，補肝潤腎</dd><dt>性味</dt><dd>辛溫散風邪……雖手少陰（心）引經，乃足少陰（腎）本藥</dd><dt>功用</dt><dd>能通精氣，利九竅……散結溫經，破痰下乳，行血發汗</dd><dt>主治</dt><dd>諸風痹痛、咳嗽上氣、頭痛脊強者宜之（專治少陰頭痛，獨活為使）……口瘡喉痹（少陰火）、鼻淵齒䘌者（蟲蝕膿爛）宜之</dd><dt>禁忌</dt><dd>然味厚性烈不可過用……不可過一錢，多則氣不通，悶絕而死</dd><dt>炮製</dt><dd>揀去雙葉者用。</dd><dt>選品</dt><dd>味極辛，產華陰者真</dd><dt>配伍</dt><dd>惡黃耆、山茱。畏硝石、滑石。反藜蘆。</dd></dl>
+  <dl><dt>綱要</dt><dd>宣散風濕，補肝潤腎</dd><dt>性味</dt><dd>辛溫散風邪……雖手少陰（心）引經，乃足少陰（腎）本藥</dd><dt>功用</dt><dd>能通精氣，利九竅……散結溫經，破痰下乳，行血發汗</dd><dt>主治</dt><dd>諸風痹痛、咳嗽上氣、頭痛脊強者宜之……口瘡喉痹（少陰火）、鼻淵齒䘌者（蟲蝕膿爛）宜之</dd><dt>禁忌</dt><dd>然味厚性烈不可過用……不可過一錢，多則氣不通，悶絕而死</dd><dt>炮製</dt><dd>揀去雙葉者用。</dd><dt>選品</dt><dd>味極辛，產華陰者真</dd><dt>配伍</dt><dd>惡黃耆、山茱。畏硝石、滑石。反藜蘆。</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>過量可抑制呼吸而致死，久服有傷腎風險。</p></aside>
  </section>
 </article>
 <article class="pair" id="柴胡">
@@ -3105,6 +3120,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>麻黃味辛，解表出汗，<br>身熱頭疼，風寒發散。</p><small>（止汗用根。）</small></div>
   <h3 class="src">本草備要 <span>草部・麻黃</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#麻黃">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>輕，發汗</dd><dt>性味</dt><dd>辛溫微苦……入足太陽（膀胱），兼走手少陰、陽明（心、大腸）而為肺家專藥。</dd><dt>功用</dt><dd>能發汗解肌，去營中寒邪、衛中風熱。調血脈，通九竅，開毛孔。</dd><dt>主治</dt><dd>治中風傷寒……頭痛溫瘧，咳逆上氣……痰哮氣喘……毒風疹痹，皮肉不仁，目赤腫痛，水腫風腫。</dd><dt>禁忌</dt><dd>過劑則汗多亡陽，夏月禁用</dd><dt>炮製</dt><dd>發汗用莖去節，煮十餘沸，掠去浮沫……止汗用根節</dd><dt>配伍</dt><dd>厚朴、白薇為使。惡辛夷、石膏。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>可致心跳加快、血壓升高；高血壓、心臟病者尤須謹慎。</p></aside>
  </section>
 </article>
 <article class="pair" id="荊芥">
@@ -3586,7 +3602,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 </article>
 <article class="pair" id="蒼耳子">
  <section class="card front">
-  <div class="no">草部 第 56 條</div><div class="seal">草<br>部</div>
+  <div class="no">草部 第 56 條</div><div class="seal">草<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="蒼耳子插畫：葉互生、三角狀心形淺裂有齒並具長柄，葉腋簇生帶鉤刺綠色果實的植株；旁邊是一堆黃棕色紡錘形總苞果，全體有鉤刺、頂端有兩枚粗刺，其中一顆放大">
 <defs>
 <g id="c54-lf"><path d="M0 0 1.3 3.5 4.8 3.8 6.3 7 10 7 13.3 8.3 15.6 5.8 18.8 6.8 21 4 24.4 3.2 24.7 -0.1 27.9 -1 28 -4.4 31.1 -5.5 31 -9 30.2 -12.5 27 -13 26.1 -16.3 22.6 -16.7 21.6 -19.8 18 -20 20.9 -22.8 19.9 -26.4 22.4 -29.3 21 -33 19.7 -36.5 16.2 -36.8 14.7 -40 11 -40 11.6 -43.6 8.7 -45.2 9.1 -48.7 6.1 -50.3 6.4 -53.7 3.2 -55.2 3.3 -58.6 0 -60 -3.3 -58.6 -3.2 -55.2 -6.4 -53.7 -6.1 -50.3 -9.1 -48.7 -8.7 -45.2 -11.6 -43.6 -11 -40 -14.7 -40 -16.2 -36.8 -19.7 -36.5 -21 -33 -22.4 -29.3 -19.9 -26.4 -20.9 -22.8 -18 -20 -21.6 -19.8 -22.6 -16.7 -26.1 -16.3 -27 -13 -30.2 -12.5 -31 -9 -31.1 -5.5 -28 -4.4 -27.9 -1 -24.7 -0.1 -24.4 3.2 -21 4 -18.8 6.8 -15.6 5.8 -13.3 8.3 -10 7 -6.3 7 -4.8 3.8 -1.3 3.5Z" fill="#6f8f4e" stroke="#4c6a34" stroke-width=".7" stroke-linejoin="round"/><path d="M0 0L18.5 -29M0 0L9.7 -35.2M0 0L0 -52.8M0 0L-9.7 -35.2M0 0L-18.5 -29" stroke="#4c6a34" stroke-width=".7" opacity=".65"/></g>
@@ -3619,6 +3635,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>蒼耳子苦。疥癬細瘡。<br>驅風濕痹。瘙癢堪嘗。</p><small>（一名枲耳。實多刺）</small></div>
   <h3 class="src">本草備要 <span>草部・蒼耳子</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#蒼耳子">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>輕，發汗，散風濕</dd><dt>性味</dt><dd>甘苦性溫。</dd><dt>功用</dt><dd>善發汗散風濕，上通腦頂，下行足膝，外達皮膚。</dd><dt>主治</dt><dd>治頭痛目暗，齒痛鼻淵，肢攣痹痛，瘰癧瘡疥……遍身瘙癢（作浴湯佳）。</dd><dt>炮製</dt><dd>去刺，酒拌蒸。</dd><dt>禁忌</dt><dd>忌豬肉</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>過量或久服可傷肝腎，甚至致死；須炒製去刺。</p></aside>
  </section>
 </article>
 <article class="pair" id="天麻">
@@ -4010,6 +4027,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>川芎性溫，能止頭疼，<br>養新生血，開鬱上行。</p><small>（不宜單服。久服，令人暴亡。）</small></div>
   <h3 class="src">本草備要 <span>草部・芎藭</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#芎藭">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>補血潤燥，宣，行氣搜風</dd><dt>性味</dt><dd>辛溫升浮。為少陽（膽）引經，入手、足厥陰（心包、肝）氣分，乃血中氣藥。</dd><dt>功用</dt><dd>上行頭目，下行血海（衝脈），搜風散瘀，止痛調經。</dd><dt>主治</dt><dd>治風濕在頭，血虛頭痛……腹痛脅痛，氣鬱血鬱……</dd><dt>禁忌</dt><dd>然香竄辛散，能走泄真氣，單服久服，令人暴亡</dd><dt>選品</dt><dd>以川產大塊、里白不油、辛甘者勝</dd><dt>配伍</dt><dd>白芷為使。畏黃連、硝石、滑石。惡黃耆、山茱萸。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能活血，孕婦、月經過多與有出血傾向者忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="白芍">
@@ -4287,6 +4305,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>何首烏甘，添精種子，<br>黑髮悅顏，長生不死。</p><small>（忌犯鐵器，九蒸九曬用之。）</small></div>
   <h3 class="src">本草備要 <span>草部・何首烏</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#何首烏">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>平補肝腎，澀精</dd><dt>性味</dt><dd>苦堅腎，溫補肝，甘益血，澀收斂精氣。</dd><dt>功用</dt><dd>添精益髓，養血祛風……強筋骨，烏髭髮（故名首烏），令人有子，為滋補良藥。</dd><dt>主治</dt><dd>勞瘦風虛、崩帶瘡痔、瘰癧癰腫諸病自已……止惡瘧</dd><dt>炮製</dt><dd>凡使赤、白各半泔浸，竹刀刮皮切片，用黑豆與首烏拌勻，鋪柳甑，入砂鍋，九蒸九曬用。</dd><dt>選品</dt><dd>以大如拳、五瓣者良</dd><dt>配伍</dt><dd>茯苓為使。忌諸血、無鱗魚、萊菔、蔥、蒜、鐵器</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>有肝損傷報告，不可過量、久服；肝功能異常者忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="牡丹皮">
@@ -4361,6 +4380,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>牡丹苦寒，破血通經，<br>血分有熱，無汗骨蒸。</p></div>
   <h3 class="src">本草備要 <span>草部・牡丹皮</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#牡丹皮">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉伏火而補血</dd><dt>性味</dt><dd>辛甘寒微。入手足少陰（心、腎）、厥陰（心包、肝）。</dd><dt>功用</dt><dd>瀉血中伏火……和血、涼血而生血……破積血……通經脈。</dd><dt>主治</dt><dd>為吐衄必用之藥……治中風，五勞，驚癇瘛瘲……除煩熱，療癰瘡……下胞胎，退無汗之骨蒸</dd><dt>禁忌</dt><dd>忌蒜、胡荽、伏砒</dd><dt>炮製</dt><dd>酒拌蒸用。</dd><dt>選品</dt><dd>單瓣花紅者入藥，肉厚者佳。</dd><dt>配伍</dt><dd>畏貝母、菟絲、大黃。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能活血下胞胎，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="續斷">
@@ -4628,6 +4648,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>益母草甘，女科為主，<br>產後胎前，生新去瘀。</p><small>（忌犯鐵器。）</small></div>
   <h3 class="src">本草備要 <span>草部・益母草</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#益母草">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>通行瘀血，生新血</dd><dt>性味</dt><dd>辛微苦寒。入手、足厥陰（心包、肝）。</dd><dt>功用</dt><dd>消水行血，去瘀生新，調經解毒（瘀血去則經調）。</dd><dt>主治</dt><dd>治血風血暈，血痛血淋，胎痛產難，崩中帶下……為經產良藥，消疔腫乳癰</dd><dt>禁忌</dt><dd>然辛散之藥，瞳子散大者忌服。……忌鐵。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>使子宮收縮，孕婦忌用；過量可中毒。</p></aside>
  </section>
 </article>
 <article class="pair" id="澤蘭">
@@ -4959,6 +4980,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>延胡氣溫，心腹卒痛，<br>通經活血，跌撲血崩。</p></div>
   <h3 class="src">本草備要 <span>草部・延胡索</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#延胡索">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>宣，活血，利氣</dd><dt>性味</dt><dd>辛苦而溫。入手足太陰（肺、脾）、厥陰（心包、肝）經。</dd><dt>功用</dt><dd>能行血中氣滯，氣中血滯，通小便，除風痹。</dd><dt>主治</dt><dd>治氣凝血結，上下內外諸痛……癥瘕崩淋，月候不調……產後血暈，暴血上衝，折傷積血，疝氣危急，為活血、利氣第一藥。</dd><dt>禁忌</dt><dd>然辛溫走而不守……通經墜胎，血熱、氣虛者禁用。</dd><dt>炮製</dt><dd>酒炒行血，醋炒止血，生用破血，炒用調血。</dd><dt>選品</dt><dd>根如半夏。肉黃、小而堅者良。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能活血通經墮胎，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="紅花">
@@ -5032,6 +5054,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>紅花辛溫，最消瘀血，<br>多則通經，少則養血。</p></div>
   <h3 class="src">本草備要 <span>草部・紅花</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#紅花">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>通，行血，潤燥</dd><dt>性味</dt><dd>辛苦甘溫。</dd><dt>功用</dt><dd>入肺經而破瘀血、活血……潤燥，消腫止痛</dd><dt>主治</dt><dd>治經閉便難，血運口噤，胎死腹中……喉痹不通</dd><dt>禁忌</dt><dd>少用養血，多則行血，過用能使血行不止而斃</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能通經墮胎，孕婦忌用；有出血傾向者忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="茜草">
@@ -5233,6 +5256,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>紫葳味酸。調經止痛。<br>崩中帶下。癥瘕通用。</p><small>（即凌霄花）</small></div>
   <h3 class="src">本草備要 <span>草部・凌霄花</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#凌霄花">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉血熱</dd><dt>性味</dt><dd>甘酸而寒。入厥陰……血分。</dd><dt>功用</dt><dd>能去血中伏火，破血去瘀。</dd><dt>主治</dt><dd>主產乳餘疾，崩帶癥瘕，腸結（不大便）血閉，淋閟風癢，血熱生風之證。</dd><dt>禁忌</dt><dd>女科多用，孕婦忌之</dd><dt>形態</dt><dd>藤生，花開五瓣，黃赤有點，不可近鼻，嗅之傷腦。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能破血，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="大小薊">
@@ -5430,6 +5454,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>三七性溫，止血行瘀，<br>消腫定痛，內服外敷。</p></div>
   <h3 class="src">本草備要 <span>草部・三七</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#三七">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉，散瘀，定痛</dd><dt>性味</dt><dd>甘苦微溫。</dd><dt>功用</dt><dd>散血定痛。</dd><dt>主治</dt><dd>治吐血衄血，血痢血崩，目赤癰腫（醋磨塗即散，已破者為末摻之）。為金瘡杖瘡要藥……大抵陽明、厥陰血分之藥，故治血病</dd><dt>選品</dt><dd>從廣西山洞來者，略似白芨、地黃，有節，味微甘，頗似人參。以末摻豬血中，血化為水者真</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能散瘀，孕婦忌用；勿與傷肝的菊三七（土三七）混用。</p></aside>
  </section>
 </article>
 <article class="pair" id="地榆">
@@ -5503,6 +5528,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>蒲黃味甘，逐瘀止崩，<br>補血須炒，破血宜生。</p></div>
   <h3 class="src">本草備要 <span>草部・蒲黃</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#蒲黃">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>生滑行血，炒澀止血</dd><dt>性味</dt><dd>甘平。厥陰（心包、肝）血分藥。</dd><dt>功用</dt><dd>生用性滑，行血消瘀，通經脈，利小便……炒黑性澀，止一切血，崩帶泄精。</dd><dt>主治</dt><dd>療撲打損傷，瘡癤諸腫</dd><dt>選品</dt><dd>香蒲，花中蕊屑</dd><dt>配伍</dt><dd>同五靈脂，治心腹血氣痛，名失笑散</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>生用行血並使子宮收縮，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="卷柏">
@@ -5522,6 +5548,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>卷柏味苦。癥瘕血閉。<br>風眩痿躄。更驅鬼疰。</p></div>
   <h3 class="src">本草備要 <span>草部・卷柏</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#卷柏">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>生用破血，炙用止血</dd><dt>生用</dt><dd>生用辛平，破血通經，治癥瘕淋結。</dd><dt>炙用</dt><dd>炙用辛溫，止血，治腸風脫肛。</dd><dt>形態</dt><dd>生石上，拳攣如雞足，俗呼萬年松。</dd><dt>炮製</dt><dd>凡使鹽水煮半日，井水煮半日，焙用。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>生用破血通經，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="鬱金">
@@ -5618,6 +5645,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>薑黃味辛，消癰破血，<br>心腹疼痛，下氣最捷。</p><small>（大者為薑黃。）</small></div>
   <h3 class="src">本草備要 <span>草部・薑黃</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#薑黃">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉，破血，行氣</dd><dt>性味</dt><dd>苦辛（《本草》大寒。藏器、《大明》曰熱）色黃，入脾兼入肝經。</dd><dt>功用</dt><dd>理血中之氣，下氣破血，除風消腫，功力烈於鬱金。</dd><dt>主治</dt><dd>治氣脹血積，產後敗血攻心，通月經，療撲損。</dd><dt>禁忌</dt><dd>血虛臂痛者勿用</dd><dt>選品</dt><dd>出川廣……今時以扁如乾薑者，為片子薑黃。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能破血通經，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="莪朮">
@@ -5655,6 +5683,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>莪朮溫苦，善破痃癖，<br>止痛消瘀，通經最宜。</p><small>（醋浸，炒。）</small></div>
   <h3 class="src">本草備要 <span>草部・蓬莪朮</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#蓬莪朮">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉，破血，行氣，消積</dd><dt>性味</dt><dd>辛苦氣溫。入肝經血分。</dd><dt>功用</dt><dd>破氣中之血……消瘀通經，開胃化食，解毒止痛。</dd><dt>主治</dt><dd>治心腹諸痛，冷氣吐酸，奔豚痃癖</dd><dt>炮製</dt><dd>灰火煨透，乘熱搗之（入氣分），或醋磨酒磨，或煮熟用（入血分）。</dd><dt>選品</dt><dd>根如生薑，莪生根下，似卵不齊，堅硬難搗。</dd><dt>配伍</dt><dd>莪朮香烈，行氣通竅，同三稜用，治積聚諸氣良。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能破血行氣，孕婦與月經過多者忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="三稜">
@@ -5724,6 +5753,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>三稜味苦，利血消癖，<br>氣滯作疼，虛者當忌。</p><small>（醋浸透，炒。）</small></div>
   <h3 class="src">本草備要 <span>草部・荊三稜</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#荊三稜">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉，行氣，破血，消積</dd><dt>性味</dt><dd>苦平。色白屬金……入肺金血分，破血中之氣……兼入脾經。</dd><dt>主治</dt><dd>散一切血瘀、氣結，瘡硬食停，老塊堅積……消腫止痛，通乳墮胎。</dd><dt>禁忌</dt><dd>功近香附而力峻，虛者慎用。</dd><dt>炮製</dt><dd>醋浸、炒，或麵裹、煨。</dd><dt>選品</dt><dd>色黃體重，若鯽魚而小者良。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能破血墮胎，孕婦與月經過多者忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="白茅根">
@@ -5864,6 +5894,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>蘆根甘寒，清熱生津，<br>煩渴嘔吐，肺癰尿頻。</p></div>
   <h3 class="src">本草備要 <span>草部・蘆根</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#蘆根">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉熱，止嘔</dd><dt>性味</dt><dd>甘益胃，寒降火。</dd><dt>主治</dt><dd>治嘔噦反胃（胃熱火升，則嘔逆，食不下。《金匱》方：蘆根煎服），消渴客熱，傷寒內熱，止小便數……能解魚、蟹、河豚毒。</dd><dt>炮製</dt><dd>取逆水肥厚者，去鬚、節用。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>河豚毒可迅速致死，不可靠蘆根解毒。</p></aside>
  </section>
 </article>
 <article class="pair" id="大黃">
@@ -5907,7 +5938,8 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <h3 class="src">萬病回春 <span>卷一・藥性歌 第 22 首</span></h3>
   <div class="poem"><p>大黃苦寒，破血消瘀，<br>快膈通陽。破除積聚。</p><small>（酒炒，上達顛頂；酒洗，中至胃脘；生用，下行。）</small></div>
   <h3 class="src">本草備要 <span>草部・大黃</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#大黃">讀全文 →</a></h3>
-  <dl><dt>綱要</dt><dd>大瀉血分濕熱，下有形積滯</dd><dt>性味</dt><dd>大苦大寒。入足太陰（脾），手足陽明、厥陰（大腸、胃、心包、肝）血分。</dd><dt>功用</dt><dd>其性浮而不沉，其用走而不守。……用以盪滌腸胃，下燥結而除瘀熱。</dd><dt>主治</dt><dd>治傷寒時疾，發熱譫語……溫熱瘴瘧，下痢赤白，腹痛裡急，黃疸水腫，癥瘕積聚……留飲宿食，心腹痞滿，二便不通</dd><dt>禁忌</dt><dd>然傷元氣而耗陰血……若病在氣分，胃虛、血弱人禁用</dd><dt>炮製</dt><dd>有酒浸、酒蒸、生、熟之不同。生用更峻。</dd><dt>選品</dt><dd>川產錦紋者良。</dd><dt>配伍</dt><dd>黃芩為使</dd></dl>
+  <dl><dt>綱要</dt><dd>大瀉血分濕熱，下有形積滯</dd><dt>性味</dt><dd>大苦大寒。入足太陰（脾），手足陽明、厥陰（大腸、胃、心包、肝）血分。</dd><dt>功用</dt><dd>其性浮而不沉，其用走而不守。……用以盪滌腸胃，下燥結而除瘀熱。</dd><dt>主治</dt><dd>治傷寒時疾，發熱譫語……溫熱瘴瘧，下痢赤白，腹痛裡急，黃疸水腫，癥瘕積聚……留飲宿食，心腹痞滿，二便不通</dd><dt>禁忌</dt><dd>然傷元氣而耗陰血……若病在氣分，胃虛、血弱人禁用</dd><dt>炮製</dt><dd>有酒浸、酒蒸、生、熟之不同。生用更峻。</dd><dt>配伍</dt><dd>黃芩為使</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>峻下破瘀，孕婦忌用；哺乳期、體虛腹瀉者慎用。</p></aside>
  </section>
 </article>
 <article class="pair" id="黃芩">
@@ -5995,7 +6027,8 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <h3 class="src">萬病回春 <span>卷一・藥性歌 第 14 首</span></h3>
   <div class="poem"><p>黃連味苦，瀉心除痞，<br>清熱明眸，厚腸止痢。</p><small>（去鬚。生用，瀉心清熱；酒炒，厚腸胃；薑製，止嘔吐。）</small></div>
   <h3 class="src">本草備要 <span>草部・黃連</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#黃連">讀全文 →</a></h3>
-  <dl><dt>綱要</dt><dd>瀉火，燥濕</dd><dt>性味</dt><dd>大苦大寒。</dd><dt>功用</dt><dd>入心瀉火……鎮肝涼血……燥濕開鬱，解渴……除煩，益肝膽，厚腸胃，消心瘀……止盜汗</dd><dt>主治</dt><dd>治腸澼瀉痢……痞滿……腹痛……心痛伏梁……目痛眥傷……癰疽瘡疥……酒毒胎毒</dd><dt>禁忌</dt><dd>虛寒為病者禁用</dd><dt>炮製</dt><dd>去毛。治心火生用，虛火醋炒，肝、膽火豬膽汁炒，上焦火酒炒……中焦火薑汁炒，下焦火鹽水或童便炒</dd><dt>選品</dt><dd>狀類鷹爪、連珠者良。</dd><dt>配伍</dt><dd>黃芩龍骨為使。惡菊花、玄參、殭蠶、白鮮皮。畏款冬、牛膝。忌豬肉</dd></dl>
+  <dl><dt>綱要</dt><dd>瀉火，燥濕</dd><dt>性味</dt><dd>大苦大寒。</dd><dt>功用</dt><dd>入心瀉火……鎮肝涼血……燥濕開鬱，解渴……除煩，益肝膽，厚腸胃，消心瘀……止盜汗</dd><dt>主治</dt><dd>治腸澼瀉痢……痞滿……腹痛……心痛伏梁……目痛眥傷……癰疽瘡疥……酒毒胎毒</dd><dt>禁忌</dt><dd>虛寒為病者禁用</dd><dt>炮製</dt><dd>治心火生用，虛火醋炒，肝、膽火豬膽汁炒，上焦火酒炒……中焦火薑汁炒，下焦火鹽水或童便炒</dd><dt>配伍</dt><dd>黃芩龍骨為使。惡菊花、玄參、殭蠶、白鮮皮。畏款冬、牛膝。忌豬肉</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>新生兒不可服，可能加重黃疸，蠶豆症患兒尤其危險。</p></aside>
  </section>
 </article>
 <article class="pair" id="胡黃連">
@@ -6251,6 +6284,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>青黛酸寒，能平肝木，<br>驚癇疳痢，兼除熱毒。</p></div>
   <h3 class="src">本草備要 <span>草部・青黛</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#青黛">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉肝，散鬱火</dd><dt>性味</dt><dd>鹹寒，色青瀉肝。</dd><dt>功用</dt><dd>散五臟鬱火，解中、下焦蓄蘊風熱</dd><dt>主治</dt><dd>治傷寒發斑，吐咯血痢……小兒驚癇，疳熱丹熱，敷癰瘡、蛇犬毒。</dd><dt>炮製</dt><dd>即靛花。取嬌碧者，水飛淨用（內多石灰，故須淘淨）。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>內服可能致腹痛、腹瀉、肝功能異常，不可長期服用。</p></aside>
  </section>
 </article>
 <article class="pair" id="大青">
@@ -6353,7 +6387,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 </article>
 <article class="pair" id="牽牛子">
  <section class="card front">
-  <div class="no">草部 第 107 條</div><div class="seal">草<br>部</div>
+  <div class="no">草部 第 107 條</div><div class="seal">草<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="牽牛子插畫：纏繞莖的牽牛，葉心形三裂，開藍紫色漏斗狀花，並有閉合花蕾；旁邊是一堆三稜狀卵形、似橘瓣的種子，多為灰黑色（黑丑），夾雜淡黃白色（白丑），背面弓狀隆起">
   <defs>
     <path id="c99-lf" d="M0 0 C-4 -2 -12 -2 -16 -8 C-20 -14 -14 -18 -10 -16 C-12 -22 -8 -30 0 -36 C8 -30 12 -22 10 -16 C14 -18 20 -14 16 -8 C12 -2 4 -2 0 0 Z"/>
@@ -6430,6 +6464,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>牽牛苦寒，利水消腫，<br>蠱脹痃癖，散滯除壅。</p><small>（妊娠忌服。黑者屬水，力速；白者屬全，效遲。研爛取頭末用。）</small></div>
   <h3 class="src">本草備要 <span>草部・牽牛</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#牽牛">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>大瀉氣分濕熱</dd><dt>性味</dt><dd>辛熱有毒，屬火善走。入肺經，瀉氣分之濕熱</dd><dt>功用</dt><dd>能達右腎命門，走精隧，通下焦郁遏。及大腸風秘、氣秘，利大小便，逐水消痰，殺蟲墮胎。</dd><dt>主治</dt><dd>治水腫喘滿痃癖氣塊。</dd><dt>禁忌</dt><dd>若濕、熱在血分、胃弱氣虛人禁用</dd><dt>炮製</dt><dd>取子淘去浮者，舂去皮用。</dd><dt>選品</dt><dd>有黑、白二種，黑者（亦名黑醜）力速。</dd><dt>配伍</dt><dd>得木香、乾薑良</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>過量可致劇烈腹瀉、便血、血尿；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="防己">
@@ -6501,6 +6536,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>防己氣寒，風濕腳痛，<br>熱積膀胱，消癰散腫。</p><small>（去皮，酒浸，洗。）</small></div>
   <h3 class="src">本草備要 <span>草部・防己</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#防己">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>通，行水，瀉下焦血分濕熱</dd><dt>性味</dt><dd>大苦大寒……太陽（膀胱）經藥。</dd><dt>功用</dt><dd>能行十二經，通腠理，利九竅，瀉下焦血分濕熱，為療風水之要藥。</dd><dt>主治</dt><dd>治肺氣喘嗽……熱氣諸癇……濕症腳氣……水腫風腫，癰腫惡瘡。</dd><dt>禁忌</dt><dd>然性險而健，陰虛及濕熱在上焦氣分者禁用</dd><dt>炮製</dt><dd>酒洗用。</dd><dt>選品</dt><dd>出漢中，根大而虛通，心有花紋，色黃，名漢防己</dd><dt>配伍</dt><dd>惡細辛。畏萆薢。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>廣防己含馬兜鈴酸，傷腎致癌，不可作防己使用。</p></aside>
  </section>
 </article>
 <article class="pair" id="葶藶子">
@@ -6710,7 +6746,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 </article>
 <article class="pair" id="甘遂">
  <section class="card front">
-  <div class="no">草部 第 110 條</div><div class="seal">草<br>部</div>
+  <div class="no">草部 第 110 條</div><div class="seal">草<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="甘遂插畫：數個乾燥塊根，呈橢圓形、長圓柱形或連珠形，表面類白色至黃白色，凹陷處殘留棕色外皮；部分有縊縮的環溝">
   <defs>
     <linearGradient id="c102-tb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1e6c8"/><stop offset="1" stop-color="#d2bd8a"/></linearGradient>
@@ -6763,11 +6799,12 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>甘遂苦寒，破癥消痰，<br>面浮蠱脹，利水能安。</p><small>（反甘草。）</small></div>
   <h3 class="src">本草備要 <span>草部・甘遂</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#甘遂">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>大通，瀉經隧水濕</dd><dt>性味</dt><dd>苦寒有毒。</dd><dt>功用</dt><dd>能瀉腎經及隧道水濕，直達水氣所結之處，以攻決為用，為下水之聖藥</dd><dt>主治</dt><dd>主十二種水，大腹腫滿……瘕疝積聚，留飲宿食，痰迷癲癇。</dd><dt>禁忌</dt><dd>虛者忌用。</dd><dt>炮製</dt><dd>麵裹煨熟用</dd><dt>選品</dt><dd>皮赤肉白，根作連珠。重實者良。</dd><dt>配伍</dt><dd>瓜蒂為使。惡遠志。反甘草</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>瀉下峻猛，可致脫水；反甘草；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="大戟">
  <section class="card front">
-  <div class="no">草部 第 111 條</div><div class="seal">草<br>部</div>
+  <div class="no">草部 第 111 條</div><div class="seal">草<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="京大戟插畫：植株莖直立，葉互生、狹長披針形，莖頂有一輪葉狀苞片，上生繖狀分枝，枝端為黃綠色杯狀花序與卵形苞片；旁邊是一堆彎曲扭轉的圓錐形根，棕褐色，表面有縱皺紋與橫向皮孔">
   <defs>
     <path id="c103-lf" d="M0 0 C3 -8 4 -24 0 -40 C-4 -24 -3 -8 0 0 Z"/>
@@ -6857,11 +6894,12 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>大戟甘苦，消水利便，<br>腫脹癥堅，其功瞑眩。</p><small>（反甘草、海藻。）</small></div>
   <h3 class="src">本草備要 <span>草部・大戟</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#大戟">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>大瀉，通臟腑水濕</dd><dt>性味</dt><dd>苦寒有毒。</dd><dt>功用</dt><dd>能瀉臟腑水濕，行血發汗，利大小便。</dd><dt>主治</dt><dd>治十二種水，腹滿急痛，積聚癥瘕，頸腋癰腫，風毒腳腫，通經墮胎。</dd><dt>禁忌</dt><dd>誤服損真氣</dd><dt>炮製</dt><dd>漿水煮，去骨用。</dd><dt>選品</dt><dd>杭產紫者為上，北產白者傷人。</dd><dt>配伍</dt><dd>得大棗則不損脾。畏菖蒲。反甘草。</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>瀉下峻猛，刺激消化道；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="商陸">
  <section class="card front">
-  <div class="no">草部 第 112 條</div><div class="seal">草<br>部</div>
+  <div class="no">草部 第 112 條</div><div class="seal">草<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="商陸插畫：植株莖粗壯帶紫紅色，葉大、橢圓形全緣，枝頂有直立的總狀花序，上部開白色小花，下部結成串的紫黑色扁球形漿果；旁邊是一堆不規則的橫切片，黃白色，邊緣皺縮，切面有多層凹凸相間的同心環紋">
   <defs>
     <g id="c104-lf"><path d="M0 0 C16 -10 20 -36 0 -62 C-20 -36 -16 -10 0 0 Z"/><path d="M0 -2 L0 -58 M0 -14 l10 -8 M0 -14 l-10 -8 M0 -28 l11 -9 M0 -28 l-11 -9 M0 -42 l8 -8 M0 -42 l-8 -8" stroke="#4d7034" stroke-width=".6" fill="none"/></g>
@@ -6902,11 +6940,12 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>商陸辛甘，赤白各異，<br>赤者消腫，白利水氣。</p></div>
   <h3 class="src">本草備要 <span>草部・商陸</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#商陸">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>大通，行水</dd><dt>性味</dt><dd>苦寒有毒（諸家辛酸，時珍苦寒）。沉陰下行，與大戟、甘遂同功。</dd><dt>主治</dt><dd>療水腫脹滿……瘕疝癰腫。喉痹不通……瀉蠱毒，敷惡瘡</dd><dt>禁忌</dt><dd>墮胎孕，令人見鬼神。</dd><dt>炮製</dt><dd>黑豆湯浸蒸用。</dd><dt>選品</dt><dd>取花白者根</dd><dt>配伍</dt><dd>得蒜良。</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>過量可致吐瀉、神志混亂、抽搐，甚至死亡；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="芫花">
  <section class="card front">
-  <div class="no">草部 第 113 條</div><div class="seal">草<br>部</div>
+  <div class="no">草部 第 113 條</div><div class="seal">草<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="芫花插畫：落葉灌木的花枝，先葉開花，枝上簇生淡紫色細管狀小花，花冠先端四裂；枝端有少數對生披針形嫩葉；旁邊是一堆乾燥花蕾，呈彎曲的小棒槌狀，淡黃棕至灰黃色，密被短柔毛">
   <defs>
     <g id="c105-fl"><path d="M0 0 C-1 -6 -1 -12 0 -16 C1 -12 1 -6 0 0 Z" fill="#c9a2d6" stroke="#8f6aa3" stroke-width=".5"/>
@@ -7032,11 +7071,12 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>芫花寒苦，能消脹蠱，<br>利水瀉濕，止咳痰吐。</p><small>（反甘草。）</small></div>
   <h3 class="src">本草備要 <span>草部・芫花</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#芫花">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>大通，行水</dd><dt>性味</dt><dd>苦寒有毒。</dd><dt>功用</dt><dd>去水飲痰癖。</dd><dt>主治</dt><dd>療五水在五臟、皮膚，脹滿喘急，痛引胸脅，咳嗽瘴瘧</dd><dt>炮製</dt><dd>醋煮過，水浸曝用。</dd><dt>選品</dt><dd>葉似柳，二月開花紫碧色，葉生花落。陳久者良。</dd><dt>配伍</dt><dd>反甘草</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>可致劇烈腹痛、水瀉與子宮收縮；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="常山">
  <section class="card front">
-  <div class="no">草部 第 116 條</div><div class="seal">草<br>部</div>
+  <div class="no">草部 第 116 條</div><div class="seal">草<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="常山插畫：灌木的花枝，葉對生、橢圓形邊緣有鋸齒，頂端為繖房狀花序，開藍色星形小花與圓形花蕾；旁邊是一堆淡黃白色的不規則斜切片，邊緣波狀，有棕色外皮殘留與放射狀紋理">
   <defs>
     <g id="c106-lf"><path d="M0.0 0.0 L2.2 -2.5 L5.6 -6.5 L5.1 -6.6 L8.1 -10.6 L7.5 -10.7 L10.1 -14.7 L9.4 -14.8 L11.5 -18.8 L10.7 -18.9 L12.3 -22.9 L11.4 -23.0 L12.4 -27.0 L11.4 -27.0 L11.9 -31.0 L10.7 -31.1 L10.6 -35.1 L9.4 -35.2 L8.8 -39.2 L7.5 -39.3 L6.5 -43.3 L5.1 -43.4 L3.6 -47.4 L2.2 -47.5 L0.0 -50.0 L-2.2 -47.5 L-3.6 -47.4 L-5.1 -43.4 L-6.5 -43.3 L-7.5 -39.3 L-8.8 -39.2 L-9.4 -35.2 L-10.6 -35.1 L-10.7 -31.1 L-11.9 -31.0 L-11.4 -27.0 L-12.4 -27.0 L-11.4 -23.0 L-12.3 -22.9 L-10.7 -18.9 L-11.5 -18.8 L-9.4 -14.8 L-10.1 -14.7 L-7.5 -10.7 L-8.1 -10.6 L-5.1 -6.6 L-5.6 -6.5 L-2.2 -2.5 Z" stroke-linejoin="round"/><path d="M0 -2 L0 -46" stroke="#4d7034" stroke-width=".7" fill="none"/><path d="M0 -10 L6 -16 M0 -10 L-6 -16 M0 -19 L7 -26 M0 -19 L-7 -26 M0 -29 L5.5 -35 M0 -29 L-5.5 -35" stroke="#4d7034" stroke-width=".5" fill="none"/></g>
@@ -7084,6 +7124,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>常山苦寒，截瘧損痰，<br>解傷寒熱，水脹能寬。</p><small>（酒浸，切片。）</small></div>
   <h3 class="src">本草備要 <span>草部・常山</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#常山">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>宣，吐痰，截瘧，通，行水</dd><dt>性味</dt><dd>辛苦而寒，有毒。</dd><dt>功用</dt><dd>能引吐行水，祛老痰積飲</dd><dt>主治</dt><dd>專治諸瘧。</dd><dt>禁忌</dt><dd>然悍暴能損真氣，弱者慎用</dd><dt>炮製</dt><dd>酒浸蒸或炒用。</dd><dt>選品</dt><dd>雞骨者良。</dd><dt>配伍</dt><dd>栝蔞為使。忌蔥、茗。</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>可致嚴重嘔吐，過量損及胃腸與心臟；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="木通">
@@ -7129,6 +7170,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>木通性寒，小腸熱閉，<br>利竅通經，最能導滯。</p><small>（去皮。）</small></div>
   <h3 class="src">本草備要 <span>草部・木通</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#木通">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>輕，通，行水，瀉小腸火</dd><dt>性味</dt><dd>甘淡輕虛。上通心包，降心火，清肺熱</dd><dt>功用</dt><dd>下通大、小腸，膀胱，導諸濕熱由小便出……通利九竅，血脈關節。</dd><dt>主治</dt><dd>治胸中煩熱，遍身拘痛……大渴引飲……淋瀝不通……水腫浮大……口燥舌乾……喉痹咽痛……破血催生，行經下乳</dd><dt>禁忌</dt><dd>汗多者禁用</dd><dt>選品</dt><dd>藤有細孔，兩頭皆通（故通竅）。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>關木通傷腎致癌，不可作木通使用；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="通草">
@@ -7261,6 +7303,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>車前氣寒，溺澀眼赤，<br>小便能通，大便能實。</p></div>
   <h3 class="src">本草備要 <span>草部・車前草</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#車前草">讀全文 →</a></h3>
   <dl><dt>性味</dt><dd>子，甘寒。</dd><dt>功用</dt><dd>清肺、肝風熱，滲膀胱濕熱，利小便而不走氣，與茯苓同功</dd><dt>主治</dt><dd>治濕痹五淋，暑濕瀉痢……目赤障翳……催生下胎。</dd><dt>禁忌</dt><dd>人服食，須佐他藥……若單用則過瀉</dd><dt>炮製</dt><dd>酒蒸搗餅，焙研（酒蒸搗餅，入滋補藥。炒研，入利水泄瀉藥）。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>性滑利，原書載能催生下胎，孕婦慎用。</p></aside>
  </section>
 </article>
 <article class="pair" id="燈心草">
@@ -7503,6 +7546,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>瞿麥辛寒，專除淋病，<br>且能墜胎，通經立應。</p></div>
   <h3 class="src">本草備要 <span>草部・瞿麥</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#瞿麥">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>通，利水，破血</dd><dt>性味</dt><dd>苦寒。</dd><dt>功用</dt><dd>降心火，利小腸，逐膀胱邪熱，為治淋要藥</dd><dt>主治</dt><dd>破血利竅，決癰消腫，明目去翳，通經墮胎。</dd><dt>禁忌</dt><dd>性利善下，虛者慎用</dd><dt>炮製</dt><dd>用蕊、殼。</dd><dt>配伍</dt><dd>丹皮為使。惡螵蛸</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能破血墮胎，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="萹蓄">
@@ -8425,7 +8469,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 </article>
 <article class="pair" id="附子">
  <section class="card front">
-  <div class="no">草部 第 132 條</div><div class="seal">草<br>部</div>
+  <div class="no">草部 第 132 條</div><div class="seal">草<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="附子插畫：掌狀深裂葉、藍紫色盔狀花排成總狀花序的植株；旁邊是灰黑色圓錐形的鹽附子，與上寬下窄的黑順片、黃白色的白附片">
   <defs>
     <path id="c120-lf" d="M0 0 C2 -4 3 -8 3 -10 L12 -14 L8 -18 L16 -24 L8 -24 L10 -32 L4 -29 C3 -34 2 -38 0 -42 C-2 -38 -3 -34 -4 -29 L-10 -32 L-8 -24 L-16 -24 L-8 -18 L-12 -14 L-3 -10 C-3 -8 -2 -4 0 0 Z"/>
@@ -8481,12 +8525,13 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <h3 class="src">萬病回春 <span>卷一・藥性歌 第 82 首</span></h3>
   <div class="poem"><p>附子辛熱，性走不守，<br>四肢厥逆，回陽功有。</p><small>（厥冷回陽用生；引諸藥行經用麵裹火煨，去皮臍，切四片，用童便浸透，曬乾。）</small></div>
   <h3 class="src">本草備要 <span>草部・附子</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#附子">讀全文 →</a></h3>
-  <dl><dt>綱要</dt><dd>大燥，回陽，補腎命火，逐風寒濕</dd><dt>性味</dt><dd>辛甘有毒，大熱純陽。其性浮而不沉，其用走而不守，通行十二經，無所不至。</dd><dt>功用</dt><dd>能引補氣藥以復散失之元陽，引補血藥以滋不足之真陰</dd><dt>主治</dt><dd>治三陰傷寒……中寒中風……氣厥痰厥……脾泄……冷痢寒瀉……一切沉寒痼冷之證……通經墮胎</dd><dt>禁忌</dt><dd>熱霍亂者禁用</dd><dt>炮製</dt><dd>生用發散，熟用峻補</dd><dt>選品</dt><dd>附子以西川彰明赤水產者為最，皮黑體圓、底平八角、重一兩以上者良</dd><dt>配伍</dt><dd>畏人參、黃耆、甘草、防風、犀角、綠豆、童便。反貝母、半夏、栝蔞、白芨、白蘞。</dd></dl>
+  <dl><dt>綱要</dt><dd>大燥，回陽，補腎命火，逐風寒濕</dd><dt>性味</dt><dd>辛甘有毒，大熱純陽。其性浮而不沉，其用走而不守，通行十二經，無所不至。</dd><dt>功用</dt><dd>能引補氣藥以復散失之元陽，引補血藥以滋不足之真陰</dd><dt>主治</dt><dd>治三陰傷寒……中寒中風……氣厥痰厥……脾泄……冷痢寒瀉……一切沉寒痼冷之證……通經墮胎</dd><dt>禁忌</dt><dd>熱霍亂者禁用</dd><dt>炮製</dt><dd>生用發散，熟用峻補</dd><dt>配伍</dt><dd>畏人參、黃耆、甘草、防風、犀角、綠豆、童便。反貝母、半夏、栝蔞、白芨、白蘞。</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>含烏頭鹼，生品劇毒，須炮製、久煎；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="川烏">
  <section class="card front">
-  <div class="no">草部 第 132 條</div><div class="seal">草<br>部</div>
+  <div class="no">草部 第 132 條</div><div class="seal">草<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="川烏插畫：葉掌狀深裂、藍紫色盔狀花排成總狀花序的植株；旁邊是灰棕色、頂端有殘莖、中部向一側膨大的母根，與黑褐色有光澤、可見多角形環紋的製川烏片">
   <defs>
     <path id="c121-lf" d="M0 0 C1 -4 2 -7 2 -9 L9 -11 L6 -15 L13 -19 L7 -20 L11 -27 L4 -25 L5 -32 L1 -29 L0 -36 L-1 -29 L-5 -32 L-4 -25 L-11 -27 L-7 -20 L-13 -19 L-6 -15 L-9 -11 L-2 -9 C-2 -7 -1 -4 0 0 Z"/>
@@ -8529,11 +8574,12 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>川烏大熱，搜風入骨，<br>濕痹寒疼，破積之物。</p></div>
   <h3 class="src">本草備要 <span>草部・附子</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#附子">讀全文 →</a></h3>
   <dl><dt>功用</dt><dd>烏頭功同附子而稍緩。附子性重峻，溫脾逐寒；烏頭性輕疏，溫脾逐風。寒疾宜附子，風疾宜烏頭。</dd><dt>主治</dt><dd>烏附尖吐風痰，治癲癇，取其鋒銳，直達病所</dd><dt>選品</dt><dd>母為烏頭，附生者為附子，連生者為側子，細長者為天雄，兩岐者為烏喙。五物同出異名。</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>含烏頭鹼，生品劇毒，須炮製、久煎；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="白附子">
  <section class="card front">
-  <div class="no">草部 第 134 條</div><div class="seal">草<br>部</div>
+  <div class="no">草部 第 134 條</div><div class="seal">草<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="白附子插畫：由地下抽出長葉柄、葉片戟狀箭形的植株，旁有一枝暗紫色佛焰苞，中央伸出紫黑色肉穗花序；旁邊是一顆橢圓形、表面黃白色有環紋的塊莖，與數片圓形至橢圓形、切面黃白色、邊緣淡棕色的薄片">
   <defs>
     <g id="c122-lf">
@@ -8585,6 +8631,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>白附辛溫，治面百病，<br>血痹風瘡，中風諸症。</p></div>
   <h3 class="src">本草備要 <span>草部・白附子</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#白附子">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>燥，祛風濕，治面疾</dd><dt>性味</dt><dd>辛甘有毒，大熱純陽。陽明經藥，能引藥勢上行</dd><dt>功用</dt><dd>補肝虛，祛風痰</dd><dt>主治</dt><dd>治面上百病……治心痛血痹，諸風冷氣，中風失音，陰下濕癢。</dd><dt>炮製</dt><dd>炮用</dd><dt>選品</dt><dd>根如草烏之小者，長寸許，皺紋有節</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>生品可致口舌麻木、咽喉腫痛；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="補骨脂">
@@ -8697,6 +8744,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>破故紙溫，腰膝痠痛，<br>興陽固精，鹽酒妙用。</p><small>（即補骨脂。）</small></div>
   <h3 class="src">本草備要 <span>草部・破故紙</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#破故紙">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>燥，補命火</dd><dt>性味</dt><dd>辛苦大溫。入心包、命門。</dd><dt>功用</dt><dd>補相火以通君火，暖丹田，壯元陽，縮小便（亦治遺尿）。</dd><dt>主治</dt><dd>治五勞七傷……腰膝冷痛，腎冷精流，腎虛泄瀉</dd><dt>炮製</dt><dd>酒浸蒸用，亦有童便乳浸、鹽水炒者。</dd><dt>配伍</dt><dd>得胡桃、胡麻良。惡甘草</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>有肝損傷病例報告，並增加皮膚光敏感；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="肉蓯蓉">
@@ -9045,7 +9093,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 </article>
 <article class="pair" id="仙茅">
  <section class="card front">
-  <div class="no">草部 第 140 條</div><div class="seal">草<br>部</div>
+  <div class="no">草部 第 140 條</div><div class="seal">草<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="仙茅插畫：披針形基生葉叢生、近地面開黃色六瓣花的植株，下有直立根莖；旁邊是黑褐色圓柱形根莖段，表面有縱溝、皺紋與細孔狀根痕，斷面淡褐色">
 <defs><linearGradient id="c128-rz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d5845"/><stop offset="1" stop-color="#40322a"/></linearGradient>
 <g id="c128-fl"><path d="M0 0C0.9 0 2.1 -2.5 2.6 -4C3.1 -5.5 3.4 -7.2 3 -9C2.6 -10.8 1 -15 0 -15C-1 -15 -2.6 -10.8 -3 -9C-3.4 -7.2 -3.1 -5.5 -2.6 -4C-2.1 -2.5 -0.9 0 0 0Z" transform="rotate(0)" fill="#f2c832" stroke="#b98f16" stroke-width=".6"/><path d="M0 0C0.9 0 2.1 -2.5 2.6 -4C3.1 -5.5 3.4 -7.2 3 -9C2.6 -10.8 1 -15 0 -15C-1 -15 -2.6 -10.8 -3 -9C-3.4 -7.2 -3.1 -5.5 -2.6 -4C-2.1 -2.5 -0.9 0 0 0Z" transform="rotate(60)" fill="#f2c832" stroke="#b98f16" stroke-width=".6"/><path d="M0 0C0.9 0 2.1 -2.5 2.6 -4C3.1 -5.5 3.4 -7.2 3 -9C2.6 -10.8 1 -15 0 -15C-1 -15 -2.6 -10.8 -3 -9C-3.4 -7.2 -3.1 -5.5 -2.6 -4C-2.1 -2.5 -0.9 0 0 0Z" transform="rotate(120)" fill="#f2c832" stroke="#b98f16" stroke-width=".6"/><path d="M0 0C0.9 0 2.1 -2.5 2.6 -4C3.1 -5.5 3.4 -7.2 3 -9C2.6 -10.8 1 -15 0 -15C-1 -15 -2.6 -10.8 -3 -9C-3.4 -7.2 -3.1 -5.5 -2.6 -4C-2.1 -2.5 -0.9 0 0 0Z" transform="rotate(180)" fill="#f2c832" stroke="#b98f16" stroke-width=".6"/><path d="M0 0C0.9 0 2.1 -2.5 2.6 -4C3.1 -5.5 3.4 -7.2 3 -9C2.6 -10.8 1 -15 0 -15C-1 -15 -2.6 -10.8 -3 -9C-3.4 -7.2 -3.1 -5.5 -2.6 -4C-2.1 -2.5 -0.9 0 0 0Z" transform="rotate(240)" fill="#f2c832" stroke="#b98f16" stroke-width=".6"/><path d="M0 0C0.9 0 2.1 -2.5 2.6 -4C3.1 -5.5 3.4 -7.2 3 -9C2.6 -10.8 1 -15 0 -15C-1 -15 -2.6 -10.8 -3 -9C-3.4 -7.2 -3.1 -5.5 -2.6 -4C-2.1 -2.5 -0.9 0 0 0Z" transform="rotate(300)" fill="#f2c832" stroke="#b98f16" stroke-width=".6"/><path d="M0 0V-6" transform="rotate(30)" stroke="#d79a1c" stroke-width="1.1"/><path d="M0 0V-6" transform="rotate(90)" stroke="#d79a1c" stroke-width="1.1"/><path d="M0 0V-6" transform="rotate(150)" stroke="#d79a1c" stroke-width="1.1"/><path d="M0 0V-6" transform="rotate(210)" stroke="#d79a1c" stroke-width="1.1"/><path d="M0 0V-6" transform="rotate(270)" stroke="#d79a1c" stroke-width="1.1"/><path d="M0 0V-6" transform="rotate(330)" stroke="#d79a1c" stroke-width="1.1"/><circle r="1.8" fill="#a8b04a"/></g></defs>
@@ -9079,6 +9127,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>仙茅味辛。腰足攣痹。<br>虛損勞傷。陽道興起。</p></div>
   <h3 class="src">本草備要 <span>草部・仙茅</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#仙茅">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>燥，補腎命</dd><dt>性味</dt><dd>辛熱有小毒。</dd><dt>功用</dt><dd>助命火，益陽道，明耳目，補虛勞。</dd><dt>主治</dt><dd>治失溺無子，心腹冷氣不能食（溫胃），腰腳冷痹不能行</dd><dt>禁忌</dt><dd>相火盛者忌服。</dd><dt>形態</dt><dd>葉如茅而略闊，根如小指，黃白多涎。</dd><dt>炮製</dt><dd>竹刀去皮，切，糯米泔浸，去赤汁，出毒用。忌鐵</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>過量或久服可致舌腫、嘔吐、腹瀉、四肢發冷。</p></aside>
  </section>
 </article>
 <article class="pair" id="淫羊藿">
@@ -9694,6 +9743,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>蒺藜味苦，療瘡瘙癢，<br>白癜頭瘡，翳除目朗。</p></div>
   <h3 class="src">本草備要 <span>草部・蒺藜子</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#蒺藜子">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>平補肝腎</dd><dt>性味</dt><dd>苦溫補腎，辛溫瀉肺氣而散肝風，益精明目</dd><dt>主治</dt><dd>治虛勞腰痛，遺精帶下，咳逆肺痿，乳閉癥瘕……催生墮胎（刺蒺藜主惡血，故能破症下胎）</dd><dt>炮製</dt><dd>去刺，酒拌蒸（風家宜刺蒺藜，補腎則沙苑者為優）</dd><dt>選品</dt><dd>沙苑蒺藜　綠色似腎（故補腎）……刺蒺藜　三角有刺。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>原書載能催生墮胎，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="使君子">
@@ -9768,6 +9818,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>使君甘溫，消疳清濁，<br>瀉利諸蟲，總能除卻。</p><small>（煨去殼，取肉用。）</small></div>
   <h3 class="src">本草備要 <span>草部・使君子</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#使君子">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>補脾，殺蟲，消積</dd><dt>性味</dt><dd>甘溫。</dd><dt>功用</dt><dd>健脾胃，除虛熱，殺臟蟲。</dd><dt>主治</dt><dd>治五疳便濁，瀉痢瘡癬，為小兒諸病要藥</dd><dt>禁忌</dt><dd>忌飲熱茶，犯之作瀉。</dd><dt>選品</dt><dd>出閩蜀，五瓣有稜，內仁如榧。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>過量或生食可致呃逆、暈眩、嘔吐。</p></aside>
  </section>
 </article>
 <article class="pair" id="益智仁">
@@ -9986,6 +10037,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>肉蔻辛溫，脾胃虛冷，<br>瀉利不休，功可立等。</p><small>（麵裹煨熟，切碎，紙包，捶去油。）</small></div>
   <h3 class="src">本草備要 <span>草部・肉豆蔻</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#肉豆蔻">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>燥脾，澀腸</dd><dt>性味</dt><dd>辛溫氣香。</dd><dt>功用</dt><dd>理脾暖胃，下氣調中，逐冷祛痰，消食解酒。</dd><dt>主治</dt><dd>治積冷心腹脹痛……中惡吐沫，小兒吐逆，乳食不下。又能澀大腸，止虛瀉冷痢（初起忌用）。</dd><dt>炮製</dt><dd>糯米粉裹，煨熟用。忌鐵。</dd><dt>選品</dt><dd>出嶺南。似草蔻，外有皺紋，內有斑紋。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>過量可致幻覺、心跳加快、抽搐。</p></aside>
  </section>
 </article>
 <article class="pair" id="草豆蔻">
@@ -10219,6 +10271,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>木香微溫，散滯和胃，<br>諸氣能調，行肝瀉肺。</p></div>
   <h3 class="src">本草備要 <span>草部・木香</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#木香">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>宣，行氣</dd><dt>性味</dt><dd>辛苦而溫。三焦氣分之藥</dd><dt>功用</dt><dd>能升降諸氣，泄肺氣，疏肝氣，和脾氣</dd><dt>主治</dt><dd>治一切氣痛，九種心痛……嘔逆反胃，霍亂瀉痢，後重……癃閉，痰壅氣結，痃癖症塊……消食安胎</dd><dt>禁忌</dt><dd>過服損真氣</dd><dt>炮製</dt><dd>磨汁用。東垣用黃連制，亦有蒸用，麵裹煨用者（煨用實腸止瀉）。畏火。</dd><dt>選品</dt><dd>番舶上來，形如枯骨，味苦黏舌者良</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>勿與今稱「青木香」者混用，後者有腎毒性與致癌性。</p></aside>
  </section>
 </article>
 <article class="pair" id="藿香">
@@ -10702,7 +10755,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 </article>
 <article class="pair" id="山豆根">
  <section class="card front">
-  <div class="no">草部 第 166 條</div><div class="seal">草<br>部</div>
+  <div class="no">草部 第 166 條</div><div class="seal">草<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="山豆根插畫：越南槐的枝條，奇數羽狀複葉有多對卵形小葉，枝端有黃色總狀花序與串珠狀莢果；旁邊是一段彎曲的棕褐色根，與數片斜切的長橢圓形飲片，外皮棕褐色，斷面淡黃色">
   <defs>
     <path id="c152-lf" d="M0 0 C3 -2 4 -6 0 -10 C-4 -6 -3 -2 0 0 Z"/>
@@ -10753,6 +10806,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>山豆根苦，療咽腫痛，<br>敷蛇蟲傷，可救急用。</p><small>（俗名金鑰匙。用根，口嚼汁，吞，止咽喉腫痛。）</small></div>
   <h3 class="src">本草備要 <span>草部・山豆根</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#山豆根">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉熱，解毒</dd><dt>性味</dt><dd>苦寒。</dd><dt>功用</dt><dd>瀉心火以保金氣，去肺，大腸之風熱……消腫止痛。</dd><dt>主治</dt><dd>治喉癰喉風，齦腫齒痛（含之咽汁），喘滿熱咳，腹痛下痢，五痔諸瘡。解諸藥毒，敷禿瘡、蛇狗蜘蛛傷</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>過量可致嘔吐、頭暈，嚴重時抽搐、呼吸抑制。</p></aside>
  </section>
 </article>
 <article class="pair" id="牛蒡子">
@@ -10960,11 +11014,12 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>漏蘆性寒，祛惡瘡毒，<br>補血排膿，生肌長肉。</p></div>
   <h3 class="src">本草備要 <span>草部・漏蘆</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#漏蘆">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉熱，解毒</dd><dt>性味</dt><dd>咸軟堅，苦下泄，寒勝熱。入胃、大腸，通肺、小腸。</dd><dt>功用</dt><dd>散熱解毒，通經下乳，排膿止血，生肌殺蟲。</dd><dt>主治</dt><dd>治遺精尿血，癰疽發背（古方以漏蘆湯為稱首），及預解時行痘疹毒</dd><dt>炮製</dt><dd>甘草拌蒸。</dd><dt>選品</dt><dd>出閩中，莖如油麻，枯黑如漆者真。</dd><dt>配伍</dt><dd>連翹為使。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能通經，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="貫眾">
  <section class="card front">
-  <div class="no">草部 第 170 條</div><div class="seal">草<br>部</div>
+  <div class="no">草部 第 170 條</div><div class="seal">草<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="貫眾插畫：左為粗莖鱗毛蕨，大型二回羽裂葉簇生成漏斗狀，葉柄密被棕色鱗片；右為密生葉柄殘基與鱗片的倒卵形根莖及切片，切面有黃白色維管束小點排列成環">
 <defs><g id="c155-a"><path d="M0.7 -27.2l-0.4-1.8-0.8 1.7-0.5-1.4-0.7 1.4-0.6-1.2-0.6 1.2-0.7-1-0.7 1.4-0.3 1.6 1.1-0.4-0.1 1.3 1.2-0.6-0.3 1.6 1.3-0.9-0.4 1.8 1.4-1.2ZM-0.3 -27.2l0.5-1.8 0.7 1.8 0.6-1.5 0.6 1.5 0.7-1.2 0.5 1.2 0.8-1 0.6 1.5 0.2 1.5-1.1-0.4 0.2 1.4-1.2-0.7 0.2 1.6-1.3-1 0.3 1.9-1.3-1.2ZM0.9 -35l-1-1.9-0.9 1.6-1.1-1.6-0.8 1.4-1.2-1.5-0.8 1.2-1.2-1.2-0.8 1.4-0.2 1.6 1.7-0.2-0.1 1.4 1.8-0.5-0.2 1.7 1.9-0.7-0.2 1.8 1.9-0.9ZM-0.2 -35l1-1.9 0.9 1.7 1.1-1.6 0.8 1.4 1.2-1.4 0.7 1.2 1.3-1.1 0.8 1.3 0.1 1.7-1.7-0.3 0 1.4-1.7-0.5 0.1 1.6-1.8-0.8 0.1 1.9-1.9-1ZM1.1 -42.2l-1.3-2.1-1.1 1.6-1.4-1.8-1 1.3-1.5-1.5-0.9 1.1-1.6-1.4-1 1.4 0 1.6 2 0 0 1.4 2.2-0.3-0.1 1.7 2.2-0.6-0.1 2 2.3-0.8ZM-0.1 -42.2l1.4-2 1 1.6 1.5-1.7 0.9 1.3 1.6-1.5 0.8 1.2 1.7-1.3 0.9 1.4 0 1.6-2.1-0.1-0.1 1.4-2.1-0.4 0 1.7-2.2-0.6 0.1 1.9-2.3-0.9ZM1.3 -49.2l-1.6-2.2-1.2 1.5-1.7-1.9-1.1 1.2-1.8-1.7-1 1.1-1.9-1.5-1.1 1.3 0 1.6 2.4 0.2 0 1.4 2.5-0.1 0 1.7 2.6-0.4-0.1 2 2.6-0.7ZM0 -49.2l1.8-2.2 1.1 1.7 1.8-1.9 1 1.3 1.9-1.6 0.9 1.1 2-1.4 1 1.3-0.1 1.7-2.3 0-0.2 1.4-2.5-0.2 0 1.7-2.6-0.5 0 1.9-2.6-0.7ZM1.5 -56l-1.9-2.4-1.3 1.5-2-2.2-1.2 1.3-2-1.9-1.1 1-2.2-1.6-1.2 1.2 0 1.7 2.7 0.3 0.2 1.4 2.8 0.1 0 1.7 2.9-0.2-0.1 2 3-0.5ZM0.2 -56.1l2-2.3 1.2 1.6 2.1-2 1.1 1.3 2.2-1.7 1.1 1 2.2-1.5 1.1 1.3-0.1 1.7-2.7 0.2-0.2 1.4-2.8-0.1-0.1 1.7-2.9-0.4-0.1 2-2.9-0.6ZM1.7 -62.8l-2.1-2.6-1.4 1.5-2.2-2.3-1.3 1.2-2.3-2-1.2 0.9-2.4-1.8-1.3 1.2 0.1 1.7 2.9 0.5 0.2 1.5 3.1 0.2 0.1 1.7 3.1 0 0 2 3.3-0.3ZM0.4 -62.9l2.3-2.4 1.3 1.6 2.4-2.1 1.2 1.2 2.4-1.8 1.1 1 2.6-1.6 1.2 1.2-0.2 1.7-3 0.3-0.3 1.5-3.1 0-0.2 1.7-3.1-0.2-0.1 2-3.3-0.5ZM2 -69.5l-2.4-2.7-1.4 1.4-2.5-2.5-1.4 1.2-2.5-2.2-1.3 0.9-2.7-1.9-1.3 1.1 0.1 1.7 3.2 0.7 0.2 1.5 3.4 0.4 0.1 1.8 3.4 0.1 0 2 3.6-0.1ZM0.6 -69.6l2.6-2.5 1.3 1.5 2.7-2.2 1.3 1.2 2.7-2 1.2 1 2.8-1.7 1.3 1.2-0.3 1.7-3.3 0.4-0.3 1.5-3.4 0.2-0.2 1.7-3.4-0.1-0.2 2-3.5-0.4ZM2.3 -76.2l-2.6-2.8-1.6 1.3-2.6-2.6-1.5 1.1-2.8-2.3-1.3 0.8-2.9-2.1-1.5 1.1 0.2 1.8 3.5 0.8 0.2 1.5 3.6 0.6 0.2 1.8 3.7 0.3 0 2.1 3.8 0ZM0.9 -76.2l2.8-2.7 1.4 1.5 2.9-2.3 1.4 1.2 2.9-2.1 1.3 0.9 3.1-1.8 1.3 1.1-0.3 1.8-3.5 0.5-0.4 1.6-3.6 0.2-0.3 1.8-3.8 0-0.2 2.1-3.8-0.3ZM2.6 -82.8l-2.8-3-1.6 1.3-2.9-2.7-1.6 1-2.9-2.5-1.5 0.8-3.1-2.3-1.5 1.1 0.2 1.8 3.7 1 0.3 1.5 3.8 0.8 0.2 1.8 4 0.5 0 2.1 4.1 0.2ZM1.1 -82.8l3.1-2.8 1.5 1.5 3.1-2.5 1.4 1.2 3.3-2.3 1.3 0.9 3.3-1.9 1.4 1.1-0.3 1.8-3.8 0.7-0.4 1.5-3.9 0.4-0.4 1.8-4 0.1-0.2 2.1-4.1-0.1ZM2.9 -89.3l-3-3.2-1.7 1.3-3.2-3-1.6 1-3.2-2.7-1.5 0.7-3.4-2.4-1.6 0.9 0.2 1.9 4 1.2 0.4 1.6 4.1 0.9 0.2 1.9 4.2 0.7 0.1 2.1 4.4 0.5ZM1.4 -89.4l3.3-2.8 1.6 1.3 3.4-2.6 1.5 1.2 3.5-2.4 1.5 0.9 3.5-2.1 1.6 1.1-0.5 1.8-4 0.8-0.5 1.6-4.2 0.5-0.4 1.8-4.3 0.3-0.3 2.1-4.4 0ZM3.3 -95.8l-2.8-3.1-1.8 1.2-2.9-2.9-1.6 0.9-3.1-2.6-1.4 0.7-3.2-2.4-1.6 0.9 0.1 1.8 3.9 1.2 0.2 1.6 4 1 0.1 1.8 4.1 0.7 0.1 2.1 4.2 0.5ZM1.7 -95.9l3.2-2.8 1.5 1.4 3.3-2.6 1.5 1.1 3.3-2.3 1.4 0.9 3.4-2.1 1.5 1.1-0.4 1.8-3.9 0.8-0.4 1.5-4.1 0.6-0.3 1.8-4.1 0.2-0.3 2.1-4.2 0ZM3.6 -102.2l-2.5-3.1-1.7 1.2-2.7-2.9-1.6 1-2.8-2.6-1.4 0.7-3-2.3-1.5 0.9 0.1 1.8 3.6 1.1 0.2 1.6 3.7 0.9 0.1 1.9 3.8 0.6 0 2.1 4 0.4ZM2.1 -102.3l2.8-2.8 1.6 1.4 3-2.5 1.4 1.1 3.1-2.3 1.4 0.9 3.2-2 1.4 1.1-0.3 1.8-3.7 0.7-0.4 1.6-3.8 0.4-0.3 1.8-3.9 0.2-0.1 2.1-4.1 0ZM4 -108.6l-2.2-3-1.7 1.2-2.4-2.8-1.5 1-2.5-2.5-1.4 0.8-2.6-2.3-1.5 0.9 0 1.8 3.3 1.1 0.1 1.5 3.5 0.8-0.1 1.8 3.6 0.6-0.1 2 3.7 0.3ZM2.4 -108.7l2.6-2.7 1.5 1.4 2.7-2.5 1.4 1.2 2.8-2.2 1.3 0.9 2.9-1.9 1.3 1.1-0.2 1.7-3.4 0.7-0.3 1.5-3.5 0.4-0.2 1.8-3.6 0.1-0.1 2.1-3.8-0.2ZM4.4 -115l-1.9-2.9-1.6 1.3-2-2.6-1.5 1-2.1-2.4-1.3 0.7-2.4-2.1-1.4 1-0.1 1.7 3 0.9 0 1.6 3.2 0.6-0.2 1.8 3.3 0.4-0.2 2 3.4 0.2ZM2.8 -115.1l2.2-2.6 1.5 1.4 2.3-2.3 1.3 1.2 2.5-2.1 1.2 0.9 2.6-1.8 1.3 1.1-0.1 1.8-3.1 0.5-0.2 1.5-3.2 0.3-0.1 1.7-3.4 0.1 0 2-3.4-0.2ZM4.6 -120.9l-1.7-2.4-1.3 0.9-1.8-2.2-1.2 0.7-1.9-2-1.1 0.5-2-1.8-1.2 0.6 0 1.4 2.6 0.9 0.1 1.2 2.6 0.7 0 1.4 2.8 0.6-0.2 1.5 2.9 0.4ZM3.4 -121l2-2.1 1.1 1 2.1-1.9 1.1 0.8 2.2-1.7 1 0.7 2.2-1.6 1.1 0.8-0.2 1.4-2.6 0.5-0.2 1.2-2.8 0.4-0.1 1.3-2.9 0.2 0 1.6-2.9 0ZM5.1 -127.2l-1.3-2.2-1.2 0.9-1.4-1.9-1.1 0.7-1.5-1.8-1 0.5-1.6-1.6-1.1 0.7-0.1 1.3 2.1 0.7 0 1.2 2.3 0.5-0.2 1.3 2.4 0.4-0.3 1.5 2.5 0.1ZM3.8 -127.3l1.6-2 1 1.1 1.7-1.8 1 0.9 1.7-1.6 0.9 0.7 1.8-1.3 1 0.8 0 1.3-2.3 0.4-0.1 1.1-2.3 0.3 0 1.3-2.4 0 0 1.5-2.5-0.2ZM5.6 -133.5l-0.9-1.9-1.1 0.9-1-1.7-1 0.8-1-1.6-0.9 0.6-1.2-1.3-1 0.7-0.2 1.2 1.7 0.5-0.2 1.1 1.9 0.3-0.3 1.2 2 0.2-0.4 1.4 2-0.1ZM4.2 -133.6l1.1-1.8 1 1.1 1.2-1.5 0.9 0.9 1.3-1.4 0.7 0.7 1.4-1.2 0.9 0.9 0.1 1.3-1.8 0.2 0 1.1-1.9 0 0.1 1.3-2-0.2 0.2 1.5-2-0.4ZM6 -139.8l-0.3-1.6-1 1-0.5-1.4-0.9 0.8-0.6-1.3-0.8 0.7-0.7-1.1-0.9 0.8-0.4 1.2 1.3 0.2-0.3 1 1.4 0-0.4 1.2 1.5-0.2-0.5 1.4 1.6-0.3ZM4.7 -139.9l0.6-1.5 0.8 1.1 0.7-1.3 0.8 0.9 0.8-1.1 0.7 0.8 0.8-1 0.8 0.9 0.2 1.2-1.3 0 0.1 1.1-1.4-0.2 0.3 1.2-1.5-0.4 0.3 1.4-1.5-0.5Z" stroke-width=".5"/><path d="M0 0L0 -12.5L0.2 -24.9L0.4 -37.4L0.7 -49.8L1 -62.1L1.5 -74.4L2 -86.7L2.7 -99L3.4 -111.2L4.2 -123.4L5 -135.6L6 -147.8" fill="none" stroke="#8a7a45" stroke-width="1.4"/><path d="M0 0L0 -3.7L0 -7.5L0 -11.2L0.1 -15L0.1 -18.7L0.1 -22.4L0.2 -26.2" fill="none" stroke="#7d5a2e" stroke-width="3"/><path d="M0 -1.9l-3.2 -3.7M0 -1.9l4.2 -2.5M0 -3.7l-3.8 -2.9M0 -3.7l4 -3.6M0 -5.6l-3.2 -2.1M0 -5.6l4.3 -2.9M0 -7.5l-4.2 -2M0 -7.5l3.7 -3.4M0 -9.4l-3.4 -3.9M0 -9.4l4.4 -2.1M0 -11.2l-3 -3.1M0 -11.2l4.5 -2.8M0 -13.1l-3.3 -2.8M0 -13.1l3 -2.4M0.1 -15l-3.7 -3M0.1 -15l3.4 -2.5M0.1 -16.8l-3.4 -2.9M0.1 -16.8l3.5 -2M0.1 -18.7l-4.3 -3.1M0.1 -18.7l4 -2.4M0.1 -20.6l-4.6 -3.7M0.1 -20.6l3.2 -2.7M0.1 -22.4l-4.2 -3.4M0.1 -22.4l4.5 -2.8M0.2 -24.3l-4.3 -3.3M0.2 -24.3l3.5 -3.2M0.2 -26.2l-4.4 -3.7M0.2 -26.2l3.8 -3.2M0.2 -28l-3.1 -2.5M0.2 -28l4.3 -2.8" stroke="#a5733a" stroke-width="1.1"/></g><g id="c155-b"><path d="M1.9 -26.8l-0.2-1.7-1 1.6-0.4-1.5-0.8 1.3-0.5-1.2-0.7 1.1-0.6-1-0.8 1.3-0.4 1.6 1.1-0.3-0.3 1.3 1.3-0.6-0.4 1.6 1.3-0.8-0.5 1.8 1.5-1ZM0.9 -26.9l0.6-1.7 0.6 1.8 0.7-1.4 0.5 1.5 0.8-1.1 0.4 1.2 0.8-0.8 0.6 1.5 0 1.6-1-0.6 0 1.4-1.1-0.8 0 1.6-1.1-1.1 0.1 1.9-1.2-1.3ZM2.9 -34.2l-0.8-2.1-1.1 1.6-0.8-1.8-1.1 1.3-0.9-1.6-0.9 1-1.1-1.2-1 1.2-0.4 1.6 1.7 0-0.2 1.4 1.8-0.3-0.3 1.6 1.9-0.5-0.5 1.9 2.1-0.7ZM1.8 -34.4l1.2-1.7 0.7 1.7 1.3-1.5 0.6 1.5 1.4-1.2 0.6 1.3 1.4-1 0.6 1.5-0.1 1.6-1.6-0.4-0.2 1.3-1.7-0.7-0.1 1.6-1.7-0.9 0 1.9-1.8-1.3ZM3.9 -41.1l-1-2.2-1.3 1.4-1.1-2-1.1 1.2-1.3-1.8-1 0.9-1.4-1.5-1.2 1.2-0.3 1.6 2.1 0.3-0.2 1.4 2.1 0-0.3 1.6 2.3-0.2-0.4 1.9 2.4-0.5ZM2.8 -41.3l1.7-1.8 0.7 1.8 1.7-1.5 0.8 1.5 1.7-1.3 0.7 1.2 1.8-1 0.7 1.5-0.2 1.6-2-0.4-0.3 1.4-2.1-0.7-0.2 1.7-2.1-1-0.2 1.9-2.1-1.2ZM5.2 -47.7l-1.2-2.4-1.5 1.3-1.3-2.3-1.3 1.1-1.5-2-1.2 0.9-1.6-1.8-1.3 1.1-0.2 1.6 2.3 0.6-0.2 1.4 2.5 0.3-0.3 1.7 2.6 0-0.5 1.9 2.8-0.1ZM4 -47.9l2-1.8 0.9 1.7 2.1-1.5 0.7 1.5 2.2-1.3 0.7 1.2 2.2-1 0.8 1.5-0.4 1.6-2.3-0.4-0.4 1.4-2.4-0.7-0.4 1.7-2.4-0.9-0.3 1.9-2.5-1.2ZM6.6 -54.1l-1.4-2.7-1.6 1.2-1.5-2.4-1.4 0.9-1.7-2.2-1.2 0.8-1.9-2-1.4 0.9-0.3 1.7 2.6 0.8-0.1 1.5 2.7 0.6-0.3 1.6 2.9 0.4-0.5 1.9 3.1 0.2ZM5.3 -54.4l2.5-1.8 0.8 1.8 2.5-1.6 0.8 1.5 2.5-1.3 0.8 1.2 2.5-1 0.9 1.5-0.5 1.6-2.7-0.4-0.5 1.4-2.7-0.6-0.4 1.6-2.8-0.9-0.4 1.9-2.8-1.2ZM8.1 -60.4l-1.5-2.9-1.7 1.1-1.6-2.7-1.6 0.9-1.8-2.5-1.3 0.7-2-2.3-1.5 0.9-0.3 1.7 2.8 1.1-0.2 1.5 3 0.8-0.3 1.8 3.1 0.6-0.5 2 3.3 0.4ZM6.9 -60.7l2.7-1.8 0.9 1.8 2.8-1.6 0.9 1.5 2.8-1.3 0.9 1.2 2.8-1 0.9 1.5-0.5 1.6-3-0.3-0.6 1.3-3-0.6-0.6 1.6-3-0.9-0.6 1.9-3-1.2ZM9.8 -66.5l-1.6-3.2-1.8 1-1.8-2.9-1.6 0.7-1.9-2.7-1.5 0.6-2.1-2.6-1.6 0.8-0.3 1.7 3 1.4-0.2 1.6 3.2 1.1-0.4 1.8 3.4 0.9-0.5 2 3.5 0.8ZM8.5 -66.9l3.1-1.8 1 1.8 3.1-1.6 0.9 1.6 3.1-1.3 1 1.2 3.1-1 1 1.5-0.7 1.7-3.3-0.5-0.7 1.4-3.3-0.7-0.6 1.7-3.3-1-0.7 2-3.3-1.3ZM11.7 -72.5l-1.7-3.4-1.9 0.8-1.9-3.2-1.7 0.7-2-3-1.6 0.4-2.2-2.7-1.7 0.6-0.3 1.8 3.1 1.7-0.1 1.5 3.3 1.5-0.3 1.8 3.5 1.3-0.6 2 3.7 1ZM10.4 -73l3.4-1.7 1 1.8 3.4-1.6 1 1.6 3.4-1.3 1 1.3 3.4-1 1 1.5-0.8 1.6-3.5-0.4-0.8 1.4-3.6-0.8-0.7 1.7-3.6-1-0.7 1.9-3.7-1.2ZM13.7 -78.4l-1.8-3.7-1.9 0.7-2-3.4-1.7 0.5-2.2-3.2-1.6 0.3-2.3-3.1-1.8 0.6-0.3 1.8 3.3 2-0.2 1.6 3.5 1.8-0.4 1.8 3.6 1.6-0.5 2 3.8 1.4ZM12.4 -78.9l3.6-1.8 1.1 1.8 3.7-1.4 1 1.5 3.8-1.2 1 1.3 3.7-1 1 1.5-0.8 1.7-3.8-0.5-0.9 1.3-3.8-0.7-0.9 1.6-3.8-1-0.9 1.9-3.8-1.3ZM15.9 -84.3l-1.9-3.9-2 0.6-2-3.8-1.9 0.5-2.2-3.6-1.7 0.2-2.4-3.4-1.8 0.4-0.4 1.9 3.4 2.3-0.2 1.7 3.6 2.2-0.4 1.8 3.9 2-0.6 2 4 1.8ZM14.5 -84.8l4-1.7 1.1 1.8 4.1-1.4 1.1 1.5 4-1.1 1.1 1.3 4.1-0.9 1.1 1.5-1 1.6-4.1-0.5-1 1.3-4.1-0.8-1 1.7-4.1-1.1-1 1.9-4.1-1.4ZM18.2 -90l-1.6-3.9-2 0.6-1.8-3.8-1.8 0.4-2-3.5-1.6 0.2-2.2-3.4-1.8 0.4-0.5 1.7 3.2 2.4-0.3 1.7 3.4 2.2-0.5 1.8 3.7 2-0.7 2 3.8 1.8ZM16.8 -90.6l3.9-1.6 1 1.8 3.9-1.3 1.1 1.5 3.9-1 1 1.3 3.9-0.9 1 1.6-0.9 1.6-4-0.6-0.9 1.3-4-0.9-0.9 1.7-4-1.2-0.9 1.9-4-1.4ZM20.7 -95.6l-1.3-3.8-2 0.5-1.5-3.6-1.8 0.3-1.7-3.4-1.6 0.2-1.9-3.3-1.8 0.3-0.6 1.7 3 2.4-0.4 1.5 3.2 2.2-0.6 1.7 3.4 2-0.8 2 3.6 1.8ZM19.2 -96.2l3.7-1.6 1 1.8 3.7-1.3 0.9 1.6 3.7-1 1 1.3 3.7-0.7 0.9 1.5-0.9 1.6-3.7-0.7-0.9 1.4-3.7-1-1 1.6-3.7-1.2-0.9 1.9-3.7-1.5ZM23.3 -101.1l-0.9-3.7-2 0.5-1.2-3.4-1.8 0.3-1.3-3.3-1.6 0.2-1.6-3.1-1.7 0.3-0.7 1.6 2.7 2.3-0.5 1.4 2.9 2.1-0.7 1.7 3.1 1.9-1 1.8 3.4 1.7ZM21.8 -101.8l3.5-1.6 0.8 1.9 3.4-1.2 0.9 1.6 3.4-1 0.9 1.3 3.4-0.7 0.8 1.6-0.8 1.6-3.5-0.7-0.8 1.3-3.4-1-0.9 1.6-3.4-1.3-0.9 1.8-3.4-1.5ZM26.1 -106.6l-0.6-3.4-2 0.5-0.8-3.2-1.7 0.3-1.1-3-1.5 0.1-1.2-2.8-1.7 0.3-0.9 1.5 2.4 2.1-0.6 1.4 2.6 1.9-0.8 1.5 2.8 1.7-1 1.8 3 1.5ZM24.6 -107.4l3.1-1.4 0.7 1.9 3.1-1.2 0.7 1.6 3.1-0.9 0.8 1.3 3.1-0.7 0.7 1.6-0.8 1.6-3.1-0.8-0.8 1.3-3-1-0.8 1.5-3-1.3-0.8 1.9-3.1-1.6ZM28.6 -111.7l-0.6-2.9-1.5 0.3-0.7-2.8-1.4 0.2-0.9-2.7-1.2 0-1-2.5-1.4 0.1-0.6 1.2 2 2-0.5 1.1 2.1 1.8-0.6 1.2 2.3 1.7-0.8 1.3 2.5 1.6ZM27.5 -112.3l2.7-1.1 0.6 1.5 2.7-0.9 0.6 1.2 2.7-0.6 0.6 1 2.7-0.4 0.7 1.2-0.8 1.1-2.6-0.6-0.7 0.9-2.6-0.8-0.8 1.2-2.6-1-0.7 1.3-2.6-1.2ZM31.6 -117l-0.2-2.5-1.5 0.3-0.3-2.4-1.3 0.1-0.6-2.2-1.1 0-0.7-2.1-1.3 0.1-0.7 1.1 1.6 1.6-0.6 1 1.8 1.5-0.7 1.1 2 1.4-0.9 1.2 2.1 1.3ZM30.5 -117.7l2.3-1 0.5 1.4 2.2-0.8 0.5 1.2 2.3-0.6 0.5 1 2.2-0.4 0.5 1.2-0.6 1.1-2.2-0.6-0.6 1-2.2-0.9-0.6 1.2-2.2-1.1-0.6 1.4-2.1-1.3ZM34.8 -122.2l0.1-2.1-1.4 0.3 0-2-1.3 0.3-0.2-1.9-1.1 0.1-0.4-1.7-1.2 0.2-0.8 0.9 1.3 1.3-0.6 0.8 1.5 1.2-0.9 0.9 1.7 1.1-1 1 1.9 1ZM33.7 -122.9l1.8-1.1 0.3 1.4 1.8-0.8 0.4 1.2 1.7-0.6 0.4 1 1.7-0.4 0.4 1.2-0.5 1.2-1.7-0.7-0.5 1-1.7-0.9-0.5 1.2-1.6-1.1-0.6 1.4-1.6-1.2ZM38.1 -127.4l0.5-1.6-1.4 0.4 0.3-1.5-1.2 0.3 0.1-1.4-1 0.2-0.1-1.3-1.2 0.3-0.9 0.8 1.1 0.8-0.8 0.7 1.2 0.7-0.9 0.8 1.4 0.7-1.1 0.9 1.5 0.5ZM37 -128.1l1.3-1.1 0.2 1.4 1.2-0.8 0.2 1.2 1.3-0.6 0.2 1 1.2-0.5 0.2 1.2-0.4 1.2-1.1-0.7-0.4 1-1.1-0.8-0.4 1.2-1.1-1.1-0.4 1.4-1.1-1.2Z" stroke-width=".5"/><path d="M0 0L0.3 -12.4L1.2 -24.6L2.6 -36.5L4.7 -48.2L7.3 -59.8L10.5 -71.1L14.3 -82.1L18.7 -93L23.6 -103.6L29.2 -114.1L35.3 -124.3L42 -134.2" fill="none" stroke="#8a7a45" stroke-width="1.4"/><path d="M0 0L0 -3.7L0.1 -7.5L0.2 -11.2L0.4 -14.8L0.7 -18.5L0.9 -22.1L1.3 -25.8" fill="none" stroke="#7d5a2e" stroke-width="3"/><path d="M0 -1.9l-4.5 -3.9M0 -1.9l3.1 -2.2M0 -3.7l-4.3 -3.5M0 -3.7l4.1 -2.6M0.1 -5.6l-4 -3.2M0.1 -5.6l3.9 -2.3M0.1 -7.5l-3.7 -2.8M0.1 -7.5l4.2 -4M0.2 -9.3l-4.5 -3.1M0.2 -9.3l3.7 -2.5M0.2 -11.2l-3.1 -2.1M0.2 -11.2l3.7 -2.6M0.3 -13l-3.6 -3.8M0.3 -13l3.8 -3.1M0.4 -14.8l-3.4 -2M0.4 -14.8l3.5 -2.3M0.5 -16.7l-3.8 -4M0.5 -16.7l4.1 -2.4M0.7 -18.5l-4.4 -3.6M0.7 -18.5l4.2 -3.8M0.8 -20.3l-4.2 -3.6M0.8 -20.3l3.6 -4M0.9 -22.1l-4.5 -2.3M0.9 -22.1l4.2 -3.4M1.1 -24l-3.7 -3.1M1.1 -24l3.8 -3.8M1.3 -25.8l-3.8 -3.7M1.3 -25.8l3.6 -3.8M1.5 -27.6l-4.4 -2.9M1.5 -27.6l3.9 -3.8" stroke="#a5733a" stroke-width="1.1"/></g><g id="c155-s"><path d="M-3.6 0C-5 -6 -5.6 -12 -5 -17L5 -17C5.6 -12 5 -6 3.6 0Z" fill="#5a3d25" stroke="#2f1f12" stroke-width=".9"/><path d="M-2.4 -2L-3 -14M.2 -2V-13M2.6 -2L3 -14" stroke="#2f1f12" stroke-width=".6"/><ellipse cy="-17" rx="5" ry="2.9" fill="#a87a4a" stroke="#3b2716" stroke-width=".8"/><path d="M-2.8 -17.4h.1M-1 -15.9h.1M1.2 -15.9h.1M2.9 -17.4h.1" stroke="#f0dfae" stroke-width="1.3"/></g><g id="c155-t"><path d="M-3.6 0C-5 -6 -5.6 -12 -5 -17L5 -17C5.6 -12 5 -6 3.6 0Z" fill="#4a3220" stroke="#2f1f12" stroke-width=".9"/><path d="M-2.4 -2L-3 -14M.2 -2V-13M2.6 -2L3 -14" stroke="#2f1f12" stroke-width=".6"/><ellipse cy="-17" rx="5" ry="2.9" fill="#94683d" stroke="#3b2716" stroke-width=".8"/><path d="M-2.8 -17.4h.1M-1 -15.9h.1M1.2 -15.9h.1M2.9 -17.4h.1" stroke="#f0dfae" stroke-width="1.3"/></g></defs>
 <ellipse cx="240" cy="213" rx="72" ry="8" fill="#000" opacity=".07"/>
@@ -10979,6 +11034,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>貫眾微寒，解毒清熱，<br>止血殺蟲，預防瘟疫。</p></div>
   <h3 class="src">本草備要 <span>草部・貫眾</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#貫眾">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉熱，解毒</dd><dt>性味</dt><dd>味苦微寒，有毒，而能解邪熱之毒。</dd><dt>主治</dt><dd>治崩中帶下，產後血氣脹痛，破癥瘕，發斑痘（王海藏快斑散用之），化骨哽（能軟堅），殺三蟲。</dd><dt>形態</dt><dd>根似狗脊而大。</dd><dt>說明</dt><dd>汁能制三黃，化五金，伏鍾乳、結砂、制汞，解毒軟堅（以此浸水缸中，日飲其水，能闢時疾）。</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>過量可傷及腸胃、神經與視力；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="射干">
@@ -11032,6 +11088,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>射干味苦。逐瘀通經。<br>喉痹口臭。癰毒堪憑。</p><small>（一名烏翣根）</small></div>
   <h3 class="src">本草備要 <span>草部・射干</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#射干">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉火，解毒，散血，消痰</dd><dt>性味</dt><dd>苦寒有毒。</dd><dt>功用</dt><dd>能瀉實火，火降則血散腫消，而痰結自解，故能消心、脾老血，行太陰……厥陰……之積痰。</dd><dt>主治</dt><dd>治喉痹、咽痛，為要藥……治結核瘕疝，便毒瘧母……通經閉，利大腸，鎮肝明目。</dd><dt>炮製</dt><dd>扁竹花根也……泔水浸一日，䈽竹葉煮半日用。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能通經，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="白頭翁">
@@ -11192,6 +11249,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>王不留行。調經催產。<br>除風痹痙。乳癰當啖。</p><small>（即剪金子花。取酒蒸火焙。）</small></div>
   <h3 class="src">本草備要 <span>草部・王不留行</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#王不留行">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>通，行血</dd><dt>性味</dt><dd>甘苦而平。</dd><dt>功用</dt><dd>其性行而不住，能走血分、通血脈，乃陽明、沖、任之藥</dd><dt>主治</dt><dd>除風去痹，止血定痛，通經利便，下乳……催生。治金瘡（止血）癰瘡（散血），出竹、木刺。</dd><dt>禁忌</dt><dd>孕婦忌之。</dd><dt>形態</dt><dd>花如鈴鐸，實如燈籠，子殼五稜。</dd><dt>炮製</dt><dd>取苗子蒸，漿水浸用。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能通經催生，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="冬葵子">
@@ -11211,6 +11269,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>冬葵子寒。滑胎易產。<br>癃利小便。善通乳難。</p><small>（即葵菜子）</small></div>
   <h3 class="src">本草備要 <span>草部・冬葵子</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#冬葵子">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>滑腸，利竅</dd><dt>性味</dt><dd>甘寒淡滑。</dd><dt>功用</dt><dd>潤燥利竅，通營衛，滋氣脈，行津液</dd><dt>主治</dt><dd>利二便，消水腫（用榆皮等分煎服），通關格，下乳滑胎。</dd><dt>選品</dt><dd>秋葵複種，經冬至春作子者，名冬葵子。根、葉同功。春葵子亦滑，不堪入藥。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能滑胎，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="白鮮皮">
@@ -11233,6 +11292,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>白鮮皮寒，疥癬瘡毒，<br>痹痛發黃，濕熱可逐。</p></div>
   <h3 class="src">本草備要 <span>草部・白蘚皮</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#白蘚皮">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>通，祛風濕</dd><dt>性味</dt><dd>氣寒善行，味苦性燥（行水故燥）。</dd><dt>功用</dt><dd>入脾、胃除濕熱，兼入膀胱、小腸。行水道，通關節，利九竅。</dd><dt>主治</dt><dd>為諸黃、風痹之要藥……兼治風瘡疥癬，女子陰中腫痛</dd><dt>選品</dt><dd>根黃白而心實。取皮用。</dd><dt>配伍</dt><dd>惡桑螵蛸、桔梗、茯苓、萆薢。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>有引起肝損傷的病例報告。</p></aside>
  </section>
 </article>
 <article class="pair" id="萆薢">
@@ -11450,6 +11510,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>劉寄奴苦，溫通行瘀，<br>消脹定痛，止血外敷。</p></div>
   <h3 class="src">本草備要 <span>草部・劉寄奴草</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#劉寄奴草">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉，破血，止血</dd><dt>性味</dt><dd>苦溫。</dd><dt>主治</dt><dd>破血通經，除症下脹，止金瘡血。</dd><dt>禁忌</dt><dd>多服令人吐利。</dd><dt>形態</dt><dd>一莖直上，葉尖長、糙澀，花白芯黃，如小菊花……莖、葉、花、子皆可用</dd><dt>釋名</dt><dd>劉裕，小字寄奴。……每遇金瘡，敷之立愈</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能破血通經，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="穀精草">
@@ -11708,7 +11769,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 </article>
 <article class="pair" id="木鱉子">
  <section class="card front">
-  <div class="no">草部 第 192 條</div><div class="seal">草<br>部</div>
+  <div class="no">草部 第 192 條</div><div class="seal">草<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="木鱉子插畫：攀援的藤本植物，葉掌狀3至5深裂，有捲鬚，開淡黃白色、基部帶黑斑的花，結有密生軟刺的橙紅色卵圓形果實；旁邊是數粒扁圓形、灰棕色、邊緣有齒狀突起、表面有網狀紋的種子，其中一粒破開露出黃白色種仁">
   <defs>
     <g id="c170-lf"><path d="M0 0 C-6 -2 -14 0 -22 -6 C-18 -10 -14 -12 -10 -12 C-16 -18 -18 -26 -14 -34 C-8 -28 -4 -22 -2 -18 C-4 -28 -2 -38 0 -46 C2 -38 4 -28 2 -18 C4 -22 8 -28 14 -34 C18 -26 16 -18 10 -12 C14 -12 18 -10 22 -6 C14 0 6 -2 0 0 Z" fill="#6f8f4e" stroke="#4f6b3a" stroke-width=".9"/>
@@ -11765,6 +11826,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>木鱉甘溫，能追瘡毒，<br>乳癰腰疼，消腫最速。</p><small>（去殼。）</small></div>
   <h3 class="src">本草備要 <span>草部・木鱉子</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/caobu.html#木鱉子">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉熱，外用治瘡</dd><dt>性味</dt><dd>苦溫微甘。有小毒，利大腸。</dd><dt>功用</dt><dd>消腫追毒，生肌除䵟（音旱，黑斑），專入外科。</dd><dt>主治</dt><dd>治瀉痢疳積，瘰癧瘡痔，乳癰蚌毒。</dd><dt>選品</dt><dd>核扁如鱉，綠色。</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>誤服或過量可致命；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="茯苓">
@@ -12081,6 +12143,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>肉桂辛熱，善通血脈，<br>腹痛虛寒，溫補可得。</p></div>
   <h3 class="src">本草備要 <span>木部・肉桂</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/mubu.html#肉桂">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>大燥，補腎命火</dd><dt>性味</dt><dd>辛甘大熱，氣厚純陽。入肝、腎血分</dd><dt>功用</dt><dd>補命門相火之不足……益陽消陰。治痼冷沉寒，能發汗疏通血脈，宣導百藥</dd><dt>主治</dt><dd>去營衛風寒，表虛自汗……腹中冷痛，咳逆結氣……補勞明目，通經墮胎</dd><dt>炮製</dt><dd>去粗皮用</dd><dt>選品</dt><dd>出嶺南桂州者良……色紫肉厚，味辛甘者，為肉桂</dd><dt>配伍</dt><dd>得人參、甘草、麥冬良。忌生蔥、石脂</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>大熱動血，原書載能墮胎，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="桂枝">
@@ -13149,6 +13212,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>厚朴苦溫，消脹除滿，<br>痰氣瀉痢，其功不緩。</p><small>（去粗皮，薑汁浸，炒，亦有生用者。）</small></div>
   <h3 class="src">本草備要 <span>木部・厚朴</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/mubu.html#厚朴">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉，下氣，散滿</dd><dt>性味</dt><dd>苦降能瀉實滿，辛溫能散濕滿……入足太陰、陽明（脾、胃）。</dd><dt>功用</dt><dd>平胃調中……消痰化食，厚腸胃，行結水，破宿血，殺臟蟲。</dd><dt>主治</dt><dd>治反胃嘔逆，喘咳瀉痢，冷痛霍亂。</dd><dt>禁忌</dt><dd>誤服脫人元氣，孕婦忌之。……忌豆，犯之動氣。</dd><dt>炮製</dt><dd>去粗皮，薑汁炙，或醋炒用。</dd><dt>選品</dt><dd>榛樹皮也，肉厚、紫潤者良。</dd><dt>配伍</dt><dd>乾薑為使。惡澤瀉、硝石。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>原書載孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="檳榔">
@@ -13218,6 +13282,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>檳榔辛溫，破氣殺蟲，<br>逐水祛痰，專除後重。</p></div>
   <h3 class="src">本草備要 <span>木部・檳榔</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/mubu.html#檳榔">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉氣，行水，破脹，攻堅</dd><dt>性味</dt><dd>苦溫破滯，辛溫散邪。</dd><dt>功用</dt><dd>瀉胸中至高之氣，使之下行。性如鐵石，能墜諸藥至於極下。攻堅去脹，消食行痰，下水除風，殺蟲醒酒。</dd><dt>主治</dt><dd>治痰癖癥結，瘴癘瘧痢，水腫腳氣……治大、小便氣秘，裡急後重</dd><dt>禁忌</dt><dd>過服則損真氣……然泄臟氣，無瘴之地忌用</dd><dt>選品</dt><dd>雞心尖長，破之作錦紋者良</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>過量可致嘔吐、昏迷；長期嚼食致口腔癌；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="大腹皮">
@@ -13438,7 +13503,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 </article>
 <article class="pair" id="苦楝皮">
  <section class="card front">
-  <div class="no">木部 第 27 條</div><div class="seal">木<br>部</div>
+  <div class="no">木部 第 27 條</div><div class="seal">木<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="苦楝皮插畫：楝樹的枝條，二回羽狀複葉，小葉卵形有鋸齒，枝端有淡紫色圓錐花序與成串的黃綠色球形核果；旁邊是乾燥根皮，呈半捲筒狀與槽狀，外表面灰棕色粗糙、有縱皺紋與點狀皮孔，內表面淡黃白色，另有切絲的飲片">
   <defs>
     <path id="c196-lf" d="M0 0 C3 -2 4.5 -7 0 -13 C-4.5 -7 -3 -2 0 0 Z"/>
@@ -13484,11 +13549,12 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>楝根寒性，能追諸蟲，<br>疼痛一止，積聚立通。</p></div>
   <h3 class="src">本草備要 <span>木部・苦楝子</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/mubu.html#苦楝子">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉濕熱，治疝，殺蟲</dd><dt>性味</dt><dd>苦寒有小毒。</dd><dt>主治</dt><dd>為疝氣要藥。亦治傷寒熱狂、熱厥，腹痛心痛。殺三蟲，療瘍疥（《夷堅志》：消渴症有蟲、耗其津液者，取根、皮濃煎，加少麝服，下其蟲而渴自止）。</dd><dt>禁忌</dt><dd>脾胃虛寒忌之。</dd><dt>配伍</dt><dd>茴香為使。</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>毒性強於苦楝子，可致肝損害、呼吸抑制；不可自行試用。</p></aside>
  </section>
 </article>
 <article class="pair" id="川楝子">
  <section class="card front">
-  <div class="no">木部 第 27 條</div><div class="seal">木<br>部</div>
+  <div class="no">木部 第 27 條</div><div class="seal">木<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="川楝子插畫：楝樹枝條，二回羽狀複葉，結成串黃色圓形核果；旁邊是表面金黃至棕黃色、皺縮並帶深色小點的類球形果實">
 <defs>
     <path id="c197-lt" d="M0 0 C4 -3 5 -9 0 -18 C-5 -9 -4 -3 0 0 Z"/>
@@ -13549,6 +13615,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>楝子味苦，膀胱疝氣，<br>中濕傷寒，利水之劑。</p></div>
   <h3 class="src">本草備要 <span>木部・苦楝子</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/mubu.html#苦楝子">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉濕熱，治疝，殺蟲</dd><dt>性味</dt><dd>苦寒有小毒。</dd><dt>功用</dt><dd>能入肝舒筋，能導小腸、膀胱之熱，因引心包相火下行，通利小便。為疝氣要藥。</dd><dt>主治</dt><dd>亦治傷寒熱狂、熱厥，腹痛心痛。殺三蟲，療瘍疥</dd><dt>禁忌</dt><dd>脾胃虛寒忌之。</dd><dt>炮製</dt><dd>酒蒸（寒因熱用）。去皮取肉、去核用。</dd><dt>選品</dt><dd>川產良。</dd><dt>配伍</dt><dd>茴香為使。</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>過量可致吐瀉、肝損害，甚至呼吸抑制。</p></aside>
  </section>
 </article>
 <article class="pair" id="蔓荊子">
@@ -13823,6 +13890,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>郁李仁酸。破血潤燥。<br>消腫利便。關格通導。</p><small>（碎核取仁。湯泡去皮。研碎。）</small></div>
   <h3 class="src">本草備要 <span>木部・郁李仁</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/mubu.html#郁李仁">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>潤燥，瀉氣，破血</dd><dt>性味</dt><dd>辛苦而甘。入脾經氣分。</dd><dt>功用</dt><dd>性降下氣行水，破血潤燥。</dd><dt>主治</dt><dd>治水腫癃急，大腸氣滯，關格不通。用酒能入膽，治悸、目張不眠</dd><dt>禁忌</dt><dd>然治標之劑，多服滲人津液。</dd><dt>炮製</dt><dd>去皮、尖，蜜浸研。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能通便破血，孕婦慎用。</p></aside>
  </section>
 </article>
 <article class="pair" id="金櫻子">
@@ -14169,7 +14237,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 </article>
 <article class="pair" id="牙皂">
  <section class="card front">
-  <div class="no">木部 第 48 條</div><div class="seal">木<br>部</div>
+  <div class="no">木部 第 48 條</div><div class="seal">木<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="牙皂插畫：皂莢樹的枝條，一回羽狀複葉，小葉長卵形，枝上有分枝的粗刺，並垂掛扁長的莢果；旁邊是數枚豬牙皂，呈彎曲的新月形，兩端漸尖，一端有果柄，表面紫棕色略帶灰白色粉霜">
   <defs>
     <path id="c209-lf" d="M0 0 C2.6 -2 3.4 -8 2.4 -12 C1.6 -14 .8 -15 0 -15 C-.8 -15 -1.6 -14 -2.4 -12 C-3.4 -8 -2.6 -2 0 0 Z"/>
@@ -14207,6 +14275,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>牙皂味辛，通血關竅，<br>敷腫消膿，吐風痰妙。</p></div>
   <h3 class="src">本草備要 <span>木部・皂角</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/mubu.html#皂角">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>通關竅，搜風</dd><dt>性味</dt><dd>辛鹹性燥，氣浮而散。入肺、大腸經。</dd><dt>功用</dt><dd>搜風泄熱，吹之導之，則通上、下關竅，而湧吐痰涎，搐鼻立作噴嚏。</dd><dt>主治</dt><dd>治中風口噤，胸痹喉痹……塗之則散腫消毒</dd><dt>炮製</dt><dd>去粗皮、子弦。或蜜炙、酥炙，絞汁燒灰用。</dd><dt>選品</dt><dd>一種小如豬牙，一種長而枯燥，一種肥厚多脂。多脂者良。</dd><dt>配伍</dt><dd>柏實為使，惡麥冬。畏人參、苦參</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>過量可致劇烈吐瀉與溶血，不可灌服昏迷者；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="棕櫚">
@@ -14530,7 +14599,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 </article>
 <article class="pair" id="吳茱萸">
  <section class="card front">
-  <div class="no">木部 第 52 條</div><div class="seal">木<br>部</div>
+  <div class="no">木部 第 52 條</div><div class="seal">木<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="吳茱萸插畫：奇數羽狀複葉對生、小葉卵形，枝頂聚傘狀圓錐花序結成簇紫紅色小果的結果枝；旁邊是暗綠褐色的扁球形小果，略呈五角狀，頂端有五角星狀裂隙，表面有油點">
   <defs>
     <path id="c212-lt" d="M0.0 -0.0 L1.7 -0.8 L2.8 -1.7 L3.6 -2.5 L4.3 -3.3 L4.8 -4.2 L5.1 -5.0 L5.4 -5.8 L5.5 -6.7 L5.6 -7.5 L5.5 -8.3 L5.4 -9.2 L5.2 -10.0 L4.9 -10.8 L4.5 -11.7 L4.2 -12.5 L3.7 -13.3 L3.3 -14.2 L2.8 -15.0 L2.3 -15.8 L1.8 -16.7 L1.3 -17.5 L0.8 -18.3 L0.4 -19.2 L0.0 -20.0 L-0.4 -19.2 L-0.8 -18.3 L-1.3 -17.5 L-1.8 -16.7 L-2.3 -15.8 L-2.8 -15.0 L-3.3 -14.2 L-3.7 -13.3 L-4.2 -12.5 L-4.5 -11.7 L-4.9 -10.8 L-5.2 -10.0 L-5.4 -9.2 L-5.5 -8.3 L-5.6 -7.5 L-5.5 -6.7 L-5.4 -5.8 L-5.1 -5.0 L-4.8 -4.2 L-4.3 -3.3 L-3.6 -2.5 L-2.8 -1.7 L-1.7 -0.8Z"/>
@@ -14560,6 +14629,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>吳茱辛熱，能調疝氣，<br>臍腹寒疼，酸水通治。</p><small>（去梗，炒。）</small></div>
   <h3 class="src">本草備要 <span>木部・吳茱萸</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/mubu.html#吳茱萸">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>燥，去風寒濕，宣，下氣開鬱</dd><dt>性味</dt><dd>辛苦大熱，有小毒。入足太陰（脾）血分，少陰、厥陰（腎、肝）氣分</dd><dt>功用</dt><dd>潤肝燥脾，溫中下氣，除濕解鬱，去痰殺蟲，開腠理，逐風寒。</dd><dt>主治</dt><dd>治厥陰頭痛……陰毒腹痛……嘔逆吞酸……痞滿噎膈……食積瀉痢，血痹陰疝，痔疾腸風，腳氣水腫</dd><dt>禁忌</dt><dd>然走氣動火，昏目發瘡，血虛有火者禁用。</dd><dt>炮製</dt><dd>泡去苦烈汁用（須泡數次）。止嘔，黃連水炒。治疝，鹽水炒。治血，醋炒。</dd><dt>選品</dt><dd>陳者良。</dd><dt>配伍</dt><dd>惡丹參、硝石。</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>過量可致劇烈腹痛、吐瀉、視力障礙；孕婦慎用。</p></aside>
  </section>
 </article>
 <article class="pair" id="川椒">
@@ -14920,6 +14990,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>蘇木甘鹹，能行積血，<br>產後月經，兼醫撲跌。</p></div>
   <h3 class="src">本草備要 <span>木部・蘇木</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/mubu.html#蘇木">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉，行血，解表</dd><dt>性味</dt><dd>甘鹹辛涼。入三陰血分。</dd><dt>功用</dt><dd>行血去瘀，發散表裡風氣……多破血，少和血。</dd><dt>主治</dt><dd>治產後血暈……脹滿欲死，血痛血瘕，經閉氣壅，癰腫撲傷，排膿止痛。</dd><dt>禁忌</dt><dd>忌鐵。</dd><dt>選品</dt><dd>出蘇方國，交、愛亦有。</dd><dt>配伍</dt><dd>宜與防風同用</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能破血，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="沉香">
@@ -15165,6 +15236,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>乳香辛苦，療諸惡瘡，<br>生肌止痛，心腹尤良。</p></div>
   <h3 class="src">本草備要 <span>木部・乳香</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/mubu.html#乳香">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>宣，活血，伸筋</dd><dt>性味</dt><dd>香竄入心，苦溫補腎，辛溫通十二經。</dd><dt>功用</dt><dd>能去風伸筋……活血調氣，托裡護心……生肌止痛。</dd><dt>主治</dt><dd>治心腹諸痛，口噤耳聾，癰疽瘡腫，產難折傷</dd><dt>炮製</dt><dd>性黏難研，水飛過，用缽坐熱水中研之，或用燈心同研則易細。</dd><dt>選品</dt><dd>出諸番。如乳頭、明透者良</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能活血，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="沒藥">
@@ -15283,6 +15355,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>沒藥溫平，治瘡止痛，<br>跌打損傷，破血通用。</p></div>
   <h3 class="src">本草備要 <span>木部・沒藥</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/mubu.html#沒藥">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>宣，散瘀，定痛</dd><dt>性味</dt><dd>苦平（《經疏》云：應兼辛）。入十二經。</dd><dt>功用</dt><dd>散結氣，通滯血，消腫定痛生肌</dd><dt>主治</dt><dd>治金瘡杖瘡……惡瘡痔漏，翳暈目赤……產後血氣痛，破症墮胎</dd><dt>禁忌</dt><dd>瘡疽已潰者忌用，膿多者勿敷</dd><dt>選品</dt><dd>出諸南番。赤色、類於琥珀者良。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能破血墮胎，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="冰片">
@@ -15428,6 +15501,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>龍腦味辛，目痛喉痹，<br>狂躁妄語，真為良劑。</p></div>
   <h3 class="src">本草備要 <span>木部・冰片</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/mubu.html#冰片">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>宣，通竅，散火</dd><dt>性味</dt><dd>辛溫。香竄善走能散，先入肺，傳於心脾而透骨，通諸竅，散鬱火。</dd><dt>主治</dt><dd>治驚癇痰迷……目赤膚翳……耳聾鼻息……喉痹舌出（散火），骨痛齒痛（治骨）</dd><dt>禁忌</dt><dd>若在血脈肌肉，反能引風入骨，如油入面</dd><dt>選品</dt><dd>出南番，云是老杉脂。以白如冰、作梅花片者良</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>不可大量內服；孕婦慎用。</p></aside>
  </section>
 </article>
 <article class="pair" id="蘇合香">
@@ -15759,6 +15833,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>阿魏性溫，除癥破結，<br>卻鬼殺蟲，傳屍可滅。</p></div>
   <h3 class="src">本草備要 <span>木部・阿魏</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/mubu.html#阿魏">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉，消積，殺蟲</dd><dt>性味</dt><dd>辛平（一曰溫）。入脾胃。</dd><dt>功用</dt><dd>消肉積，殺細蟲，去臭氣</dd><dt>主治</dt><dd>治心腹冷痛、瘧痢……傳屍、疳勞疰蟲。</dd><dt>炮製</dt><dd>用缽研細，熱酒器上熏過入藥。</dd><dt>選品</dt><dd>試取少許，安銅器一宿，沾處白如銀，汞者真</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="蘆薈">
@@ -15827,11 +15902,12 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>蘆薈氣寒，殺蟲消疳，<br>癲癇驚搐，服之立安。</p></div>
   <h3 class="src">本草備要 <span>木部・蘆薈</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/mubu.html#蘆薈">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉熱，殺蟲</dd><dt>性味</dt><dd>大苦大寒。</dd><dt>功用</dt><dd>功專清熱殺蟲，涼肝明目，鎮心除煩。</dd><dt>主治</dt><dd>治小兒驚癇五疳，敷䘌齒濕癬……吹鼻殺腦疳，除鼻癢。</dd><dt>禁忌</dt><dd>小兒脾胃虛寒作瀉者勿服。</dd><dt>選品</dt><dd>出波斯國。木脂也，味苦、色綠者真。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能峻瀉，過量可致劇烈腹痛、腹瀉；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="乾漆">
  <section class="card front">
-  <div class="no">木部 第 74 條</div><div class="seal">木<br>部</div>
+  <div class="no">木部 第 74 條</div><div class="seal">木<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="乾漆插畫：漆樹的枝條，奇數羽狀複葉，小葉卵狀長橢圓形，葉腋垂生黃綠色圓錐花序；旁邊是數塊不規則的乾漆塊，黑褐色至棕褐色，表面粗糙，有蜂窩狀細小孔洞">
   <defs>
     <path id="c227-lt" d="M0 0 C6 -4 8 -14 0 -24 C-8 -14 -6 -4 0 0 Z"/>
@@ -15868,11 +15944,12 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>乾漆辛溫，通經破瘕，<br>追積殺蠱，效如奔馬。</p><small>（炒。）</small></div>
   <h3 class="src">本草備要 <span>木部・漆</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/mubu.html#漆">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉，破血，消積，殺蟲</dd><dt>性味</dt><dd>辛溫有毒。</dd><dt>功用</dt><dd>功專行血殺蟲，削年深堅結之積滯……破日久凝結之瘀血……續筋骨絕傷</dd><dt>主治</dt><dd>治傳屍勞瘵，瘕疝蛔蟲。</dd><dt>炮製</dt><dd>炒令煙盡入藥，或燒存性</dd><dt>配伍</dt><dd>用半夏為使。畏川椒、紫蘇、雞子、蟹</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>可引起嚴重過敏，對漆過敏者禁用；能破血，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="巴豆">
  <section class="card front">
-  <div class="no">木部 第 75 條</div><div class="seal">木<br>部</div>
+  <div class="no">木部 第 75 條</div><div class="seal">木<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="巴豆插畫：巴豆的枝條，葉互生、卵形、有長柄與細鋸齒，枝端垂掛一串黃綠色略呈三稜的蒴果；旁邊是數枚乾燥果實，卵圓形、黃棕色，有六條縱稜，前方散放幾粒灰棕色帶斑紋的橢圓形種子">
   <defs>
     <g id="c228-lf"><path d="M0 0 L0 -10" stroke="#4f6b3a" stroke-width="1.2"/><path d="M0 -10 C10 -14 14 -28 8 -40 C5 -46 2 -50 0 -54 C-2 -50 -5 -46 -8 -40 C-14 -28 -10 -14 0 -10 Z"/><path d="M0 -12 L0 -50 M0 -12 L-8 -20 M0 -12 L8 -20 M0 -22 L-8 -30 M0 -22 L8 -30 M0 -32 L-5 -40 M0 -32 L5 -40" stroke="#4f6b3a" stroke-width=".5" fill="none" opacity=".7"/></g>
@@ -15912,6 +15989,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>巴豆辛熱，除胃寒積，<br>破癥消痛，大能通利。</p><small>（去皮心膜，或生或熟，聽用。）</small></div>
   <h3 class="src">本草備要 <span>木部・巴豆</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/mubu.html#巴豆">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>大燥，大瀉</dd><dt>性味</dt><dd>辛熱有大毒。生猛而熟少緩。</dd><dt>功用</dt><dd>開竅宣滯，去臟腑沉寒，最為斬關奪門之將。</dd><dt>主治</dt><dd>破痰癖血瘕，氣痞食積，生冷硬物所傷，大腹水腫，瀉痢驚癇</dd><dt>禁忌</dt><dd>通經爛胎</dd><dt>炮製</dt><dd>研去油，名巴豆霜。</dd><dt>配伍</dt><dd>芫花為使。畏大黃、黃連、涼水</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>大毒，少量即可致劇烈腹瀉、脫水，甚至死亡；孕婦禁用。</p></aside>
  </section>
 </article>
 <article class="pair" id="竹瀝">
@@ -16499,7 +16577,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 </article>
 <article class="pair" id="桃仁">
  <section class="card front">
-  <div class="no">果部 第 2 條</div><div class="seal">果<br>部</div>
+  <div class="no">果部 第 2 條</div><div class="seal">果<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="桃仁插畫：桃的結果枝，葉披針形、邊緣有細鋸齒，枝上結有帶紅暈的近球形果實；旁邊是一堆扁長卵形的種子，一端尖、中部膨大，另一端鈍圓偏斜，種皮紅棕色，有縱向脈紋，夾雜數粒去皮後的類白色桃仁">
   <defs>
     <path id="c234-lf" d="M0 0 C6 -10 7 -30 0 -54 C-7 -30 -6 -10 0 0 Z"/>
@@ -16549,11 +16627,12 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>桃仁甘寒，能潤大腸，<br>通經破瘀，血瘕堪嘗。</p><small>（水泡去皮尖。）</small></div>
   <h3 class="src">本草備要 <span>果部・桃仁</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/guobu.html#桃仁">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉，破血，潤燥</dd><dt>性味</dt><dd>苦平微甘……厥陰（心包、肝）血分藥。</dd><dt>功用</dt><dd>苦以泄血滯，甘以緩肝氣而生新血……通大腸血秘。</dd><dt>主治</dt><dd>治熱入血室……血燥血痞，損傷積血。血痢經閉，咳逆上氣……皮膚血熱，燥癢蓄血，發熱如狂</dd><dt>禁忌</dt><dd>血不足者禁用。……雙仁者有毒，不可食。</dd><dt>炮製</dt><dd>行血連皮、尖生用，潤燥去皮、尖炒用，俱研碎，或燒存性用。</dd><dt>配伍</dt><dd>香附為使。</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>生品或過量可致氰化物中毒；能破血，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="杏仁">
  <section class="card front">
-  <div class="no">果部 第 3 條</div><div class="seal">果<br>部</div>
+  <div class="no">果部 第 3 條</div><div class="seal">果<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="杏仁插畫：杏樹結果枝，葉寬卵形、先端短尖，邊緣有細鋸齒，結有橙黃色帶紅暈、有縱溝的圓形杏果；旁邊是一堆扁心形、一端尖一端鈍圓的紅棕色苦杏仁，種皮有脈紋，其中夾雜去皮後乳白色的燀苦杏仁">
   <defs>
     <g id="c235-lf"><path d="M0 0 C-12 -4 -16 -18 -12 -28 C-8 -36 -2 -38 0 -46 C2 -38 8 -36 12 -28 C16 -18 12 -4 0 0 Z" fill="#6f8f4e" stroke="#4f6b3a" stroke-width=".8"/><path d="M0 0 L0 -42 M0 -10 L-8 -18 M0 -10 L8 -18 M0 -22 L-7 -29 M0 -22 L7 -29" stroke="#4f6b3a" stroke-width=".6" fill="none"/></g>
@@ -16614,6 +16693,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>杏仁溫苦，風痰喘嗽，<br>大腸氣閉，便難切要。</p><small>（水泡，去皮尖，雙仁有毒，勿用。）</small></div>
   <h3 class="src">本草備要 <span>果部・杏仁</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/guobu.html#杏仁">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉肺，解肌，潤燥，下氣</dd><dt>性味</dt><dd>辛苦甘溫而利。</dd><dt>功用</dt><dd>瀉肺解肌（能發汗），除風散寒，降氣行痰，潤燥消積……通大腸氣秘。</dd><dt>主治</dt><dd>治時行頭痛，上焦風燥，咳逆上氣……煩熱喘促。</dd><dt>禁忌</dt><dd>有小毒……肺虛而咳者禁用……雙仁者殺人。</dd><dt>炮製</dt><dd>去皮、尖，炒研，發散連皮、尖研。</dd><dt>配伍</dt><dd>得火良。惡黃耆、黃芩、葛根。</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>苦杏仁生食或過量可致氰化物中毒，小兒尤其危險。</p></aside>
  </section>
 </article>
 <article class="pair" id="烏梅">
@@ -17008,7 +17088,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 </article>
 <article class="pair" id="白果">
  <section class="card front">
-  <div class="no">果部 第 14 條</div><div class="seal">果<br>部</div>
+  <div class="no">果部 第 14 條</div><div class="seal">果<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="白果插畫：扇形葉簇生短枝、垂掛橙黃色種子的銀杏枝；旁邊是白色有稜的帶殼白果、破開的殼與黃色種仁">
 <defs><radialGradient id="c242-g" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#f6dc92"/><stop offset=".6" stop-color="#e6b551"/><stop offset="1" stop-color="#cf9334"/></radialGradient><linearGradient id="c242-ng" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf7ea"/><stop offset="1" stop-color="#ddd2b2"/></linearGradient><g id="c242-l"><path d="M0 17Q1 8 0 0" stroke="#7d9a55" stroke-width="1.5" fill="none"/><path d="M0 0C6 -1 14 -6 27.4 -11.1L27.3 -14.1L26.6 -16.9L24.5 -19L22 -20.4L20.8 -23.2L19.1 -25.7L16.1 -26.5L13.2 -26.9L11.1 -29.1L8.7 -30.8L5.6 -30.5L2.5 -27.8L0 -13.1L-2.7 -29.6L-5.6 -30.5L-8.1 -28.9L-11.1 -29.1L-14.1 -28.7L-16.1 -26.5L-17.9 -24.1L-20.8 -23.2L-23.4 -21.8L-24.5 -19L-24.9 -15.9L-27.3 -14.1L-29.2 -11.8C-14 -6 -6 -1 0 0Z"/><path d="M0 -1Q-6.9 -5.8 -25.3 -13M-15.1 -7.8L-24.2 -15M0 -1Q-6 -6.7 -22.6 -17.4M-13.5 -10.4L-21.1 -19.2M0 -1Q-5 -7.5 -19 -21.2M-11.3 -12.7L-17.3 -22.7M0 -1Q-3.8 -8.1 -14.8 -24.3M-8.9 -14.5L-12.9 -25.4M0 -1Q-2.6 -8.6 -10.2 -26.6M-6.1 -15.9L-8 -27.3M0 -1Q-1.3 -8.9 -5.2 -28M-3.1 -16.7L-2.9 -28.4M0 -1Q1.3 -8.9 5.2 -28M3.1 -16.7L7.4 -27.5M0 -1Q2.6 -8.6 10.2 -26.6M6.1 -15.9L12.3 -25.7M0 -1Q3.8 -8.1 14.8 -24.3M8.9 -14.5L16.7 -23.1M0 -1Q5 -7.5 19 -21.2M11.3 -12.7L20.6 -19.6M0 -1Q6 -6.7 22.6 -17.4M13.5 -10.4L23.9 -15.6M0 -1Q6.9 -5.8 25.3 -13M15.1 -7.8L26.3 -11" stroke="#5c8040" stroke-width="0.5" fill="none" stroke-linecap="round" opacity="0.8"/></g><g id="c242-s"><ellipse cx="0" cy="-9.6" rx="3.4" ry="1.8" fill="#b7ab5e" stroke="#857a35" stroke-width=".6"/><ellipse cy="2" rx="9.6" ry="11.4" fill="url(#c242-g)" stroke="#a8761d" stroke-width=".9"/><path d="M-5.4 -2.6Q-6.4 2 -4.6 6.4" stroke="#fff7dc" stroke-width="2" opacity=".65" fill="none" stroke-linecap="round"/><path d="M-.9 12.6h1.8" stroke="#8a5f18" stroke-width="1.2"/></g><g id="c242-n"><path d="M-20 0C-16 -9 -5 -14 6 -12C14 -10 18 -5 21 0C18 6 13 10 6 12C-5 14 -16 9 -20 0Z" fill="url(#c242-ng)" stroke="#a3946a" stroke-width="1"/><path d="M-20 0C-10 3 8 3.4 21 0" stroke="#a3946a" stroke-width=".9" fill="none"/><path d="M-19 .9C-10 4.6 8 5 20 1" stroke="#fffdf5" stroke-width="1" fill="none"/><path d="M-9 -7.6Q0 -10.4 9 -7.6" stroke="#fff" stroke-width="1.8" opacity=".8" fill="none" stroke-linecap="round"/><path d="M19 -1.6L23 0L19 1.6Z" fill="#c2b182" stroke="#a3946a" stroke-width=".6"/></g><g id="c242-k"><path d="M-14 0C-12 -7 -4 -9.6 4 -9C11 -8 14 -4 15 0C14 5 10 8.4 4 9C-4 9.6 -12 7 -14 0Z" fill="#e3a83a" stroke="#9c6a1c" stroke-width=".9"/><path d="M-12 -1C-5 -3 6 -3 13 0M-9 3.6Q0 1.8 9 4" stroke="#b8801f" stroke-width=".7" fill="none"/><path d="M-6 -5.6Q1 -7.4 7 -5.6" stroke="#f8dc92" stroke-width="1.7" fill="none" stroke-linecap="round"/></g><g id="c242-j"><path d="M-14 0C-12 -7 -4 -9.6 4 -9C11 -8 14 -4 15 0C14 5 10 8.4 4 9C-4 9.6 -12 7 -14 0Z" fill="#e8b148" stroke="#9c6a1c" stroke-width=".9"/><path d="M1 -9C3 -5 -1 -3 1 0C3 4 0 6 2 9C12 9.4 14.6 4 15 0C14 -5 9 -9 1 -9Z" fill="#a4552a" stroke="#74381a" stroke-width=".7"/></g></defs>
 <path d="M60.1 231.8C58.4 230 58.4 223.4 57.6 219.2C56.8 214.9 56 210.6 55.4 206.3C54.9 201.9 54.5 197.4 54.4 193C54.3 188.6 54.5 184.2 54.8 179.9C55.1 175.5 55.5 171.2 56 166.9C56.6 162.6 57.2 158.3 58.1 154C58.9 149.7 59.8 145.5 60.9 141.2C62 137 63.2 132.9 64.5 128.7C65.8 124.6 67.2 120.5 68.7 116.4C70.1 112.4 71.6 108.3 73.1 104.3C74.7 100.3 76.4 96.3 78.1 92.3C79.8 88.4 81.7 84.5 83.5 80.6C85.3 76.7 87.2 72.8 89.1 69C90.9 65.1 93.2 59.1 94.6 57.4C96 55.7 97.8 56.4 97.4 58.6C97 60.8 94 66.5 92.3 70.5C90.6 74.4 88.9 78.3 87.3 82.3C85.6 86.2 84 90.2 82.5 94.2C80.9 98.1 79.4 102.1 78 106.1C76.5 110.1 75.1 114.2 73.8 118.2C72.5 122.3 71.2 126.3 70 130.4C68.8 134.5 67.7 138.5 66.7 142.7C65.8 146.8 64.9 150.9 64.2 155.1C63.5 159.3 63 163.4 62.6 167.6C62.1 171.8 61.8 176.1 61.6 180.3C61.5 184.5 61.4 188.7 61.6 192.8C61.7 197 62.2 201.1 62.8 205.2C63.4 209.4 64.3 213.5 65.2 217.6C66 221.8 68.8 227.8 67.9 230.2C67.1 232.6 61.8 233.6 60.1 231.8Z" fill="#8b7a66" stroke="#5c4e3f" stroke-width="0.9" stroke-linejoin="round"/><path d="M56.2 202.5C56.1 200.8 55.6 195.9 55.5 192.6C55.4 189.3 55.3 186 55.5 182.7C55.7 179.4 56.3 176.2 56.7 173C57.1 169.7 57.2 166.4 57.7 163.2C58.1 160 59 155.2 59.3 153.6M59.3 207C59.1 204 58.1 195.1 58.1 189.1C58.1 183.2 58.7 177.2 59.3 171.3C59.9 165.3 60.6 159.4 61.7 153.5C62.8 147.7 64.3 141.9 65.8 136.1C67.3 130.4 70 121.8 70.9 118.9M65.6 141.8C66.3 139.5 68.2 132.6 69.6 128C71 123.4 72.5 118.9 74 114.4C75.5 109.8 77.1 105.2 78.7 100.8C80.4 96.3 82.3 91.9 84.2 87.4C86 83 88.8 76.3 89.7 74.1" stroke="#5c4e3f" stroke-width="0.6" fill="none" stroke-linecap="round" opacity="0.7"/>
@@ -17065,6 +17145,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>白果甘苦。喘嗽白濁。<br>點茶壓酒。不可多嚼。</p><small>（一名銀杏）</small></div>
   <h3 class="src">本草備要 <span>果部・白果</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/guobu.html#白果">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>澀，斂肺，去痰</dd><dt>性味</dt><dd>甘苦而溫。性澀而收。</dd><dt>熟食</dt><dd>熟食溫肺益氣……定痰哮，斂喘嗽，縮小便，止帶濁。</dd><dt>生食</dt><dd>生食降痰解酒，消毒殺蟲</dd><dt>禁忌</dt><dd>有小毒……多食則收澀太過，令人壅氣臚脹，小兒發驚動疳</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>過量可致嘔吐、抽搐、昏迷，甚至死亡，小兒尤其危險。</p></aside>
  </section>
 </article>
 <article class="pair" id="石榴皮">
@@ -17529,6 +17610,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>麥芽甘溫，能消宿食，<br>心腹膨脹，行血散滯。</p><small>（用大麥生芽炒用。）</small></div>
   <h3 class="src">本草備要 <span>谷菜部・大麥芽</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/gucaibu.html#大麥芽">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>開胃健脾，行氣消積</dd><dt>性味</dt><dd>鹹溫。</dd><dt>功用</dt><dd>能助胃氣上行，而資健運，補脾寬腸，和中下氣，消食除脹，散結祛痰</dd><dt>主治</dt><dd>化一切米、面、果、食積，通乳下胎</dd><dt>禁忌</dt><dd>久服消腎氣……無積而服之，消人元氣。</dd><dt>炮製</dt><dd>炒用。</dd><dt>配伍</dt><dd>豆蔻、砂仁、烏梅、木瓜、芍藥、五味為使。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>原書載能下胎，孕婦慎用；能回乳，哺乳期不宜大量。</p></aside>
  </section>
 </article>
 <article class="pair" id="小麥">
@@ -17573,6 +17655,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>赤小豆平，活血排膿，<br>又能利水，退腫有功。</p></div>
   <h3 class="src">本草備要 <span>谷菜部・赤小豆</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/gucaibu.html#赤小豆">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>通，行水，散血</dd><dt>性味</dt><dd>甘酸（思邈：鹹冷）。色赤，心之谷也。</dd><dt>功用</dt><dd>性下行，通小腸，利小便（心與小腸相表裡），行水散血，消腫排膿，清熱解毒。</dd><dt>主治</dt><dd>治瀉痢腳氣……敷一切瘡疽……止渴解酒，通乳下胎。</dd><dt>禁忌</dt><dd>然滲津液，久服令人枯瘦</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>原書載能下胎，孕婦慎用。</p></aside>
  </section>
 </article>
 <article class="pair" id="綠豆">
@@ -17609,6 +17692,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>綠豆氣寒。能解百毒。<br>止渴除煩。諸熱可服。</p></div>
   <h3 class="src">本草備要 <span>谷菜部・綠豆</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/gucaibu.html#綠豆">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉熱解毒</dd><dt>性味</dt><dd>甘寒。行十二經</dd><dt>功用</dt><dd>清熱解毒（一切草木、金石、砒霜毒皆治之），利小便，止消渴，治瀉痢</dd><dt>用法</dt><dd>連皮用（其涼在皮）。</dd><dt>綠豆粉</dt><dd>粉，撲痘瘡潰爛良</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>砒霜等中毒足以致命，不可靠綠豆解毒。</p></aside>
  </section>
 </article>
 <article class="pair" id="白扁豆">
@@ -17665,6 +17749,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>扁豆微涼，轉筋吐瀉，<br>下氣和中，酒毒能化。</p></div>
   <h3 class="src">本草備要 <span>谷菜部・白扁豆</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/gucaibu.html#白扁豆">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>補脾，除濕，消暑</dd><dt>性味</dt><dd>甘溫腥香。色白微黃，脾之谷也。</dd><dt>功用</dt><dd>調脾暖胃，通利三焦，降濁升清，消暑除濕……止渴止瀉，專治中宮之病</dd><dt>主治</dt><dd>解酒毒，河豚毒</dd><dt>禁忌</dt><dd>多食壅氣</dd><dt>炮製</dt><dd>連皮炒，研用，亦有浸去皮及生用者。</dd><dt>選品</dt><dd>子粗圓、色白者入藥</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>生的或未煮透的有毒，須徹底煮熟；不能解河豚毒。</p></aside>
  </section>
 </article>
 <article class="pair" id="淡豆豉">
@@ -17979,6 +18064,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>火麻味甘，下乳催生，<br>潤腸通結，小水能行。</p></div>
   <h3 class="src">本草備要 <span>谷菜部・大麻仁</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/gucaibu.html#大麻仁">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>潤燥滑腸</dd><dt>性味</dt><dd>甘平滑利。脾、胃、大腸之藥，緩脾潤燥。</dd><dt>主治</dt><dd>治陽明病、胃熱汗多而便難……破積血，利小便，通乳催生。</dd><dt>炮製</dt><dd>極難去殼，帛裹置沸湯，待冷，懸井中一夜，曬乾，就新瓦上挼去殼，搗用。</dd><dt>配伍</dt><dd>畏茯芩、白薇、牡蠣。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>大量服用可致吐瀉、肢麻、昏迷；孕婦慎用。</p></aside>
  </section>
 </article>
 <article class="pair" id="薏苡仁">
@@ -18011,6 +18097,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>薏苡味甘，專除濕痹，<br>筋節拘攣，肺癰肺痿。</p><small>（去殼淨。）</small></div>
   <h3 class="src">本草備要 <span>谷菜部・薏苡仁</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/gucaibu.html#薏苡仁">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>補脾胃，通，行水</dd><dt>性味</dt><dd>甘淡。微寒而屬土，陽明（胃）藥也。</dd><dt>功用</dt><dd>甘益胃，土勝水。淡滲濕。瀉水所以益土，故健脾。</dd><dt>主治</dt><dd>治水腫濕痹，腳氣疝氣，泄痢熱淋。……治肺痿肺癰，咳吐膿血……故治風熱筋急拘攣</dd><dt>禁忌</dt><dd>殺蛔墮胎</dd><dt>炮製</dt><dd>但其力和緩，用之須倍於他藥。……炒熟微研。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>原書載能墮胎，孕婦慎用。</p></aside>
  </section>
 </article>
 <article class="pair" id="神麯">
@@ -18045,6 +18132,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>神麯味甘，開胃消食，<br>破結逐痰，調中下氣。</p><small>（炒。）</small></div>
   <h3 class="src">本草備要 <span>谷菜部・神麯</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/gucaibu.html#神麯">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>宣，行氣，化痰，消食</dd><dt>性味</dt><dd>辛散氣，甘調中，溫開胃。</dd><dt>功用</dt><dd>化水穀，消積滯</dd><dt>主治</dt><dd>治痰逆癥結，瀉痢脹滿。回乳……下胎……亦治目病</dd><dt>炮製</dt><dd>造麴法，以五月五日，六月六日，用白麵百斤，赤豆末、杏仁泥、青蒿、蒼耳、紅蓼汁各三升……通和作餅，罯生黃衣，曬收。……炒用。</dd><dt>選品</dt><dd>陳者良。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>原書載能下胎、回乳，孕婦與哺乳期婦女慎用。</p></aside>
  </section>
 </article>
 <article class="pair" id="醋">
@@ -18516,6 +18604,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>大蒜辛溫，化肉消穀，<br>解毒散癰，多用傷目。</p></div>
   <h3 class="src">本草備要 <span>谷菜部・大蒜</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/gucaibu.html#大蒜">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>宣，通竅，辟惡</dd><dt>性味</dt><dd>辛溫。</dd><dt>功用</dt><dd>開胃健脾，通五臟，達諸竅……去寒濕，解暑氣，闢瘟疫，消癰腫……破症積，化肉食，殺蛇蟲蠱毒。</dd><dt>主治</dt><dd>切片，灼艾，灸（音九）一切癰疽，惡瘡腫核。</dd><dt>禁忌</dt><dd>然其氣熏臭，多食生痰動火，散氣耗血，損目昏神……忌蜜。</dd><dt>選品</dt><dd>獨頭者尤良</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>生蒜久敷皮膚會灼傷起泡。</p></aside>
  </section>
 </article>
 <article class="pair" id="薤白">
@@ -18642,6 +18731,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>乾薑味辛，表解風寒，<br>炮苦逐冷，虛熱尤堪。</p></div>
   <h3 class="src">本草備要 <span>谷菜部・乾薑、黑姜</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/gucaibu.html#乾薑、黑姜">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>燥，回陽，宣，通脈</dd><dt>性味</dt><dd>生用辛溫，逐寒邪而發表。炮則辛苦大熱，除胃冷而守中</dd><dt>功用</dt><dd>溫經止血……定嘔消痰，去臟腑沉寒痼冷。……開五臟六腑，通四肢關節，宣諸脈絡。</dd><dt>主治</dt><dd>治冷痹寒痞，反胃下利。</dd><dt>禁忌</dt><dd>多用損陰耗氣，孕婦忌之</dd><dt>炮製</dt><dd>母姜曬乾者為乾薑，炮黑為黑姜。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>辛熱動血，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="山藥">
@@ -18888,6 +18978,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>白芥子辛，專化脅痰，<br>瘧蒸痞塊，服之能安。</p><small>（炒。）</small></div>
   <h3 class="src">本草備要 <span>谷菜部・白芥子</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/gucaibu.html#白芥子">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>宣，利氣，豁痰</dd><dt>性味</dt><dd>辛溫入肺。</dd><dt>功用</dt><dd>通行經絡，溫中開胃，發汗散寒，利氣豁痰，消腫止痛</dd><dt>主治</dt><dd>治咳嗽反胃，痹木腳氣，筋骨諸病……痰在脅下及皮裡膜外，非此不能達行。</dd><dt>禁忌</dt><dd>久嗽肺虛人禁用</dd><dt>炮製</dt><dd>煎湯不可過熟，熟則力減。</dd><dt>選品</dt><dd>北產者良。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>調敷過久可致皮膚紅腫起泡。</p></aside>
  </section>
 </article>
 <article class="pair" id="馬齒莧">
@@ -19048,11 +19139,12 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>馬齒莧寒。青盲白翳。<br>利便殺蟲。癥癰咸治。</p></div>
   <h3 class="src">本草備要 <span>谷菜部・馬齒莧</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/gucaibu.html#馬齒莧">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉熱，散血</dd><dt>功用</dt><dd>酸寒。散血解毒，祛風殺蟲。</dd><dt>主治</dt><dd>治諸淋疳痢……血癖惡瘡……小兒丹毒……利腸滑產。</dd><dt>單方</dt><dd>搗汁，和雞子白服，治赤白痢</dd><dt>選品</dt><dd>葉如馬齒，有大、小二種，小者入藥。</dd><dt>炮製</dt><dd>性至難燥，去莖用</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>性寒滑利，原書載能滑產，孕婦慎用。</p></aside>
  </section>
 </article>
 <article class="pair" id="瓜蒂">
  <section class="card front">
-  <div class="no">谷菜部 第 37 條</div><div class="seal">谷菜<br>部</div>
+  <div class="no">谷菜部 第 37 條</div><div class="seal">谷菜<br>部</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="瓜蒂插畫：甜瓜的藤蔓，心形淺裂的大葉、黃色五瓣花與捲鬚，下垂一顆以短柄相連的長圓形黃色甜瓜；旁邊是數條乾燥果柄，細長扭曲，灰黃至棕黃色，連接瓜的一端膨大成皺縮的小圓盤">
   <defs>
     <g id="c276-lf"><path d="M0 0 L0 -12" stroke="#5e7f3e" stroke-width="1.4" fill="none"/><path d="M0 -12 C-6 -9 -14 -9 -20 -14 L-25 -20 C-25 -25 -24 -29 -24 -32 L-19 -38 C-17 -42 -13 -44 -10 -45 L-3 -48 L0 -51 L3 -48 L10 -45 C13 -44 17 -42 19 -38 L24 -32 C24 -29 25 -25 25 -20 L20 -14 C14 -9 6 -9 0 -12 Z" stroke-linejoin="round"/><path d="M0 -12 L0 -46 M0 -12 L-20 -36 M0 -12 L20 -36 M0 -12 L-22 -18 M0 -12 L22 -18" stroke="#4f6b3a" stroke-width=".5" fill="none" opacity=".6"/></g>
@@ -19101,6 +19193,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>瓜蒂苦寒，善能吐痰，<br>消身浮腫，並治黃疽。</p></div>
   <h3 class="src">本草備要 <span>谷菜部・甜瓜蒂</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/gucaibu.html#甜瓜蒂">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>宣，湧，吐。與淡豆豉、赤小豆，併為吐藥</dd><dt>性味</dt><dd>苦寒。陽明（胃）吐藥，能吐風熱痰涎，上隔宿食</dd><dt>主治</dt><dd>治風眩頭痛，懊憹不眠，癲癇喉痹，頭目濕氣，水腫黃疸</dd><dt>禁忌</dt><dd>上部無實邪者禁用（能損胃耗氣……）</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>過量可致劇烈吐瀉、呼吸循環衰竭而死；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="冬瓜">
@@ -19395,11 +19488,12 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>自然銅辛，接骨續筋，<br>既散瘀血，又善止疼。</p></div>
   <h3 class="src">本草備要 <span>金石水土部・自然銅</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/jinshi.html#自然銅">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>重，續筋骨</dd><dt>性味</dt><dd>辛平。</dd><dt>主治</dt><dd>主折傷，續筋骨，散瘀止痛</dd><dt>說明</dt><dd>折傷必有死血瘀滯經絡，然須審虛實，佐以養血、補氣、溫經之藥。</dd><dt>禁忌</dt><dd>銅非煅不可用，火毒、金毒相煽，復挾香藥，熱毒內攻，雖有接骨之功，必多燥散之禍，用者慎之</dd><dt>炮製</dt><dd>產銅坑中。火煅、醋淬七次，細研，甘草水飛用</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>常夾雜砷、鉛，須經炮製，不可過量、久服；孕婦慎用。</p></aside>
  </section>
 </article>
 <article class="pair" id="硃砂">
  <section class="card front">
-  <div class="no">金石水土部 第 8 條</div><div class="seal">金石<br>水土</div>
+  <div class="no">金石水土部 第 8 條</div><div class="seal">金石<br>水土</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="硃砂插畫：白色母岩上嵌著數顆暗紅色有光澤的晶塊；旁邊是一堆鮮紅色的細碎顆粒與片狀硃砂">
   <!-- 原礦 -->
   <linearGradient id="c280-rk1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0ede4"/><stop offset=".55" stop-color="#ebe7dc"/><stop offset="1" stop-color="#a9a69e"/></linearGradient><path d="M142.0 189.0 L122.9 218.4 L101.0 218.4 L66.4 217.7 L48.6 218.8 L27.5 197.0 L20.6 165.9 L42.6 154.7 L63.6 154.8 L103.0 156.1 L122.5 163.7 Z" fill="url(#c280-rk1)" stroke="#9c968a" stroke-width="0.9" stroke-linejoin="round"/><path d="M20.6 165.9 L42.6 154.7 L63.6 154.8 L103.0 156.1 L122.5 163.7 L76.2 184.7 Z" fill="#f4f1eb" opacity=".55"/><path d="M20.6 165.9 L76.2 184.7 L122.5 163.7" stroke="#9c968a" stroke-width=".6" fill="none" opacity=".8"/>
@@ -19686,11 +19780,12 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>硃砂味甘，鎮心養神，<br>驅邪殺鬼，定魄安魂。</p></div>
   <h3 class="src">本草備要 <span>金石水土部・丹砂</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/jinshi.html#丹砂">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>重，鎮心，定驚，瀉熱</dd><dt>性味</dt><dd>體陽性陰（內含陰汞），味甘而涼，色赤屬火</dd><dt>功用</dt><dd>瀉心經邪熱（心經血分主藥），鎮心清肝，明目發汗（汗為心液），定驚祛風，辟邪……解毒……止渴安胎</dd><dt>禁忌</dt><dd>多服反令人癡呆</dd><dt>炮製</dt><dd>細研，水飛三次用（生用無毒，火煉則有毒，服餌常殺人）。</dd><dt>選品</dt><dd>辰產，明如箭鏃者良（名箭鏃砂）。</dd><dt>配伍</dt><dd>惡磁石。畏鹽水。忌一切血</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>含硫化汞，久服、過量或加熱可致汞中毒；孕婦、兒童忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="水銀">
  <section class="card front">
-  <div class="no">金石水土部 第 9 條</div><div class="seal">金石<br>水土</div>
+  <div class="no">金石水土部 第 9 條</div><div class="seal">金石<br>水土</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="水銀插畫：銀白色、有金屬光澤的液態金屬，聚成一灘並散成大小不一的圓珠">
 <defs>
     <radialGradient id="c281-hg" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffffff"/><stop offset=".25" stop-color="#e4e8ec"/><stop offset=".65" stop-color="#9aa2ab"/><stop offset="1" stop-color="#5c636b"/></radialGradient>
@@ -19731,6 +19826,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>水銀性寒，治疥殺蟲，<br>斷絕胎孕，催生立通。</p></div>
   <h3 class="src">本草備要 <span>金石水土部・水銀</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/jinshi.html#水銀">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>重，外用殺蟲</dd><dt>性味</dt><dd>辛寒，陰毒。</dd><dt>功用</dt><dd>功專殺蟲。</dd><dt>主治</dt><dd>治瘡疥蟣蝨……解金、銀、銅、錫毒（能殺五金），墮胎絕孕。</dd><dt>禁忌</dt><dd>頭瘡切不可用，恐入經絡，令人筋骨拘攣</dd><dt>配伍</dt><dd>畏磁石、砒霜。</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>劇毒，蒸氣與皮膚接觸都可中毒；不可內服、外塗。</p></aside>
  </section>
 </article>
 <article class="pair" id="石膏">
@@ -19828,6 +19924,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>滑石沉寒，滑能利竅，<br>解渴除煩，濕熱可療。</p><small>（白色者佳，雜色者毒。）</small></div>
   <h3 class="src">本草備要 <span>金石水土部・滑石</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/jinshi.html#滑石">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>滑，利竅，通，行水，體重，瀉火氣，輕，解肌</dd><dt>性味</dt><dd>滑利竅，淡滲濕，甘益氣，補脾胃，寒瀉熱，降心火。</dd><dt>功用</dt><dd>色白入肺，上開腠理而發表（肺主皮毛），下走膀胱而行水，通六腑九竅津液，為足太陽經（膀胱）本藥。</dd><dt>主治</dt><dd>治中暑積熱，嘔吐煩渴，黃疸水腫，腳氣淋閉（偏主石淋），水瀉熱痢……為蕩熱除濕之要劑。</dd><dt>禁忌</dt><dd>若無濕、小便利而渴者，內有燥熱，宜滋潤，或誤服此，則愈亡其津液而渴轉甚矣</dd><dt>選品</dt><dd>白而潤者良。</dd><dt>配伍</dt><dd>石葦為使。宜甘草（走泄之性，宜甘草以和之）。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能滑胎，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="芒硝">
@@ -19899,6 +19996,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>芒硝苦寒，實熱積聚，<br>蠲痰潤燥，疏通便閉。</p><small>（即朴硝用再煎煉，傾入盆內，結成芒硝也。）</small></div>
   <h3 class="src">本草備要 <span>金石水土部・朴硝、芒硝</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/jinshi.html#朴硝、芒硝">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>大瀉，潤燥，軟堅</dd><dt>性味</dt><dd>辛能潤燥，咸能軟堅，苦能下泄，大寒能除熱。朴硝酷澀性急，芒硝經煉稍緩。</dd><dt>功用</dt><dd>能盪滌三焦、腸、胃實熱，推陳致新</dd><dt>主治</dt><dd>治陽強之病，傷寒……疫痢，積聚結癖，留血停痰，黃疸淋閉，瘰癧瘡腫，目赤障翳。</dd><dt>禁忌</dt><dd>通經墮胎……病非熱邪深固、閉結不通，不可輕投</dd><dt>炮製</dt><dd>生於鹵地，刮取煎煉。在底者，為朴硝；在上有芒者，為芒硝</dd><dt>配伍</dt><dd>大黃為使</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>瀉下力強，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="玄明粉">
@@ -19934,6 +20032,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>玄明味辛，能蠲宿垢，<br>化積消痰，諸熱可療。</p><small>（用朴硝一斤，蘿蔔一斤同煮，蘿蔔熟為度，綿紙濾過，瓷盆內，露一宿收之，宜冬月制。）</small></div>
   <h3 class="src">本草備要 <span>金石水土部・元明粉</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/jinshi.html#元明粉">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉熱，潤燥，軟堅</dd><dt>性味</dt><dd>辛甘而冷。</dd><dt>功用</dt><dd>去胃中之實熱，蕩腸中之宿垢。潤燥破結，消腫明目</dd><dt>禁忌</dt><dd>若胃虛無實熱者禁用。俱忌苦參。</dd><dt>炮製</dt><dd>朴硝煎化用萊菔煮，再用甘草煎，入罐火煅，以去其鹹寒之性，陰中有陽，性稍和緩。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>有瀉下作用，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="赤石脂">
@@ -20056,7 +20155,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 </article>
 <article class="pair" id="硼砂">
  <section class="card front">
-  <div class="no">金石水土部 第 21 條</div><div class="seal">金石<br>水土</div>
+  <div class="no">金石水土部 第 21 條</div><div class="seal">金石<br>水土</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="硼砂插畫：灰色母岩上一簇無色至白色、略透明的短柱狀晶體；旁邊是數塊不規則的白色硼砂塊與碎粒">
   <!-- 原礦 -->
   <linearGradient id="c289-rk1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cac6bd"/><stop offset=".55" stop-color="#b9b4a8"/><stop offset="1" stop-color="#858178"/></linearGradient><path d="M128.4 206.5 L116.2 218.6 L95.1 220.1 L65.3 220.7 L48.3 220.6 L32.4 205.3 L31.0 199.0 L75.1 189.2 L95.7 187.8 L118.6 192.7 Z" fill="url(#c289-rk1)" stroke="#7d786e" stroke-width="0.9" stroke-linejoin="round"/><path d="M31.0 199.0 L75.1 189.2 L95.7 187.8 L118.6 192.7 L72.9 207.3 Z" fill="#d8d5cf" opacity=".55"/><path d="M31.0 199.0 L72.9 207.3 L118.6 192.7" stroke="#7d786e" stroke-width=".6" fill="none" opacity=".8"/><path d="M72.9 207.3 L116.2 218.6" stroke="#7d786e" stroke-width=".5" opacity=".7"/>
@@ -20098,11 +20197,12 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>硼砂味辛，療喉腫痛，<br>膈上熱痰，噙化立中。</p></div>
   <h3 class="src">本草備要 <span>金石水土部・硼砂</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/jinshi.html#硼砂">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>潤，生津，去痰熱</dd><dt>性味</dt><dd>甘微咸涼。</dd><dt>功用</dt><dd>色白質輕，故除上焦胸膈之痰熱，生津止嗽。</dd><dt>主治</dt><dd>治喉痹、口齒諸病（初覺喉中腫痛，含化咽津，則不成痹）……故治噎膈積塊，結核胬肉，目翳骨哽</dd><dt>選品</dt><dd>出西番者，白如明礬，出南番者，黃如桃膠。</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>內服會蓄積，過量可致吐瀉、腎損害；孕婦、嬰幼兒忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="硇砂">
  <section class="card front">
-  <div class="no">金石水土部 第 22 條</div><div class="seal">金石<br>水土</div>
+  <div class="no">金石水土部 第 22 條</div><div class="seal">金石<br>水土</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="硇砂插畫：數塊灰白色、具纖維狀紋理的白硇砂塊；旁邊是一堆暗紫紅色、近立方體的紫硇砂塊">
   <!-- 白硇砂 -->
   <ellipse cx="80" cy="212" rx="66" ry="8" fill="#000" opacity=".07"/>
@@ -20160,6 +20260,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>硇砂有毒，潰癰爛肉，<br>除翳生肌，破癥消毒。</p></div>
   <h3 class="src">本草備要 <span>金石水土部・硇砂</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/jinshi.html#硇砂">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉，消肉積</dd><dt>性味</dt><dd>鹹苦辛熱，有毒。</dd><dt>功用</dt><dd>消食破瘀。</dd><dt>主治</dt><dd>治噎膈癥瘕，去目翳胬肉，暖子宮，助陽道</dd><dt>禁忌</dt><dd>忌羊血。</dd><dt>炮製</dt><dd>水飛過，醋煮，干如霜用（畏醋）。</dd><dt>選品</dt><dd>出西戎。乃滷液結成，狀如鹽塊，置冷濕處即化。白淨者良。</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>有腐蝕性，內服可致消化道潰爛、出血；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="磁石">
@@ -20243,6 +20344,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>磁石味鹹。專殺鐵毒。<br>若誤吞針。繫線即出。</p></div>
   <h3 class="src">本草備要 <span>金石水土部・磁石</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/jinshi.html#磁石">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>重，補腎</dd><dt>性味</dt><dd>辛鹹。色黑屬水，能引肺金之氣入腎。補腎益精，除煩祛熱，通耳明目</dd><dt>主治</dt><dd>治羸弱周痹，骨節痠痛……驚癇（重鎮怯）腫核（咸軟堅），誤吞針鐵（末服），止金瘡血</dd><dt>選品</dt><dd>色黑，能吸鐵者真。</dd><dt>炮製</dt><dd>火煅醋淬，碾末，水飛，或醋煮三日夜用。</dd><dt>配伍</dt><dd>柴胡為使。殺鐵消金。惡牡丹。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>誤吞鐵針有穿孔之虞，不可靠服磁石處理。</p></aside>
  </section>
 </article>
 <article class="pair" id="青礞石">
@@ -20276,6 +20378,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>青礞石寒。硝煅金色。<br>墜痰消食。神妙莫測。</p><small>（用焰硝同入鍋內。火煅如金色者。）</small></div>
   <h3 class="src">本草備要 <span>金石水土部・礞石</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/jinshi.html#礞石">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>重，瀉痰</dd><dt>性味</dt><dd>有毒，體重沉墜。</dd><dt>功用</dt><dd>色青入肝，制以硝石，能平肝下氣，為治驚利痰之聖藥</dd><dt>禁忌</dt><dd>氣弱脾虛者禁用。</dd><dt>選品</dt><dd>堅細青黑，中有白星點。……如無金星者不入藥。</dd><dt>炮製</dt><dd>硝石、礞石等分，打碎拌勻，入坩鍋煅至硝盡、石色如金為度。……研末水飛，去硝毒用。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>質重攻痰，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="代赭石">
@@ -20335,6 +20438,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>代赭石寒。下胎崩帶。<br>兒疳下痢。鎮逆定癇。</p></div>
   <h3 class="src">本草備要 <span>金石水土部・代赭石</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/jinshi.html#代赭石">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>重，鎮虛逆，養陰血</dd><dt>性味</dt><dd>苦寒。養血氣，平血熱，入肝與心包</dd><dt>主治</dt><dd>專治二經血分之病，吐衄崩帶，胎動產難，小兒慢驚……金瘡長肉</dd><dt>方例</dt><dd>仲景治傷寒汗吐下後，心下痞硬、噫氣，用代赭旋覆湯。取其重以鎮虛逆，赤以養陰血也。</dd><dt>炮製</dt><dd>煅紅醋淬，水飛用。</dd><dt>配伍</dt><dd>乾薑為使。畏雄、附。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>常含微量砷，不宜大量或長期服用；孕婦慎用。</p></aside>
  </section>
 </article>
 <article class="pair" id="花蕊石">
@@ -20354,6 +20458,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>花蕊石寒。善止諸血。<br>金瘡血流。產後血湧。</p><small>（火煅研）</small></div>
   <h3 class="src">本草備要 <span>金石水土部・花蕊石</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/jinshi.html#花蕊石">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>澀，止血</dd><dt>性味</dt><dd>酸澀氣平。</dd><dt>功用</dt><dd>專入肝經血分。能化瘀血為水，止金瘡出血</dd><dt>方例</dt><dd>《局方》治損傷諸血，胎產惡血、血暈，有花蕊石散</dd><dt>主治</dt><dd>下死胎胞衣（惡血化則胞胎無阻）。</dd><dt>選品</dt><dd>出陝華代地。體堅色黃。</dd><dt>炮製</dt><dd>煅研，水飛用。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能化瘀血、下死胎，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="爐甘石">
@@ -20372,6 +20477,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>爐甘石平，去翳明目，<br>生肌斂瘡，燥濕解毒。</p></div>
   <h3 class="src">本草備要 <span>金石水土部・爐甘石</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/jinshi.html#爐甘石">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>燥濕，治目疾</dd><dt>性味</dt><dd>甘溫。</dd><dt>功用</dt><dd>陽明胃經藥。受金、銀之氣，金勝木，燥勝濕，故止血消腫，收濕除爛，退赤去翳，為目疾要藥。</dd><dt>選品</dt><dd>產金銀坑中，金銀之苗也。狀如羊腦，松似石脂，能點赤銅為黃</dd><dt>炮製</dt><dd>煅紅、童便淬七次，研粉，水飛用。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>可能夾雜鉛、鎘，只供外用，不可內服。</p></aside>
  </section>
 </article>
 <article class="pair" id="紫石英">
@@ -20615,7 +20721,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 </article>
 <article class="pair" id="雄黃">
  <section class="card front">
-  <div class="no">金石水土部 第 32 條</div><div class="seal">金石<br>水土</div>
+  <div class="no">金石水土部 第 32 條</div><div class="seal">金石<br>水土</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="雄黃插畫：母岩上叢生的橙紅色柱狀晶體；旁邊是橙紅色、表面附有黃色粉末的塊狀藥材與粉末">
 <defs>
     <linearGradient id="c297-rg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b8361a"/><stop offset=".5" stop-color="#f06a32"/><stop offset="1" stop-color="#a42e16"/></linearGradient>
@@ -20656,11 +20762,12 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>雄黃甘辛，辟邪解毒，<br>更治蛇虺，喉風瘜肉。</p></div>
   <h3 class="src">本草備要 <span>金石水土部・雄黃</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/jinshi.html#雄黃">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>重，解毒，殺蟲</dd><dt>性味</dt><dd>辛溫有毒。得正陽之氣，入肝經氣分。</dd><dt>功用</dt><dd>搜肝強脾，散百節大風，殺百毒，闢鬼魅。</dd><dt>主治</dt><dd>治驚癇痰涎，頭痛眩暈，暑瘧澼痢，泄瀉積聚……治勞疳瘡疥蛇傷。</dd><dt>炮製</dt><dd>醋浸，入萊菔汁煮，乾用。</dd><dt>選品</dt><dd>赤似雞冠，明徹不臭，重三五兩者良。</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>含砷，過量、久服可致中毒並致癌；切忌火煅；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="硫黃">
  <section class="card front">
-  <div class="no">金石水土部 第 33 條</div><div class="seal">金石<br>水土</div>
+  <div class="no">金石水土部 第 33 條</div><div class="seal">金石<br>水土</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="硫黃插畫：灰色母岩上長出一簇亮黃色雙錐形晶體；旁邊是數塊不規則的黃色塊狀硫黃，表面有細孔與脂肪光澤">
   <!-- 原礦 -->
   <linearGradient id="c298-rk1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a9a7a1"/><stop offset=".55" stop-color="#8d8a82"/><stop offset="1" stop-color="#65635d"/></linearGradient><path d="M141.3 200.3 L134.9 217.8 L99.3 222.0 L62.5 222.4 L30.3 219.7 L19.8 207.2 L28.2 195.3 L39.6 179.6 L71.5 174.7 L106.5 182.7 L136.5 191.8 Z" fill="url(#c298-rk1)" stroke="#5e5b55" stroke-width="0.9" stroke-linejoin="round"/><path d="M28.2 195.3 L39.6 179.6 L71.5 174.7 L106.5 182.7 L136.5 191.8 L71.7 203.8 Z" fill="#c0beba" opacity=".55"/><path d="M28.2 195.3 L71.7 203.8 L136.5 191.8" stroke="#5e5b55" stroke-width=".6" fill="none" opacity=".8"/><path d="M71.7 203.8 L30.3 219.7" stroke="#5e5b55" stroke-width=".5" opacity=".7"/>
@@ -20735,11 +20842,12 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>硫黃性熱，掃除疥瘡，<br>壯陽逐冷，寒邪敢當。</p></div>
   <h3 class="src">本草備要 <span>金石水土部・石硫黃</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/jinshi.html#石硫黃">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>燥，補陽，殺蟲</dd><dt>性味</dt><dd>味酸有毒。大熱純陽……補命門真火不足。</dd><dt>功用</dt><dd>性雖熱而疏利大腸，與燥澀者不同</dd><dt>主治</dt><dd>治寒痹冷癖，足寒無力，老人虛秘……婦人陰蝕，小兒慢驚。暖精壯陽，殺蟲療瘡</dd><dt>炮製</dt><dd>取色黃堅如石者，以萊菔剜空，入硫合定，糠火煨熟，去其臭氣</dd><dt>配伍</dt><dd>畏細辛、諸血、醋。</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>常夾雜砷，內服不當可致中毒；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="砒霜">
  <section class="card front">
-  <div class="no">金石水土部 第 37 條</div><div class="seal">金石<br>水土</div>
+  <div class="no">金石水土部 第 37 條</div><div class="seal">金石<br>水土</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="砒霜插畫：原礦砒石為白色帶淡紅色紋的不規則塊；旁邊是砒霜，白色結晶性粉末與碎塊">
 <defs>
     <linearGradient id="c299-ws" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#eef0f2"/><stop offset="1" stop-color="#cfd4d8"/></linearGradient>
@@ -20804,6 +20912,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>砒霜有毒，風痰可吐，<br>截瘧除哮，能消沉痼。</p></div>
   <h3 class="src">本草備要 <span>金石水土部・砒石</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/jinshi.html#砒石">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>大燥，劫痰</dd><dt>性味</dt><dd>辛苦而咸。大熱大毒，砒霜尤烈。</dd><dt>功用</dt><dd>專能燥痰，可作吐藥。</dd><dt>主治</dt><dd>療風痰在胸膈，截瘧除哮。外用蝕敗肉，殺蟲枯痔。</dd><dt>選品</dt><dd>出信州，故名信石，衡州次之。……生者名砒黃，煉者名砒霜。</dd><dt>配伍</dt><dd>畏綠豆、冷水、羊血。</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>劇毒且致癌，極少量即可致死；不可自行內服或外用。</p></aside>
  </section>
 </article>
 <article class="pair" id="白礬">
@@ -20871,6 +20980,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>白礬味酸，善解諸毒，<br>治症多能，難以盡述。</p></div>
   <h3 class="src">本草備要 <span>金石水土部・白礬</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/jinshi.html#白礬">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>澀，燥濕，墜痰</dd><dt>性味</dt><dd>酸鹹而寒，性澀而收。</dd><dt>功用</dt><dd>燥濕追涎，化痰墜濁，解毒生津，除風殺蟲，止血定痛</dd><dt>主治</dt><dd>治驚癇黃疸，血痛喉痹……疔腫癰疽，瘰癧疥癬，虎、犬、蛇、蟲咬傷</dd><dt>禁忌</dt><dd>多服損心、肺，傷骨</dd><dt>炮製</dt><dd>取潔白光瑩者，煅用。</dd><dt>配伍</dt><dd>甘草為使。畏麻黃。惡牡蠣</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>內服刺激腸胃，不可長期服用，以免鋁蓄積。</p></aside>
  </section>
 </article>
 <article class="pair" id="食鹽">
@@ -21086,6 +21196,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>食鹽味鹹，能吐中痰，<br>心腹卒痛，過多損顏。</p></div>
   <h3 class="src">本草備要 <span>金石水土部・食鹽</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/jinshi.html#食鹽">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉熱，潤燥，補心，通二便，宣，引吐</dd><dt>性味</dt><dd>鹹甘辛寒。</dd><dt>功用</dt><dd>咸潤下，故通大、小便……咸軟堅，故治結核積聚。又能湧吐醒酒</dd><dt>主治</dt><dd>故治目赤癰腫，血熱熱疾……故治痰飲喘逆</dd><dt>禁忌</dt><dd>多食傷肺、走血、滲津發渴……凡血病哮喘、水腫、消渴人為大忌</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>喝濃鹽水催吐、醒酒，可致高血鈉甚至死亡，不可仿效。</p></aside>
  </section>
 </article>
 <article class="pair" id="兒茶">
@@ -21133,6 +21244,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>伏龍肝溫。治疫安胎。<br>吐氣咳逆。心煩妙哉。</p><small>（取年深色變褐者佳）</small></div>
   <h3 class="src">本草備要 <span>金石水土部・伏龍肝</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/jinshi.html#伏龍肝">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>重，調中，止血，燥濕，消腫</dd><dt>性味</dt><dd>辛溫。調中止血、去濕消腫。</dd><dt>主治</dt><dd>治咳逆反胃，吐衄崩帶，尿血遺精，腸風癰腫……臍瘡（研敷）丹毒……催生下胎</dd><dt>選品</dt><dd>釜心多年黃土，一云灶額內火氣，積久結成如石，外赤中黃。</dd><dt>炮製</dt><dd>研細，水飛用。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>原書載能催生下胎，孕婦慎用。</p></aside>
  </section>
 </article>
 <article class="pair" id="雞內金">
@@ -21286,6 +21398,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>五靈味甘，血痢腹疼，<br>止血用炒，行血用生。</p></div>
   <h3 class="src">本草備要 <span>禽獸部・五靈脂</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/qinshou.html#五靈脂">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>宣，行血，止痛</dd><dt>性味</dt><dd>甘溫純陰，氣味俱厚。入肝經血分。</dd><dt>功用</dt><dd>通利血脈，散血和血，血閉能通（生用），經多能止（炒用）。</dd><dt>主治</dt><dd>治血痹血積，血眼血痢，腸風崩中，一切血病……心腹血氣，一切諸痛。</dd><dt>禁忌</dt><dd>血虛無瘀者忌用</dd><dt>炮製</dt><dd>研末酒飛，去砂石用。行血宜生，止血宜炒。</dd><dt>選品</dt><dd>北地鳥名，寒號蟲矢也……糖心潤澤者真。</dd><dt>配伍</dt><dd>惡人參。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能活血散瘀，孕婦慎用。</p></aside>
  </section>
 </article>
 <article class="pair" id="夜明砂">
@@ -21305,6 +21418,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>夜明砂糞。能下死胎。<br>小兒無辜。瘰癧堪裁。</p><small>（一名伏翼糞。一名蝙蝠屎。）</small></div>
   <h3 class="src">本草備要 <span>禽獸部・夜明砂</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/qinshou.html#夜明砂">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉，散血，明目</dd><dt>性味</dt><dd>辛寒。</dd><dt>主治</dt><dd>肝經血分藥。活血消積，治目盲障翳……瘧鬾（音奇。小兒鬼）驚疳……血氣腹痛</dd><dt>方例</dt><dd>加石決明豬肝煎，名決明夜靈散，治雞盲眼</dd><dt>選品</dt><dd>蝙蝠矢也，食蚊，砂皆蚊眼，故治目疾。淘淨焙用。</dd><dt>配伍</dt><dd>惡白薇、白蘞。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>原書載能下死胎，孕婦慎用。</p></aside>
  </section>
 </article>
 <article class="pair" id="牛黃">
@@ -21371,6 +21485,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>牛黃味苦，大治風痰，<br>安魂定魄，驚癇靈丹。</p></div>
   <h3 class="src">本草備要 <span>禽獸部・牛黃</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/qinshou.html#牛黃">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉熱，利痰，涼驚</dd><dt>性味</dt><dd>甘涼。牛有病，在心、肝、膽之間凝結成黃，故還以治心、肝、膽之病</dd><dt>功用</dt><dd>清心解熱，利痰涼驚，通竅辟邪。</dd><dt>主治</dt><dd>治中風入臟，驚癇口噤……小兒百病……發痘墮胎（善通竅）。</dd><dt>選品</dt><dd>輕虛、氣香者良……但磨指甲上，黃透指甲者為真</dd><dt>配伍</dt><dd>得牡丹、菖蒲良（聰耳明目），人參為使。惡龍骨、龍膽、地黃、常山。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>原書載能墮胎，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="阿膠">
@@ -21555,6 +21670,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>犀角酸寒，代毒辟邪，<br>解熱止血，消腫蛇毒。</p></div>
   <h3 class="src">本草備要 <span>禽獸部・犀角</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/qinshou.html#犀角">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>瀉心、胃大熱</dd><dt>性味</dt><dd>苦酸鹹寒。</dd><dt>功用</dt><dd>涼心瀉肝，清胃中大熱，祛風利痰，辟邪解毒。</dd><dt>主治</dt><dd>治傷寒時疫，發黃發斑……吐血下血，蓄血譫狂，痘瘡黑陷，消癰化膿，定驚明目。</dd><dt>禁忌</dt><dd>妊婦忌之（能消胎氣……）</dd><dt>選品</dt><dd>烏而光潤者勝，角尖尤勝</dd><dt>配伍</dt><dd>升麻為使。忌鹽。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>原書載能消胎氣，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="羚羊角">
@@ -21848,6 +21964,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>麝香辛暖。善通關竅，<br>伐鬼安驚，解毒甚妙。</p></div>
   <h3 class="src">本草備要 <span>禽獸部・麝香</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/qinshou.html#麝香">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>宣，通竅</dd><dt>性味</dt><dd>辛溫香竄。</dd><dt>功用</dt><dd>開經絡，通諸竅，透肌骨，暖水臟。</dd><dt>主治</dt><dd>治卒中諸風、諸氣、諸血、諸痛，痰厥驚癇……癥瘕瘴瘧，鼻窒耳聾，目翳陰冷。</dd><dt>禁忌</dt><dd>殺蟲墮胎。……忌蒜。不可近鼻，防蟲入腦</dd><dt>炮製</dt><dd>研用。</dd><dt>選品</dt><dd>凡使麝香，用當門子尤妙。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能墮胎，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="龍骨">
@@ -21923,7 +22040,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 </article>
 <article class="pair" id="白花蛇">
  <section class="card front">
-  <div class="no">鱗介魚蟲部 第 11 條</div><div class="seal">鱗介<br>魚蟲</div>
+  <div class="no">鱗介魚蟲部 第 11 條</div><div class="seal">鱗介<br>魚蟲</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="白花蛇插畫：盤曲的五步蛇（蘄蛇），身體灰褐色，背面有深褐色大三角形斑紋，頭部三角形、吻端尖而上翹，頭背棕黑色、側面淡黃色；旁邊是數段蘄蛇飲片，外皮有深褐與灰白相間的鱗紋，內面可見白色的脊骨與肋骨">
   <defs>
     <g id="c315-pc">
@@ -21974,6 +22091,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>花蛇溫毒，癱瘓喎斜，<br>大風癩疥，諸毒彌佳。</p></div>
   <h3 class="src">本草備要 <span>鱗介魚蟲部・白花蛇</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/linjie.html#白花蛇">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>宣，祛風濕</dd><dt>性味</dt><dd>甘鹹而溫。</dd><dt>功用</dt><dd>故能內走臟腑，外徹皮膚，透骨搜風，截驚定搐。</dd><dt>主治</dt><dd>治風濕癱瘓，大風疥癩</dd><dt>禁忌</dt><dd>凡服蛇酒藥，切忌見風</dd><dt>炮製</dt><dd>頭、尾有毒，各去三寸……酒浸三日，去盡皮、骨</dd><dt>選品</dt><dd>出蘄州。龍頭虎口，黑質白花</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>為毒蛇，毒腺在頭部；須去頭並經炮製，不可生用。</p></aside>
  </section>
 </article>
 <article class="pair" id="烏梢蛇">
@@ -22203,6 +22321,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>穿山甲毒。痔癖惡瘡。<br>吹奶腫痛。通經排膿。</p><small>（用甲銼碎。土炒成。）</small></div>
   <h3 class="src">本草備要 <span>鱗介魚蟲部・穿山甲</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/linjie.html#穿山甲">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>宣，通經絡</dd><dt>性味</dt><dd>鹹寒善竄（喜穿山），專能行散，通經絡，達病所……入厥陰、陽明</dd><dt>主治</dt><dd>治風濕冷痹。通經下乳，消腫潰癰，止痛排膿，和傷發痘……風、瘧、瘡科為要藥</dd><dt>禁忌</dt><dd>癰瘍已潰者忌服。</dd><dt>形態</dt><dd>如鼉而短，似鯉有足。尾甲力更勝。</dd><dt>炮製</dt><dd>或生或燒，酥炙，醋炙。童便，油煎，土炒，隨方用。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>能通經行散，孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="海螵蛸">
@@ -22840,11 +22959,12 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>白蜜甘平，入藥煉熟，<br>益氣補中，潤燥解毒。</p></div>
   <h3 class="src">本草備要 <span>鱗介魚蟲部・蜂蜜</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/linjie.html#蜂蜜">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>補中，潤燥，滑腸</dd><dt>性味</dt><dd>生性涼，能清熱；熟性溫，能補中。</dd><dt>功用</dt><dd>甘而和，故解毒。柔而滑，故潤燥。……和百藥……而與甘草同功。</dd><dt>主治</dt><dd>止嗽治痢……明目悅顏。……煎煉成膠，通大便秘</dd><dt>禁忌</dt><dd>然能滑腸，泄瀉與中滿者忌用之。……忌蔥、鮮萵苣同食</dd><dt>炮製</dt><dd>每蜜一斤入水四兩，桑火慢熬，掠出浮沫，至滴水成珠用。</dd></dl>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>未滿一歲嬰兒不可食用，有肉毒桿菌中毒的危險。</p></aside>
  </section>
 </article>
 <article class="pair" id="蜂房">
  <section class="card front">
-  <div class="no">鱗介魚蟲部 第 29 條</div><div class="seal">鱗介<br>魚蟲</div>
+  <div class="no">鱗介魚蟲部 第 29 條</div><div class="seal">鱗介<br>魚蟲</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="蜂房插畫：樹枝下以短柄懸掛一個灰褐色圓盤狀的長腳蜂巢，正面布滿六角形巢室，部分巢室封有白蓋，巢上停著一隻黃黑相間、翅膀橙褐色的長腳蜂；旁邊是數塊不規則的灰褐色蜂房藥材，表面布滿六角形巢室">
   <defs>
     <clipPath id="c329-c1"><path d="M-34 -10 C-30 -24 -10 -28 6 -26 C22 -26 34 -18 36 -6 C38 8 30 20 14 24 C-2 28 -22 24 -30 14 C-36 6 -36 -2 -34 -10 Z"/></clipPath>
@@ -22901,6 +23021,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>蜂房鹹苦，驚癇瘛瘲，<br>牙疼腫毒，瘰癧腸癰。</p></div>
   <h3 class="src">本草備要 <span>鱗介魚蟲部・露蜂房</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/linjie.html#露蜂房">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>宣，解毒，殺蟲</dd><dt>性味</dt><dd>甘平有毒。</dd><dt>功用</dt><dd>陽明藥也，取其以毒攻毒，兼殺蟲之功耳</dd><dt>主治</dt><dd>治驚癇瘛瘲，附骨癰疽，根在臟腑……塗瘰癧成瘻……止風、蟲牙痛……敷小兒重舌……起陰痿</dd><dt>炮製</dt><dd>炙用（治癰腫，醋調塗。洗瘡，煎用）</dd><dt>選品</dt><dd>取懸於樹、受風露者</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>內服過量可損傷腎臟。</p></aside>
  </section>
 </article>
 <article class="pair" id="殭蠶">
@@ -23127,7 +23248,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 </article>
 <article class="pair" id="斑蝥">
  <section class="card front">
-  <div class="no">鱗介魚蟲部 第 36 條</div><div class="seal">鱗介<br>魚蟲</div>
+  <div class="no">鱗介魚蟲部 第 36 條</div><div class="seal">鱗介<br>魚蟲</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="斑蝥插畫：俯視的南方大斑蝥，頭與前胸黑色，觸角細長，鞘翅黑色帶三條黃色波狀橫紋；旁邊是一堆乾燥蟲體，長圓形，鞘翅黑色與棕黃色橫紋相間，足多已脫落">
   <defs>
     <g id="c335-dr">
@@ -23174,11 +23295,12 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>斑蝥有毒，破通利經，<br>諸瘡瘰癧，水道能行。</p></div>
   <h3 class="src">本草備要 <span>鱗介魚蟲部・斑蝥</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/linjie.html#斑蝥">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>大瀉，以毒攻毒</dd><dt>性味</dt><dd>辛寒有毒。</dd><dt>主治</dt><dd>外用蝕死肌，敷疥癬惡瘡；內用破石淋，拔瘰癧疔腫</dd><dt>禁忌</dt><dd>潰肉（肌肉近之則爛）墮胎。</dd><dt>炮製</dt><dd>去頭、足，糯米炒熟，生用則吐瀉</dd><dt>配伍</dt><dd>畏巴豆、丹參。惡甘草、豆花</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>劇毒，極少量內服即可致腎衰竭、死亡；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="全蠍">
  <section class="card front">
-  <div class="no">鱗介魚蟲部 第 37 條</div><div class="seal">鱗介<br>魚蟲</div>
+  <div class="no">鱗介魚蟲部 第 37 條</div><div class="seal">鱗介<br>魚蟲</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="全蠍插畫：俯視的東亞鉗蠍，黃褐色，前方一對鉗狀觸肢，四對步足，背部體節較深色，細長的後腹部向上彎曲，末端有毒針；旁邊是兩隻乾燥的全蠍藥材，深棕色，尾部捲曲">
   <defs>
 <g id="c336-lv">
@@ -23242,11 +23364,12 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>全蠍味辛，卻風痰毒，<br>口眼喎斜，風癇發搐。</p></div>
   <h3 class="src">本草備要 <span>鱗介魚蟲部・蠍</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/linjie.html#蠍">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>宣，去風</dd><dt>性味</dt><dd>辛甘有毒。色青屬木</dd><dt>主治</dt><dd>治諸風眩掉（皆屬肝木），驚癇搐掣，口眼喎斜（白附、殭蠶、全蠍等分為末，名牽正散。酒服二錢，甚效），瘧疾風瘡，耳聾帶疝，厥陰風木之病</dd><dt>禁忌</dt><dd>類中風、慢脾驚屬虛者忌用。</dd><dt>炮製</dt><dd>全用去足，焙，或用尾，尾力尤緊。</dd><dt>選品</dt><dd>形緊小者良</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>過量可致中毒，嚴重者呼吸麻痺；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="蜈蚣">
  <section class="card front">
-  <div class="no">鱗介魚蟲部 第 38 條</div><div class="seal">鱗介<br>魚蟲</div>
+  <div class="no">鱗介魚蟲部 第 38 條</div><div class="seal">鱗介<br>魚蟲</div><div class="tox-mark" title="有毒，見背面用藥提醒">毒</div>
   <div class="pic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="蜈蚣插畫：頭板紅褐、背板墨綠、各節有一對黃色步足、末對步足向後延長的蜈蚣背面；旁邊是三條乾燥壓平的長條蜈蚣">
 <defs>
 <linearGradient id="c337-b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1f2f2c"/><stop offset=".5" stop-color="#4c625a"/><stop offset="1" stop-color="#1f2f2c"/></linearGradient>
@@ -23270,6 +23393,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>蜈蚣味辛。蛇虺惡毒。<br>止痙除邪。墮胎逐瘀。</p><small>（頭足赤者佳。炙黃。去頭足。）</small></div>
   <h3 class="src">本草備要 <span>鱗介魚蟲部・蜈蚣</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/linjie.html#蜈蚣">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>宣，去風</dd><dt>性味</dt><dd>辛溫有毒。入厥陰肝經。</dd><dt>主治</dt><dd>善走能散，治臍風撮口……驚癇瘰癧，蛇症（能制蛇）瘡甲……殺蟲……墮胎。</dd><dt>炮製</dt><dd>取赤足黑頭者，火炙，去頭、足、尾、甲，將荷葉火煨用，或酒炙。</dd><dt>配伍</dt><dd>畏蜘蛛、蜒蚰……雞屎、桑皮、鹽</dd></dl>
+  <aside class="warn tox"><b>毒</b><p><small>現代用藥提醒（非古籍原文）</small>過量可致中毒與溶血；孕婦忌用。</p></aside>
  </section>
 </article>
 <article class="pair" id="地龍">
