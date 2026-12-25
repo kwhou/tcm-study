@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="山楂插畫：羽狀深裂葉的枝條，結有成串帶白色小斑點的紅色果實；旁邊是圓形飲片，外皮紅色皺縮，果肉黃棕色，中有淺黃色果核">
+  <defs>
+    <path id="lf" d="M0 0 C2 -4 3 -7 3 -9 L11 -10 L7 -14 L14 -20 L7 -21 C8 -25 9 -29 12 -33 L5 -32 C4 -36 2 -40 0 -44 C-2 -40 -4 -36 -5 -32 L-12 -33 C-9 -29 -8 -25 -7 -21 L-14 -20 L-7 -14 L-11 -10 L-3 -9 C-3 -7 -2 -4 0 0 Z"/>
+    <radialGradient id="fr" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#e5523a"/><stop offset=".7" stop-color="#bf2b1f"/><stop offset="1" stop-color="#8f1f17"/></radialGradient>
+    <g id="fruit">
+      <circle r="9" fill="url(#fr)"/>
+      <g fill="#f6e3d4" opacity=".85"><circle cx="-3" cy="-4" r=".7"/><circle cx="3" cy="-2" r=".7"/><circle cx="-4" cy="2" r=".7"/><circle cx="2" cy="4" r=".7"/><circle cx="5" cy="-5" r=".6"/><circle cx="-1" cy="0" r=".6"/></g>
+      <path d="M-2 -8.5 l2 2 l2 -2" stroke="#5a2a1a" stroke-width="1" fill="none"/>
+    </g>
+    <g id="sl">
+      <path d="M-15 -2 C-16 -10 -8 -16 0 -15 C9 -16 16 -9 15 0 C16 9 8 16 -1 15 C-10 16 -16 8 -15 -2 Z" fill="#a8341f" stroke="#7d2416" stroke-width=".9"/>
+      <path d="M-12 -2 C-13 -8 -7 -13 0 -12 C7 -13 13 -7 12 0 C13 7 7 13 -1 12 C-8 13 -13 6 -12 -2 Z" fill="#d79a5a"/>
+      <g fill="#f0dca8" stroke="#b98d4f" stroke-width=".5">
+        <ellipse cx="0" cy="-4.5" rx="2" ry="3.2"/><ellipse cx="4.3" cy="-1.4" rx="2" ry="3.2" transform="rotate(72 4.3 -1.4)"/>
+        <ellipse cx="2.6" cy="3.7" rx="2" ry="3.2" transform="rotate(144 2.6 3.7)"/><ellipse cx="-2.6" cy="3.7" rx="2" ry="3.2" transform="rotate(216 -2.6 3.7)"/>
+        <ellipse cx="-4.3" cy="-1.4" rx="2" ry="3.2" transform="rotate(288 -4.3 -1.4)"/>
+      </g>
+      <path d="M-10 -6 C-8 -9 -4 -11 0 -11" stroke="#7d2416" stroke-width=".6" fill="none" opacity=".6"/>
+    </g>
+    <g id="sl2">
+      <path d="M-14 -1 C-15 -10 -7 -15 1 -14 C9 -15 15 -8 14 1 C15 9 7 15 -1 14 C-9 15 -15 7 -14 -1 Z" fill="#a8341f" stroke="#7d2416" stroke-width=".9"/>
+      <path d="M-11 -1 C-12 -7 -6 -11 1 -11 C7 -12 12 -6 11 1 C12 7 6 11 -1 11 C-7 12 -12 6 -11 -1 Z" fill="#cf8d4e"/>
+      <circle r="4.5" fill="#b9733c"/>
+    </g>
+  </defs>
+  <!-- 植株（結果枝） -->
+  <g stroke="#6b4a32" stroke-width="2.4" fill="none" stroke-linecap="round">
+    <path d="M70 238 C72 206 74 176 80 140 C84 118 90 98 98 76"/>
+    <path d="M78 160 C66 148 56 140 44 134"/><path d="M84 118 C98 110 110 104 120 100"/>
+  </g>
+  <g fill="#5f8a45" stroke="#4a7034" stroke-width=".5">
+    <use href="#lf" transform="translate(73 212) rotate(-62)"/><use href="#lf" transform="translate(75 192) rotate(60)"/>
+    <use href="#lf" transform="translate(44 134) rotate(-70) scale(.9)"/><use href="#lf" transform="translate(120 100) rotate(70) scale(.9)"/>
+    <use href="#lf" transform="translate(98 76) rotate(-10) scale(.85)"/><use href="#lf" transform="translate(82 140) rotate(40) scale(.8)" fill="#6f9952"/>
+    <use href="#lf" transform="translate(64 146) rotate(-30) scale(.7)" fill="#6f9952"/>
+  </g>
+  <g stroke="#6b4a32" stroke-width="1" fill="none">
+    <path d="M60 144 l-6 14 M60 144 l2 16 M60 144 l10 12 M60 144 l-12 8"/>
+    <path d="M104 106 l-4 16 M104 106 l6 14 M104 106 l14 8 M104 106 l-10 10"/>
+  </g>
+  <use href="#fruit" transform="translate(54 160)"/><use href="#fruit" transform="translate(63 162)"/><use href="#fruit" transform="translate(71 157)"/><use href="#fruit" transform="translate(47 153) scale(.9)"/>
+  <use href="#fruit" transform="translate(100 124)"/><use href="#fruit" transform="translate(110 122)"/><use href="#fruit" transform="translate(118 115) scale(.9)"/><use href="#fruit" transform="translate(94 117) scale(.9)"/>
+  <!-- 飲片 -->
+  <ellipse cx="240" cy="212" rx="74" ry="8" fill="#000" opacity=".07"/>
+  <use href="#sl2" transform="translate(193 201) rotate(150) scale(1.01 0.91)"/>
+  <use href="#sl2" transform="translate(216 201) rotate(114) scale(0.92 0.88)"/>
+  <use href="#sl" transform="translate(244 200) rotate(101) scale(0.96 0.76)"/>
+  <use href="#sl" transform="translate(278 205) rotate(3) scale(1.19 1.10)"/>
+  <use href="#sl" transform="translate(292 192) rotate(153) scale(1.14 0.91)"/>
+  <use href="#sl2" transform="translate(203 179) rotate(59) scale(0.86 0.76)"/>
+  <use href="#sl" transform="translate(233 176) rotate(167) scale(1.07 0.96)"/>
+  <use href="#sl" transform="translate(266 179) rotate(58) scale(0.95 0.95)"/>
+  <use href="#sl" transform="translate(289 178) rotate(27) scale(1.03 0.81)"/>
+  <use href="#sl" transform="translate(218 152) rotate(53) scale(1.15 0.99)"/>
+  <use href="#sl2" transform="translate(258 156) rotate(18) scale(1.17 0.93)"/>
+  <g font-family="Noto Sans TC, sans-serif" font-size="13" fill="#8a8378" text-anchor="middle">
+    <text x="80" y="252">結果枝</text><text x="240" y="252">飲片</text>
+  </g>
+</svg>
