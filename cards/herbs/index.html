@@ -17,6 +17,13 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC"
 header{padding:clamp(24px,4vw,48px) max(5vw,16px) 8px}
 header h1{font:900 clamp(30px,5vw,44px)/1.05 "Noto Serif TC",serif;margin:0 0 8px}
 header p{margin:0;color:var(--mute)}
+.home{display:inline-block;margin-bottom:10px;color:var(--mute);font-size:14px;text-decoration:none}.home:hover{color:var(--ink)}
+.totop{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));width:48px;height:48px;border-radius:50%;
+ display:grid;place-items:center;background:rgba(36,51,43,.88);color:#f3f1ea;border:1px solid rgba(243,241,234,.35);box-shadow:0 6px 18px rgba(0,0,0,.35);
+ font:500 22px/1 "Noto Sans TC",sans-serif;text-decoration:none;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+.totop.on{opacity:1;visibility:visible}
+.totop:focus-visible{outline:3px solid #f3f1ea;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.totop{transition:none}}
 nav{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 nav a{color:var(--ink);border:1px solid var(--mute);border-radius:999px;padding:2px 10px;font-size:14px;text-decoration:none}
 main{padding:24px max(5vw,16px) 56px;display:grid;gap:48px;max-width:1240px;margin:0 auto}
@@ -41,14 +48,15 @@ dt{font:500 3.31cqi/1.6 "Noto Sans TC",sans-serif;color:var(--cmute);border-top:
 dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 @page{size:105mm 148mm;margin:0}
 @media print{
- :root{color-scheme:light} body{background:#fff} header{display:none}
+ :root{color-scheme:light} body{background:#fff} header,.totop{display:none}
  main{display:block;padding:0;max-width:none} .pair{display:block}
  .card{width:105mm;height:148mm;aspect-ratio:auto;border-radius:0;box-shadow:none;break-after:page;overflow:hidden}
 }
 </style>
 </head>
 <body>
-<header>
+<header id="top">
+ <a class="home" href="https://kwhou.github.io/tcm-study/">← 中醫學習首頁</a>
  <h1>中藥卡片</h1>
  <p>共 240 張，依〈藥性歌〉順序排列。正面為藥名與插畫，背面為《萬病回春》藥性歌與《本草備要》摘錄。列印時每面一頁（A6），依正、背面順序雙面列印。</p>
  <nav><a href="#c1">人參</a><a href="#c2">黃耆</a><a href="#c3">白朮</a><a href="#c4">茯苓</a><a href="#c5">甘草</a><a href="#c6">當歸</a><a href="#c7">川芎</a><a href="#c8">白芍</a><a href="#c9">赤芍</a><a href="#c10">生地</a><a href="#c11">熟地</a><a href="#c12">麥門冬</a><a href="#c13">天門冬</a><a href="#c14">黃連</a><a href="#c15">黃芩</a><a href="#c16">黃柏</a><a href="#c17">梔子</a><a href="#c18">連翹</a><a href="#c19">石膏</a><a href="#c20">知母</a><a href="#c21">貝母</a><a href="#c22">大黃</a><a href="#c23">芒硝</a><a href="#c24">柴胡</a><a href="#c25">前胡</a><a href="#c26">升麻</a><a href="#c27">桔梗</a><a href="#c28">紫蘇</a><a href="#c29">麻黃</a><a href="#c30">葛根</a><a href="#c31">薄荷</a><a href="#c32">防風</a><a href="#c33">荊芥</a><a href="#c34">滑石</a><a href="#c35">細辛</a><a href="#c36">羌活</a><a href="#c37">獨活</a><a href="#c38">白芷</a><a href="#c39">藁本</a><a href="#c40">香附</a><a href="#c41">烏藥</a><a href="#c42">枳實</a><a href="#c43">白豆蔻</a><a href="#c44">枳殼</a><a href="#c45">陳皮</a><a href="#c46">蒼朮</a><a href="#c47">青皮</a><a href="#c48">厚朴</a><a href="#c49">天南星</a><a href="#c50">半夏</a><a href="#c51">藿香</a><a href="#c52">大腹皮</a><a href="#c53">檳榔</a><a href="#c54">香薷</a><a href="#c55">白扁豆</a><a href="#c56">澤瀉</a><a href="#c57">豬苓</a><a href="#c58">木通</a><a href="#c59">車前子</a><a href="#c60">地骨皮</a><a href="#c61">木瓜</a><a href="#c62">威靈仙</a><a href="#c63">牡丹皮</a><a href="#c64">玄參</a><a href="#c65">沙參</a><a href="#c66">丹參</a><a href="#c67">苦參</a><a href="#c68">龍膽草</a><a href="#c69">五加皮</a><a href="#c70">防己</a><a href="#c71">地榆</a><a href="#c72">茯神</a><a href="#c73">遠志</a><a href="#c74">酸棗仁</a><a href="#c75">菖蒲</a><a href="#c76">柏子仁</a><a href="#c77">益智仁</a><a href="#c78">甘松</a><a href="#c79">小茴香</a><a href="#c80">大茴香</a><a href="#c81">乾薑</a><a href="#c82">附子</a><a href="#c83">川烏</a><a href="#c84">木香</a><a href="#c85">沉香</a><a href="#c86">丁香</a><a href="#c87">砂仁</a><a href="#c88">蓮肉</a><a href="#c89">肉桂</a><a href="#c90">桂枝</a><a href="#c91">吳茱萸</a><a href="#c92">延胡索</a><a href="#c93">薏苡仁</a><a href="#c94">肉豆蔻</a><a href="#c95">草豆蔻</a><a href="#c96">訶子</a><a href="#c97">草果</a><a href="#c98">常山</a><a href="#c99">良薑</a><a href="#c100">山楂</a><a href="#c101">神麯</a><a href="#c102">麥芽</a><a href="#c103">蘇子</a><a href="#c104">白芥子</a><a href="#c105">甘遂</a><a href="#c106">大戟</a><a href="#c107">芫花</a><a href="#c108">商陸</a><a href="#c109">海藻</a><a href="#c110">牽牛</a><a href="#c111">葶藶</a><a href="#c112">瞿麥</a><a href="#c113">三稜</a><a href="#c114">莪朮</a><a href="#c115">五靈脂</a><a href="#c116">乾漆</a><a href="#c117">蒲黃</a><a href="#c118">蘇木</a><a href="#c119">桃仁</a><a href="#c120">紅花</a><a href="#c121">薑黃</a><a href="#c122">鬱金</a><a href="#c123">金銀花</a><a href="#c124">漏蘆</a><a href="#c125">蒺藜</a><a href="#c126">白芨</a><a href="#c127">蛇床子</a><a href="#c128">天麻</a><a href="#c129">白附子</a><a href="#c130">全蠍</a><a href="#c131">蟬蛻</a><a href="#c132">殭蠶</a><a href="#c133">木鱉子</a><a href="#c134">蜂房</a><a href="#c135">白花蛇</a><a href="#c136">槐花</a><a href="#c137">鼠黏子</a><a href="#c138">茵陳</a><a href="#c139">蔓荊子</a><a href="#c140">馬兜鈴</a><a href="#c141">百合</a><a href="#c142">秦艽</a><a href="#c143">紫菀</a><a href="#c144">款冬花</a><a href="#c145">金沸草</a><a href="#c146">桑白皮</a><a href="#c147">杏仁</a><a href="#c148">烏梅</a><a href="#c149">天花粉</a><a href="#c150">密蒙花</a><a href="#c151">菊花</a><a href="#c152">木賊</a><a href="#c153">決明子</a><a href="#c154">羚羊角</a><a href="#c155">龜甲</a><a href="#c156">鱉甲</a><a href="#c157">海螵蛸</a><a href="#c158">犀角</a><a href="#c159">火麻仁</a><a href="#c160">山豆根</a><a href="#c161">益母草</a><a href="#c162">紫草</a><a href="#c163">地膚子</a><a href="#c164">楝根</a><a href="#c165">樗白皮</a><a href="#c166">澤蘭</a><a href="#c167">瓜蒂</a><a href="#c168">巴豆</a><a href="#c169">牙皂</a><a href="#c170">斑蝥</a><a href="#c171">胡黃連</a><a href="#c172">使君子</a><a href="#c173">赤石脂</a><a href="#c174">青黛</a><a href="#c175">阿膠</a><a href="#c176">白礬</a><a href="#c177">五倍子</a><a href="#c178">玄明粉</a><a href="#c179">通草</a><a href="#c180">枸杞子</a><a href="#c181">黃精</a><a href="#c182">何首烏</a><a href="#c183">五味子</a><a href="#c184">山茱萸</a><a href="#c185">石斛</a><a href="#c186">破故紙</a><a href="#c187">山藥</a><a href="#c188">肉蓯蓉</a><a href="#c189">菟絲子</a><a href="#c190">牛膝</a><a href="#c191">杜仲</a><a href="#c192">巴戟天</a><a href="#c193">龍骨</a><a href="#c194">虎骨</a><a href="#c195">胡蘆巴</a><a href="#c196">鹿茸</a><a href="#c197">牡蠣</a><a href="#c198">川楝子</a><a href="#c199">萆薢</a><a href="#c200">桑寄生</a><a href="#c201">續斷</a><a href="#c202">麝香</a><a href="#c203">乳香</a><a href="#c204">沒藥</a><a href="#c205">阿魏</a><a href="#c206">水銀</a><a href="#c207">靈砂</a><a href="#c208">砒霜</a><a href="#c209">雄黃</a><a href="#c210">珍珠</a><a href="#c211">牛黃</a><a href="#c212">琥珀</a><a href="#c213">血竭</a><a href="#c214">硫黃</a><a href="#c215">冰片</a><a href="#c216">蘆薈</a><a href="#c217">硇砂</a><a href="#c218">硼砂</a><a href="#c219">硃砂</a><a href="#c220">竹茹</a><a href="#c221">竹葉</a><a href="#c222">竹瀝</a><a href="#c223">燈草</a><a href="#c224">艾葉</a><a href="#c225">川椒</a><a href="#c226">胡椒</a><a href="#c227">蜂蜜</a><a href="#c228">蔥</a><a href="#c229">韭</a><a href="#c230">大蒜</a><a href="#c231">食鹽</a><a href="#c232">茶</a><a href="#c233">酒</a><a href="#c234">醋</a><a href="#c235">淡豆豉</a><a href="#c236">紫河車</a><a href="#c237">天靈蓋</a><a href="#c238">人乳</a><a href="#c239">童便</a><a href="#c240">生薑</a></nav>
@@ -17740,5 +17748,12 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
  </section>
 </article>
 </main>
+<a class="totop" href="#top" aria-label="回到目錄" title="回到目錄">↑</a>
+<script>
+{const b=document.querySelector('.totop'),f=()=>b.classList.toggle('on',scrollY>600);
+addEventListener('scroll',f,{passive:true});f();
+b.addEventListener('click',e=>{e.preventDefault();const r=matchMedia('(prefers-reduced-motion: reduce)').matches;
+scrollTo({top:0,behavior:r?'auto':'smooth'});document.querySelector('.home').focus({preventScroll:true})})}
+</script>
 </body>
 </html>
