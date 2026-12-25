@@ -18,6 +18,9 @@ header,main,footer{max-width:760px;margin:0 auto;padding-inline:max(16px,env(saf
 header{padding-top:28px}
 .crumb{font-size:14px!important}.crumb a{color:var(--mute);display:inline-block;padding:6px 0}
 .toc{margin:14px 0;border:1px solid var(--line);border-radius:8px}summary{padding:10px 14px;cursor:pointer;font-weight:500}.toc nav{margin:4px 14px 14px}
+.totop{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--bg);font-size:22px;line-height:1;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}
+.totop.on{opacity:1;visibility:visible}
+@media(prefers-reduced-motion:reduce){.totop{transition:none}}
 .up{margin-left:auto;color:var(--ink);font-size:15px;padding:8px 0}
 .pn{justify-content:space-between;margin:28px 0 0}
 h1{font:900 clamp(28px,6vw,40px)/1.2 "Noto Serif TC",serif;margin:8px 0}
@@ -50,7 +53,7 @@ body[data-v=t] .tr{background:none;padding:0;margin:0}body[data-v=t] .t{font-siz
 body[data-v=o] .seg:not(.new),body[data-v=t] .seg:not(.new){margin-top:-18px}
 body[data-n="0"] small,body[data-n="0"] .allnote{display:none}
 footer{padding-block:24px 48px;color:var(--mute);font-size:14px}footer a{color:inherit}
-@media print{:root{color-scheme:light}.tr{print-color-adjust:exact;-webkit-print-color-adjust:exact}.bar,nav,.crumb,.toc,.go{display:none}article{break-inside:auto}}
+@media print{:root{color-scheme:light}.tr{print-color-adjust:exact;-webkit-print-color-adjust:exact}.bar,nav,.crumb,.toc,.go,.totop{display:none}article{break-inside:auto}}
 </style>
 </head>
 <body data-v="b" data-n="1">
@@ -135,7 +138,7 @@ footer{padding-block:24px 48px;color:var(--mute);font-size:14px}footer a{color:i
 <div class="seg gang new"><p class="o">潤肺，澀腸，寧嗽</p><div class="tr"><p class="t">潤肺，澀腸，止咳。</p></div></div>
 <div class="seg new"><p class="o">甘平性澀<small>（生柿性寒）</small>。脾、肺血分之藥。健脾澀湯，潤肺寧嗽，而消宿血。治肺痿熱咳，咯血反胃<small>（有人三世病反胃，得一方，柿干同乾飯日日食，不飲水，遂愈）</small>，</p><div class="tr"><p class="t">味甘性平而澀<small>（生柿性寒）</small>。是脾、肺血分的藥。能健脾澀腸，潤肺止咳，並消除宿血。治肺痿、熱咳，咯血、反胃<small>（有人三代都患反胃，得到一個方子，用柿餅配乾飯天天吃，不喝水，就痊癒了）</small>，</p><p class="ed">〔註〕原文「澀湯」為「澀腸」之誤；條列版作「澀腸」。</p></div></div>
 <div class="seg"><p class="o">腸風痔漏<small>（肺與大腸相表裡，臟清則腑熱亦除。《泊宅編》：柿乾燒灰飲，服二錢，治下血）</small>。忌蟹。</p><div class="tr"><p class="t">腸風、痔瘡、瘻管<small>（肺與大腸互為表裡，臟清了，腑的熱也就除去。《泊宅編》說：柿餅燒成灰，用米湯送服二錢，治便血）</small>。忌蟹。</p></div></div>
-<div class="seg new"><p class="o">柿霜乃其精液。生津化痰，清上焦心、肺之熱為尤佳。治咽喉口舌瘡癰。</p><div class="tr"><p class="t">柿霜是它的精華津液。能生津化痰，清上焦心、肺的熱，尤其好。治咽喉、口舌的瘡癰。</p></div></div>
+<div class="seg new"><p class="o">柿霜乃其精液。生津化痰，清上焦心、肺之熱為尤佳。治咽喉口舌瘡癰。</p><div class="tr"><p class="t">柿霜是它的精華津液。能生津化痰，清上焦心、肺的熱，尤其好。治咽喉、口舌的瘡痛。</p><p class="ed">〔註〕原文「瘡癰」，條列版與《本草綱目》作「瘡痛」，譯文依此。</p></div></div>
 <div class="seg new"><p class="o">柿蒂止呃逆<small>（古方單用，取其苦溫降氣。《濟生》加丁香、生薑，取其開鬱散痰，亦從治之法。《產寶》云：產後呃逆、煩亂。柿餅一個，煮汁熱飲）</small>。</p><div class="tr"><p class="t">柿蒂能止呃逆<small>（古方單獨使用，是取它苦溫降氣。《濟生方》加丁香、生薑，是取它們開鬱散痰，也是從治的方法。《產寶》說：產後呃逆、煩亂，用柿餅一個，煮汁趁熱喝）</small>。</p></div></div>
 </article>
 <article id="木瓜">
@@ -204,7 +207,7 @@ footer{padding-block:24px 48px;color:var(--mute);font-size:14px}footer a{color:i
 <h2>枳椇子 <span>果部 第 16 條</span></h2>
 <div class="seg alias new"><p class="o">一名木蜜</p><div class="tr"><p class="t">又名木蜜。</p></div></div>
 <div class="seg gang new"><p class="o">潤，解酒</p><div class="tr"><p class="t">滋潤，解酒。</p></div></div>
-<div class="seg new"><p class="o">甘平。止渴除煩，潤五臟，解酒毒<small>（葛根解酒毒，而發散不如枳椇。屋外有枳椇樹，屋內釀酒多不佳。趙以得治酒毒、房勞病熱者，加葛根於補氣血藥中，一貼微汗，反解怠，熱如故。知氣血虛，不禁葛根之散也，必得枳椇方可，偶得乾者加入即愈。《東坡集》曰：楊穎臣病消渴，日飲水數斗，飯亦倍進，小便頻數，服消渴藥，日甚。延張肱診之，笑曰：君幾誤死，取麝香當門子，以酒濡作十許丸，枳椇子煎湯吞之遂愈。問其故，肱曰：消渴消中，皆脾弱腎敗、土不制水而成。今穎臣脾脈極熱，腎脈不衰，當由酒果過度，積熱在脾，所以多食多飲，飲多溲不得不多，非消非渴也。麝香壞酒果，枳椇能勝酒，故假二物以去其酒果之毒也。雷斆曰：凡使麝香，用當門子尤妙）</small>。</p><div class="tr"><p class="t">味甘，性平。能止渴除煩，滋潤五臟，解酒毒<small>（葛根能解酒毒，但發散之力比不上枳椇。屋外有枳椇樹，屋內釀酒大多不好。趙以得治療因酒毒、房勞而發熱的病人，在補氣血的藥中加葛根，服一帖微微出汗，人反而倦怠無力，發熱照舊。由此知道病人氣血虛，禁受不住葛根的發散，必須用枳椇才行，碰巧得到乾的枳椇加入，病就好了。《東坡集》說：楊穎臣患消渴，每天喝水好幾斗，飯量也加倍，小便頻繁，服治消渴的藥，病卻一天比一天重。請張肱診治，張肱笑著說：你差點冤枉送命。便取麝香當門子，用酒潤濕，做成十來丸，用枳椇子煎湯吞服，病就好了。問他緣故，張肱說：消渴、消中，都是因脾弱腎衰、土不能制水而形成的。現在穎臣的脾脈極熱，腎脈不衰，應當是酒和水果吃得過度，積熱在脾，所以多食多飲，喝得多，小便就不得不多，並不是消渴。麝香能敗壞酒和水果，枳椇能勝酒，所以借這兩種東西來去除酒、果之毒。雷斆說：凡使用麝香，用當門子最好）</small>。</p><p class="ed">〔註〕原文「反解怠」的「解」通「懈」。</p></div></div>
+<div class="seg new"><p class="o">甘平。止渴除煩，潤五臟，解酒毒<small>（葛根解酒毒，而發散不如枳椇。屋外有枳椇樹，屋內釀酒多不佳。趙以得治酒毒、房勞病熱者，加葛根於補氣血藥中，一貼微汗，反解怠，熱如故。知氣血虛，不禁葛根之散也，必得枳椇方可，偶得乾者加入即愈。《東坡集》曰：楊穎臣病消渴，日飲水數斗，飯亦倍進，小便頻數，服消渴藥，日甚。延張肱診之，笑曰：君幾誤死，取麝香當門子，以酒濡作十許丸，枳椇子煎湯吞之遂愈。問其故，肱曰：消渴消中，皆脾弱腎敗、土不制水而成。今穎臣脾脈極熱，腎脈不衰，當由酒果過度，積熱在脾，所以多食多飲，飲多溲不得不多，非消非渴也。麝香壞酒果，枳椇能勝酒，故假二物以去其酒果之毒也。雷斆曰：凡使麝香，用當門子尤妙）</small>。</p><div class="tr"><p class="t">味甘，性平。能止渴除煩，滋潤五臟，解酒毒<small>（葛根能解酒毒，但發散之力比不上枳椇。屋外有枳椇樹，屋內釀酒大多不好。趙以得治療因酒毒、房勞而發熱的病人，在補氣血的藥中加葛根，服一帖微微出汗，人反而倦怠無力，發熱照舊。由此知道病人氣血虛，禁受不住葛根的發散，必須用枳椇才行，碰巧得到乾的枳椇加入，病就好了。《東坡集》說：揭穎臣患消渴，每天喝水好幾斗，飯量也加倍，小便頻繁，服治消渴的藥，病卻一天比一天重。請張肱診治，張肱笑著說：你差點冤枉送命。便取麝香當門子，用酒潤濕，做成十來丸，用枳椇子煎湯吞服，病就好了。問他緣故，張肱說：消渴、消中，都是因脾弱腎衰、土不能制水而形成的。現在穎臣的脾脈極熱，腎脈不衰，應當是酒和水果吃得過度，積熱在脾，所以多食多飲，喝得多，小便就不得不多，並不是消渴。麝香能敗壞酒和水果，枳椇能勝酒，所以借這兩種東西來去除酒、果之毒。雷斆說：凡使用麝香，用當門子最好）</small>。</p><p class="ed">〔註〕原文「反解怠」的「解」通「懈」。</p><p class="ed">〔註〕原文「楊穎臣」，《本草綱目》作「揭穎臣」，條列版也姓「揭」，譯文依此。</p></div></div>
 <div class="seg new"><p class="o">俗名雞距，以實拳曲如雞距。蜀呼為棘枸。經霜黃赤，甚甘。其葉入酒，酒化為水。</p><div class="tr"><p class="t">俗名雞距，因為果實拳曲像雞爪。蜀地叫它棘枸。經霜後呈黃赤色，很甜。它的葉放入酒中，酒會化成水。</p></div></div>
 </article>
 <article id="胡桃">
@@ -315,6 +318,10 @@ footer{padding-block:24px 48px;color:var(--mute);font-size:14px}footer a{color:i
 </article>
 <nav class="pn" aria-label="前後頁"><a href="mubu.html">← 木部</a><a href="gucaibu.html">谷菜部 →</a></nav></main>
 <footer><p>原文取自<a href="https://jicheng.tw/">中醫笈成</a>（編輯部分以 CC0 釋出），底本為《增批本草備要》1947 年廣益書局刊本。白話譯文僅供學習，以原文為準。</p></footer>
+<a class="totop" href="#top" aria-label="回到最上方" title="回到最上方">↑</a>
+<script>
+{const t=document.querySelector('.totop'),f=()=>t.classList.toggle('on',scrollY>600);addEventListener('scroll',f,{passive:true});f()}
+</script>
 <script>
 {const b=document.body,V=[...document.querySelectorAll('[data-v]')].filter(e=>e!==b),N=document.querySelector('button[data-n]');
 const get=(k,d)=>{try{return localStorage.getItem(k)||d}catch(e){return d}},put=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
