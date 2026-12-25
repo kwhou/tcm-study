@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="毛筆插畫：青花瓷筆筒裡插著三枝毛筆，筆鋒朝上">
+  <defs>
+    <linearGradient id="p" x1="0" x2="1"><stop offset="0" stop-color="#d9dfe0"/><stop offset=".3" stop-color="#fbfcfa"/><stop offset="1" stop-color="#bcc7ca"/></linearGradient>
+    <linearGradient id="h" x1="0" x2="1"><stop offset="0" stop-color="#dcb878"/><stop offset="1" stop-color="#a67c3f"/></linearGradient>
+    <linearGradient id="d" x1="0" x2="1"><stop offset="0" stop-color="#7d4a32"/><stop offset="1" stop-color="#4f2b1c"/></linearGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2724"/><stop offset=".42" stop-color="#5b5047"/><stop offset=".62" stop-color="#e6dac0"/><stop offset="1" stop-color="#f4ecd9"/></linearGradient>
+    <linearGradient id="v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5a34"/><stop offset="1" stop-color="#c08a55"/></linearGradient>
+    <path id="tip" d="M0 -58 C3 -44 10 -32 9.5 -16 C9.3 -8 7.5 -3 6.5 0 H-6.5 C-7.5 -3 -9.3 -8 -9.5 -16 C-10 -32 -3 -44 0 -58 Z"/>
+  </defs>
+  <ellipse cx="160" cy="236" rx="78" ry="9" fill="#000" opacity=".12"/>
+  <ellipse cx="160" cy="134" rx="56" ry="11" fill="#5f6d72"/>
+  <g transform="translate(128 78) rotate(-13)"><rect x="-5" y="8" width="10" height="82" fill="url(#h)"/><path d="M-5 34 H5 M-5 62 H5" stroke="#8c6430"/><rect x="-6.5" y="0" width="13" height="10" rx="1.5" fill="#3a2a20"/><use href="#tip" fill="url(#v)"/></g>
+  <g transform="translate(196 84) rotate(15)"><rect x="-4.5" y="8" width="9" height="76" fill="url(#h)"/><path d="M-4.5 30 H4.5 M-4.5 56 H4.5" stroke="#8c6430"/><rect x="-6" y="0" width="12" height="10" rx="1.5" fill="#7a2f26"/><use href="#tip" transform="scale(.86)" fill="#f1e8d3" stroke="#cbbd9c" stroke-width=".8"/></g>
+  <g transform="translate(161 66)"><rect x="-6" y="8" width="12" height="88" fill="url(#d)"/><rect x="-8" y="-1" width="16" height="12" rx="2" fill="#e8dfc9" stroke="#c9bb97" stroke-width=".8"/><use href="#tip" transform="scale(1.1 .98)" fill="url(#w)"/></g>
+  <path d="M104 134 C104 148 216 148 216 134 L212 224 C210 239 110 239 108 224 Z" fill="url(#p)"/>
+  <path d="M104 134 C104 148 216 148 216 134" fill="none" stroke="#fff" stroke-width="3"/>
+  <g fill="none" stroke="#35608f" stroke-linecap="round">
+    <path d="M104.600 143 C106 156 214 156 215.400 143" stroke-width="2.4"/>
+    <path d="M108 219 C112 233 208 233 212 219" stroke-width="2.4"/>
+    <path d="M122 214 C140 206 146 190 160 184 C172 179 184 178 194 168" stroke-width="2.6"/>
+    <path d="M146 194 C144 184 138 178 130 175 M172 180 C176 190 184 196 194 198" stroke-width="1.8"/>
+  </g>
+  <g fill="#35608f"><path d="M130 175 C120 176 117 168 119 162 C127 162 132 168 130 175 Z"/><path d="M194 198 C203 201 207 194 206 188 C198 187 193 191 194 198 Z"/><path d="M194 168 C192 159 198 154 205 155 C206 163 201 168 194 168 Z"/><path d="M156 186 C148 180 149 172 154 168 C160 173 161 180 156 186 Z" opacity=".8"/><path d="M160 184 C166 191 164 199 158 202 C154 196 155 189 160 184 Z" opacity=".8"/></g>
+</svg>
