@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>本草備要・禽獸部</title>
+<meta name="description" content="清．汪昂《本草備要》禽獸部，原文與白話譯文逐節對照。">
+<!-- 由 tools/build_books.py 產生，請勿直接修改 -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;900&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf8f3,#15191a);--ink:light-dark(#1d1c1a,#e9e6df);--mute:light-dark(#6b665e,#a29d93);
+ --red:light-dark(#b02a24,#ec8078);--line:light-dark(#e4ded2,#33393a);--wash:light-dark(#e4eee8,#1f302a);--tmute:light-dark(#53625a,#a3b3aa);--care:light-dark(#fbeee0,#33271a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;overflow-anchor:none}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+header,main,footer{max-width:760px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left))}
+header{padding-top:28px}
+.crumb{font-size:14px!important}.crumb a{color:var(--mute);display:inline-block;padding:6px 0}
+.toc{margin:14px 0;border:1px solid var(--line);border-radius:8px}summary{padding:10px 14px;cursor:pointer;font-weight:500}.toc nav{margin:4px 14px 14px}
+.up{margin-left:auto;color:var(--ink);font-size:15px;padding:8px 0}
+.pn{justify-content:space-between;margin:28px 0 0}
+.alias .o{font-size:16px;color:var(--mute)}
+h1{font:900 clamp(28px,6vw,40px)/1.2 "Noto Serif TC",serif;margin:8px 0}
+header p{margin:0 0 6px;color:var(--mute);font-size:15px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+nav a,.go a{color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:15px;text-decoration:none}
+.go a{color:var(--red);font-size:14px;margin-right:8px;display:inline-block}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-block:1px solid var(--line)}
+.bar div{max-width:760px;margin:0 auto;padding:8px 16px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.bar button{font:500 15px/1 "Noto Sans TC",sans-serif;color:var(--ink);background:none;border:1px solid var(--line);padding:0 14px;min-height:40px;cursor:pointer}
+.bar span{display:inline-flex}.bar span button{margin-left:-1px}
+.bar span button:first-child{border-radius:8px 0 0 8px;margin-left:0}.bar span button:last-child{border-radius:0 8px 8px 0}
+.bar>div>button{border-radius:8px}
+.bar button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+article{padding:36px 0 28px;border-bottom:1px solid var(--line)}
+h2{font:900 30px/1.3 "Noto Serif TC",serif;margin:0 0 6px;letter-spacing:.06em}
+h2 span{font:400 14px/1 "Noto Sans TC",sans-serif;color:var(--mute);letter-spacing:0}
+.go{margin:0 0 18px}
+.seg{margin:0 0 28px}.seg p{margin:0}
+.o{font:400 18px/1.9 "Noto Serif TC",serif}
+.o small{font-size:15px;color:var(--mute)}
+.tr{background:var(--wash);border-radius:8px;padding:10px 14px;margin-top:8px}
+.t{font-size:16px}.t small{font-size:15px;color:var(--tmute)}
+.gang .o{font-weight:600;font-size:20px;color:var(--red)}
+.seg .ed{margin-top:6px;padding-top:6px;border-top:1px solid var(--line);font-size:14px;color:var(--tmute)}
+.care{background:var(--care);border-radius:8px;padding:12px 16px;margin:8px 0 0;font-size:15px}.care b{display:block;font-weight:500}
+body[data-v=o] .tr,body[data-v=t] .o{display:none}
+body[data-v=t] .tr{background:none;padding:0;margin:0}body[data-v=t] .t{font-size:17px}
+body[data-v=o] .seg:not(.new),body[data-v=t] .seg:not(.new){margin-top:-18px}
+body[data-n="0"] small,body[data-n="0"] .allnote{display:none}
+footer{padding-block:24px 48px;color:var(--mute);font-size:14px}footer a{color:inherit}
+@media print{:root{color-scheme:light}.tr{print-color-adjust:exact;-webkit-print-color-adjust:exact}.bar,nav,.crumb,.toc,.go{display:none}article{break-inside:auto}}
+</style>
+</head>
+<body data-v="b" data-n="1">
+<header id="top">
+<p class="crumb"><a href="https://kwhou.github.io/tcm-study/">中醫學習</a> › <a href="../">古籍閱讀</a> › <a href="./">本草備要</a></p>
+<h1>禽獸部</h1>
+<p>清．汪昂《本草備要》，共 26 條。</p>
+<p>白話譯文僅供學習，以原文為準。對照時，有底色的是譯文，沒有底色的是原文；括號內較小的字是原書小註，〔〕是譯文補充。</p>
+<details class="toc"><summary>目錄</summary><nav aria-label="目錄"><a href="#雞">雞</a><a href="#烏骨雞">烏骨雞</a><a href="#鴨">鴨</a><a href="#五靈脂">五靈脂</a><a href="#夜明砂">夜明砂</a><a href="#豬肉">豬肉</a><a href="#犬肉">犬肉</a><a href="#羊肉">羊肉</a><a href="#羊血">羊血</a><a href="#牛肉">牛肉</a><a href="#牛黃">牛黃</a><a href="#白馬溺">白馬溺</a><a href="#驢溺">驢溺</a><a href="#阿膠">阿膠</a><a href="#黃明膠">黃明膠</a><a href="#虎骨">虎骨</a><a href="#犀角">犀角</a><a href="#羚羊角">羚羊角</a><a href="#鹿茸">鹿茸</a><a href="#麝香">麝香</a><a href="#熊膽">熊膽</a><a href="#象皮">象皮</a><a href="#獺肝">獺肝</a><a href="#蝟皮">蝟皮</a><a href="#兔矢">兔矢</a><a href="#豭鼠矢">豭鼠矢</a></nav></details>
+</header>
+<div class="bar"><div>
+<span role="group" aria-label="顯示方式"><button data-v="b">對照</button><button data-v="o">原文</button><button data-v="t">譯文</button></span>
+<button data-n>小註</button>
+<a class="up" href="#top" aria-label="回到目錄">目錄</a>
+</div></div>
+<main>
+<article id="雞">
+<h2>雞 <span>禽獸部 第 1 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#雞內金">看卡片：雞內金</a></p>
+<div class="seg gang new"><p class="o">補</p><div class="tr"><p class="t">能補。</p></div></div>
+<div class="seg new"><p class="o">屬巽屬木<small>（故動風）</small>。其肉甘溫，補虛溫中<small>（日華曰：黑雌雞補產後虛勞。馬益卿曰：妊婦宜食牡雞，取陽精之全於天也。崔行功曰：婦人產死，多是富貴擾攘，致產婦驚亂故耳。</small></p><div class="tr"><p class="t">屬巽卦，屬木<small>（所以會動風）</small>。雞肉味甘，性溫，能補虛溫中<small>（日華說：黑母雞補產後虛勞。馬益卿說：孕婦適合吃公雞，是取它從天得到完全的陽精。崔行功說：婦人因生產而死，多是富貴人家紛擾忙亂，使產婦驚慌混亂的緣故。</small></p></div></div>
+<div class="seg new allnote"><p class="o"><small>屏人靜產，更爛煮牡雞汁作粳米粥與食，自然無恙。雞汁性滑而濡，不食其肉，恐難化也。</small></p><div class="tr"><p class="t"><small>應屏退旁人，安靜生產，再把公雞汁煮爛，做粳米粥給她吃，自然平安無事。雞汁性質滑而潤，不吃雞肉，是怕難以消化。</small></p></div></div>
+<div class="seg new allnote"><p class="o"><small>俗家每產後即食雞啖卵，壯者幸無事，弱者因而致疾矣。龔雲林曰：四五年老母雞，取湯煮粥食，能固胎）</small>。</p><div class="tr"><p class="t"><small>一般人家每到產後就吃雞、吃蛋，身體強壯的僥倖沒事，虛弱的就因此生病了。龔雲林說：四五年的老母雞，取湯煮粥吃，能固胎）</small>。</p></div></div>
+<div class="seg new"><p class="o">雞冠居清高之分，其血乃精華所聚，雄而丹者屬陽。故治中惡驚忤<small>（以熱血瀝口、塗面、吹鼻良）</small>；本乎天者親上，故塗口眼喎斜。用老者取其陽氣充足也。能食百蟲，故治蜈蚣、蚯蚓、蜘蛛咬毒。</p><div class="tr"><p class="t">雞冠位居清高的部位，它的血是精華所聚，公雞而顏色紅的屬陽。所以治中惡、驚嚇<small>（用熱血滴入口中、塗臉、吹鼻，很好）</small>；根本於天的親近上部，所以用來塗治口眼歪斜。用老雞，是取牠陽氣充足。雞能吃百蟲，所以治蜈蚣、蚯蚓、蜘蛛咬傷的毒。</p></div></div>
+<div class="seg new"><p class="o">雞子甘平。鎮心，安五臟，益氣補血，清咽開音，散熱定驚，止嗽止痢<small>（醋煮食，治赤、白久痢）</small>，利產安胎<small>（胞衣不下者，吞卵黃二三枚，解發刺喉，令吐即下）</small>。多食令人滯悶。</p><div class="tr"><p class="t">雞蛋味甘，性平。能鎮心，安五臟，益氣補血，清咽開音，散熱定驚，止咳止痢<small>（用醋煮來吃，治赤、白久痢）</small>，利於生產、安胎<small>（胞衣不下的，吞蛋黃二三枚，解開頭髮刺激喉嚨，使她嘔吐，胞衣就下來）</small>。多吃使人滯悶。</p></div></div>
+<div class="seg new"><p class="o">哺雛蛋殼細研，麻油調，搽痘毒神效。</p><div class="tr"><p class="t">孵過小雞的蛋殼，研細，用麻油調，搽痘毒有神效。</p></div></div>
+<div class="seg new"><p class="o">雞肫皮<small>（一名雞內金，一名䏶胵，音皮鴟）</small>甘平性澀。雞之脾也。能消水穀，除熱止煩，通小腸、膀胱。治瀉痢便數，遺溺溺血，崩帶腸風，膈消反胃，小兒食瘧。男用雌，女用雄。</p><div class="tr"><p class="t">雞肫皮<small>（又名雞內金，又名䏶胵，音皮鴟）</small>味甘，性平而澀。是雞的脾。能消化水穀，除熱止煩，通小腸、膀胱。治瀉痢、小便頻數，遺尿、尿血，崩漏、帶下、腸風，膈消、反胃，小兒食瘧。男子用母雞的，女子用公雞的。</p></div></div>
+<div class="seg new"><p class="o">雞矢醴微寒，下氣消積，利大、小便。《內經》用治膨脹<small>（臘月取雄雞屎白收之。醋和，塗蚯蚓、蜈蚣咬毒；合米炒，治米症）</small>。</p><div class="tr"><p class="t">雞矢醴〔雞屎酒〕性微寒，能下氣消積，利大、小便。《內經》用來治臌脹<small>（臘月取公雞屎的白色部分收藏。用醋調和，塗蚯蚓、蜈蚣咬傷的毒；與米同炒，治米癥）</small>。</p><p class="ed">〔註〕原文「膨脹」指臌脹，即腹部脹大如鼓的病；「米症」應作「米癥」，指嗜食生米而成的積塊。</p></div></div>
+</article>
+<article id="烏骨雞">
+<h2>烏骨雞 <span>禽獸部 第 2 條</span></h2>
+<div class="seg gang new"><p class="o">補虛勞</p><div class="tr"><p class="t">能補虛勞。</p></div></div>
+<div class="seg new"><p class="o">甘平。雞屬木，而骨黑者屬水，得水木之精氣，故能益肝腎，退熱補虛。治虛勞消渴，下痢噤口<small>（煮汁益胃）</small>，帶下崩中，肝、腎血分之病。</p><div class="tr"><p class="t">味甘，性平。雞屬木，而骨頭黑的屬水，得到水木的精氣，所以能補益肝腎，退熱補虛。治虛勞、消渴，下痢噤口<small>（煮汁飲用能益胃）</small>，帶下、崩中，以及肝、腎血分的病。</p><p class="ed">〔註〕「噤口」指下痢而吃不下東西，或入口即吐。</p></div></div>
+<div class="seg"><p class="o">鬼擊卒死者，用其血塗心下效<small>（《睽車志》：夏侯弘捉得一小鬼，問：所持何物？曰：殺人以此矛戟，中心腹者，無不輒死。弘曰：治此有方否？鬼曰：以烏雞敷之即瘥）</small>。</p><div class="tr"><p class="t">被鬼擊而突然昏死的，用牠的血塗在心口有效<small>（《睽車志》：夏侯弘捉到一個小鬼，問：你拿的是什麼東西？小鬼說：殺人就用這矛戟，刺中心腹的，沒有不立刻死的。夏侯弘說：治這個有方法嗎？鬼說：用烏雞敷上就好了）</small>。</p></div></div>
+<div class="seg"><p class="o">骨肉俱黑者良，舌黑者骨肉俱黑。男用雌，女用雄<small>（女科有烏雞丸，治百病）</small>。</p><div class="tr"><p class="t">骨和肉都黑的品質好，舌頭黑的，骨和肉都黑。男子用母的，女子用公的<small>（婦科有烏雞丸，治百病）</small>。</p></div></div>
+</article>
+<article id="鴨">
+<h2>鴨 <span>禽獸部 第 3 條</span></h2>
+<div class="seg gang new"><p class="o">補陰</p><div class="tr"><p class="t">能補陰。</p></div></div>
+<div class="seg new"><p class="o">甘冷。入肺、腎血分，滋陰補虛，除蒸止嗽，利水道，治熱痢。白毛烏骨者，為虛勞聖藥，取金肅水寒之象也<small>（葛可久有白鳳膏）</small>。</p><div class="tr"><p class="t">味甘，性冷。入肺、腎血分，滋陰補虛，消除骨蒸勞熱、止咳，利水道，治熱痢。白毛烏骨的，是治虛勞的聖藥，取它金氣清肅、水性寒涼之象<small>（葛可久有白鳳膏）</small>。</p></div></div>
+<div class="seg"><p class="o">老者良。酒或童便煮。熱血解金、銀、丹石、砒霜諸毒及中惡、溺死者。</p><div class="tr"><p class="t">老鴨品質好。用酒或童便煮。鴨的熱血能解金、銀、丹石、砒霜等各種毒，以及救治中惡、溺水而死的人。</p></div></div>
+<div class="seg new"><p class="o">卵甘鹹微寒。能滋陰，除心腹膈熱。鹽藏，食良。</p><div class="tr"><p class="t">鴨蛋味甘鹹，性微寒。能滋陰，去除心腹胸膈的熱。用鹽醃藏後吃，很好。</p></div></div>
+<p class="care"><b>用藥安全</b>鴨血不能解砒霜或重金屬中毒，也不能救治溺水；給昏迷或溺水的人灌入血液有窒息危險。</p>
+</article>
+<article id="五靈脂">
+<h2>五靈脂 <span>禽獸部 第 4 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#五靈脂">看卡片：五靈脂</a></p>
+<div class="seg gang new"><p class="o">宣，行血，止痛</p><div class="tr"><p class="t">能宣，行血，止痛。</p></div></div>
+<div class="seg new"><p class="o">甘溫純陰，氣味俱厚。入肝經血分。通利血脈，散血和血，血閉能通<small>（生用）</small>，經多能止<small>（炒用）</small>。</p><div class="tr"><p class="t">味甘，性溫，純陰，氣味都濃厚。入肝經血分。能通利血脈，散血和血，經血閉阻的能使它通<small>（生用）</small>，經血過多的能使它止<small>（炒用）</small>。</p></div></div>
+<div class="seg"><p class="o">治血痹血積，血眼血痢，腸風崩中，一切血病<small>（《圖經》云：血暈者，半炒半生，末服一錢）</small>，心腹血氣，一切諸痛。又能除風化痰，殺蟲消積<small>（諸痛皆屬於木，諸蟲皆生於風）</small>，治驚、疳、瘧、疝，蛇、蠍、蜈蚣傷。</p><div class="tr"><p class="t">治血痹、血積，血眼、血痢，腸風、崩中，一切血病<small>（《圖經》說：血暈的，用一半炒、一半生，研末服一錢）</small>，心腹血氣阻滯，一切疼痛。又能除風化痰，殺蟲消積<small>（各種疼痛都屬於木，各種蟲都生於風）</small>，治驚風、疳積、瘧疾、疝氣，蛇、蠍、蜈蚣咬傷。</p></div></div>
+<div class="seg"><p class="o">血虛無瘀者忌用<small>（五靈脂一兩，雄黃五錢，酒調服，滓敷患處，治毒蛇咬傷。李仲南曰：五靈脂治崩中，非正治之藥。乃去風之劑，沖、任經虛，被風襲傷營血，以致崩中暴下，與荊芥、防風治崩義同。方悟古人識見深遠如此。</small></p><div class="tr"><p class="t">血虛而沒有瘀血的忌用<small>（五靈脂一兩，雄黃五錢，用酒調服，藥渣敷患處，治毒蛇咬傷。李仲南說：五靈脂治崩中，不是正治的藥，而是去風的藥劑。衝、任兩經虛弱，被風侵襲傷了營血，以致崩中突然大下，這與荊芥、防風治崩漏的意義相同。才悟到古人見識如此深遠。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>時珍曰：此亦一說，但未及肝虛血滯，亦自生風之意。按：沖為血海，任主胞胎。任脈通，衝脈盛，則月事以時下，無崩漏之患，且易有子）</small>。</p><div class="tr"><p class="t"><small>李時珍說：這也是一種說法，但還沒有說到肝虛血滯，也自會生風的意思。按：衝脈是血海，任脈主管胞胎。任脈通暢，衝脈旺盛，月經就按時而下，沒有崩漏的禍患，而且容易有子）</small>。</p></div></div>
+<div class="seg"><p class="o">北地鳥名，寒號蟲矢也<small>（即曷旦鳥。夜鳴求旦。夏月毛採五色，鳴曰鳳凰不如我。冬月毛落，忽寒而號，曰得過且過。高士奇曰：月令仲冬之月，鶡鴠不鳴，似與寒號之名未協）</small>。</p><div class="tr"><p class="t">是北方的一種鳥，寒號蟲的屎<small>（就是曷旦鳥。夜裡鳴叫，求取天亮。夏天毛色五彩，鳴叫說「鳳凰不如我」。冬天毛脫落，忽然受寒而號叫，說「得過且過」。高士奇說：月令仲冬之月，鶡鴠不鳴叫，似乎與「寒號」的名稱不相合）</small>。</p><p class="ed">〔註〕寒號蟲其實不是鳥，而是鼯鼠一類的獸。</p></div></div>
+<div class="seg"><p class="o">黑色氣甚臊惡。糖心潤澤者真。研末酒飛，去砂石用。行血宜生，止血宜炒。惡人參。</p><div class="tr"><p class="t">顏色黑，氣味非常腥臊難聞。內部像糖心而潤澤的是真品。研末用酒飛過，去掉砂石後使用。行血宜生用，止血宜炒用。惡人參。</p></div></div>
+<p class="care"><b>用藥安全</b>五靈脂活血散瘀，孕婦慎用。文中與雄黃五錢同服的方子，雄黃含砷且用量極大，會中毒，不可仿效。</p>
+</article>
+<article id="夜明砂">
+<h2>夜明砂 <span>禽獸部 第 5 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#夜明砂">看卡片：夜明砂</a></p>
+<div class="seg alias new"><p class="o">一名天鼠矢</p><div class="tr"><p class="t">又名天鼠矢。</p></div></div>
+<div class="seg gang new"><p class="o">瀉，散血，明目</p><div class="tr"><p class="t">能瀉，散血，明目。</p></div></div>
+<div class="seg new"><p class="o">辛寒。肝經血分藥。活血消積，治目盲障翳<small>（加石決明豬肝煎，名決明夜靈散，治雞盲眼）</small>瘧鬾<small>（音奇。小兒鬼）</small>驚疳<small>（蝙蝠及矢，並治驚、疳、瘧、癇、厥陰之病）</small>，血氣腹痛<small>（《經疏》曰：辛能散內外滯氣，寒能除血熱氣壅，明目之外，余皆可略。吳鶴皋曰：古人每用虻蟲、水蛭治血積，以其善吮血耳。若天鼠矢，乃食蚊而化者也，當亦可以攻血積，《本草》稱其下死胎，則其能攻血塊也何疑）</small>。</p><div class="tr"><p class="t">味辛，性寒。是肝經血分的藥。能活血消積，治眼盲、障翳<small>（加石決明，用豬肝煎，名為決明夜靈散，治雞盲眼〔夜盲〕）</small>，瘧鬾<small>（音奇。就是小兒鬼）</small>、驚風、疳積<small>（蝙蝠和牠的屎，都治驚風、疳積、瘧疾、癲癇等厥陰的病）</small>，血氣腹痛<small>（《本草經疏》說：辛能散內外的滯氣，寒能除血熱、氣機壅滯，除了明目之外，其餘都可以忽略。吳鶴皋說：古人常用虻蟲、水蛭治血積，因為牠們善於吮血。至於天鼠屎，是吃蚊子而化成的，應當也可以用來攻血積，《本草》說它能下死胎，那麼它能攻血塊，又有什麼可疑的呢）</small>。</p></div></div>
+<div class="seg"><p class="o">同鱉甲燒煙闢蚊。蝙蝠矢也，食蚊，砂皆蚊眼，故治目疾。淘淨焙用。惡白薇、白蘞。</p><div class="tr"><p class="t">與鱉甲一起燒煙，能驅避蚊子。夜明砂是蝙蝠的屎，蝙蝠吃蚊子，砂粒都是蚊子的眼睛，所以能治眼病。淘洗乾淨，焙乾後使用。惡白薇、白蘞。</p></div></div>
+<p class="care"><b>用藥安全</b>文中說能下死胎、攻血塊，孕婦慎用。</p>
+</article>
+<article id="豬肉">
+<h2>豬肉 <span>禽獸部 第 6 條</span></h2>
+<div class="seg gang new"><p class="o">臟腑引經</p><div class="tr"><p class="t">能作引藥進入各臟腑的引經藥。</p></div></div>
+<div class="seg new"><p class="o">水畜，鹹寒。</p><div class="tr"><p class="t">是屬水的牲畜，味鹹，性寒。</p></div></div>
+<div class="seg new"><p class="o">心血，用作補心藥之嚮導，蓋取以心歸心、以血導血之意<small>（《延壽丹書》曰：豬臨殺，驚氣入心，絕氣入肝，皆不可多食）</small>。</p><div class="tr"><p class="t">豬心血，用作補心藥的嚮導，大概是取以心歸心、以血導血的意思<small>（《延壽丹書》說：豬在臨宰殺時，受驚之氣進入心，臨死之氣進入肝，都不可以多吃）</small>。</p></div></div>
+<div class="seg new"><p class="o">尾血，和龍腦<small>（冰片）</small>，治痘瘡倒黶<small>（能發之，時珍曰：取其動而不息，亦有用心血者）</small>。肝，主藏血，補血藥用之，入肝明目<small>（雄者良。同夜明砂作丸，治雀目。雀目者，夜不能睹，濕痰及肝火盛也）</small>。</p><div class="tr"><p class="t">豬尾血，與龍腦<small>（冰片）</small>調和，治痘瘡陷下而色黑<small>（能使痘發出來，李時珍說：是取尾巴動而不停息，也有用心血的）</small>。豬肝主藏血，補血藥用它，能入肝明目<small>（公豬的品質好。與夜明砂同製成丸，治雀目。雀目，就是夜裡看不見，由濕痰及肝火旺盛所致）</small>。</p></div></div>
+<div class="seg new"><p class="o">肺，補肺，治肺虛咳嗽<small>（咳血者，蘸薏仁末食）</small>。</p><div class="tr"><p class="t">豬肺，補肺，治肺虛咳嗽<small>（咳血的，蘸薏仁粉吃）</small>。</p></div></div>
+<div class="seg new"><p class="o">肚，入胃健脾<small>（仲景治消渴，有黃連豬肚丸。用雄豬肚一枚，入黃連末五兩，栝蔞根、白粱米各四兩，知母三兩，麥冬二兩，縫定蒸熟，丸如梧子大，每服三十丸，米飲下。</small></p><div class="tr"><p class="t">豬肚，入胃健脾<small>（張仲景治消渴，有黃連豬肚丸。用公豬肚一個，放入黃連末五兩，栝蔞根、白粱米各四兩，知母三兩，麥冬二兩，縫好後蒸熟，製成梧桐子大的丸，每次服三十丸，用米湯送下。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>《直指方》：治小兒疳熱，黃連五兩，入豬肝蒸爛，飯丸，米飲下，仍服調血清心藥佐之。且曰：小兒之病，非疳即熱，常須識此）</small>。</p><div class="tr"><p class="t"><small>《直指方》：治小兒疳熱，用黃連五兩，放入豬肝中蒸爛，用飯製丸，用米湯送下，並服調血清心的藥為佐。而且說：小兒的病，不是疳就是熱，要常常記住這一點）</small>。</p></div></div>
+<div class="seg new"><p class="o">腎，鹹冷而通腎。治腰痛耳聾<small>（日華曰：補水臟，暖腰膝。又曰：久食令人少子。孟詵曰：久食令人腎虛。李時珍韙之，謂其鹹冷能瀉腎氣也。</small></p><div class="tr"><p class="t">豬腎，味鹹，性冷而通腎。治腰痛、耳聾<small>（日華說：能補水臟，暖腰膝。又說：長久食用使人少子。孟詵說：長久食用使人腎虛。李時珍贊同這個說法，認為它鹹冷能瀉腎氣。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>昂按：枸杞、玄參、知母、黃柏，性皆寒而能補腎。豬腎乃肉食，何獨瀉腎若斯之酷也？古今補腰腎藥，用豬腎者頗多，未見作害。大抵諸家食忌，不可盡信。</small></p><div class="tr"><p class="t"><small>汪昂按：枸杞、玄參、知母、黃柏，性都寒而能補腎。豬腎是肉食，為什麼唯獨它瀉腎會這樣嚴厲呢？古今補腰腎的藥，用豬腎的很多，沒有見過造成傷害。大抵各家的飲食禁忌，不可全信。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>《瑣碎錄》：豬腎一對，童便二分，酒一分，瓦罐煨，五更食之，治勞瘵，一月愈。《經驗後方》：豬腎、枸杞葉、豉汁，入蔥、椒、鹽作羹，治陰痿羸瘦）</small>。</p><div class="tr"><p class="t"><small>《瑣碎錄》：豬腎一對，童便二分，酒一分，用瓦罐煨，五更時吃，治勞瘵，一個月痊癒。《經驗後方》：豬腎、枸杞葉、豆豉汁，加入蔥、椒、鹽做成羹，治陽痿、瘦弱）</small>。</p></div></div>
+<div class="seg new"><p class="o">腸，入大腸，治腸風血痢<small>（《奇效方》：治臟毒，有臟連丸）</small>。</p><div class="tr"><p class="t">豬腸，入大腸，治腸風、血痢<small>（《奇效方》：治臟毒，有臟連丸）</small>。</p></div></div>
+<div class="seg new"><p class="o">膽汁，苦入心、寒勝熱、滑潤燥。瀉肝膽之疳，沐發光澤。醋和，灌穀道，治大便不通<small>（仲景治陽明證內無熱者，便雖秘，勿攻。故用膽汁外導之法，不欲以苦寒傷胃腑也。成無已曰：仲景治厥逆無脈，用白通湯加豬膽汁。蓋陽氣大虛，陰氣內勝，純與陽藥，恐陰氣格拒不得入。故加豬膽汁，苦入心而通脈，寒補肝而和陰，不致格拒也。</small></p><div class="tr"><p class="t">豬膽汁，苦能入心，寒能勝熱，滑能潤燥。能瀉肝膽的疳熱，用來洗頭，頭髮有光澤。與醋調和，灌入肛門，治大便不通<small>（張仲景治陽明證而內部沒有熱的，大便雖然秘結，也不要攻下。所以用膽汁外導的方法，不想因苦寒藥傷了胃腑。成無己說：張仲景治厥逆無脈，用白通湯加豬膽汁。因為陽氣大虛，陰氣在內盛勝，單純給陽藥，恐怕陰氣格拒而不能進入，所以加豬膽汁，苦能入心而通脈，寒能補肝而和陰，就不至於格拒。</small></p><p class="ed">〔註〕原文「瀉肝膽之疳」費解，「疳」疑為「熱」或「火」之誤，譯文作「疳熱」，存疑。</p></div></div>
+<div class="seg"><p class="o"><small>昂按：此即熱因寒用之義）</small>。浴初生小兒，永無瘡疥。</p><div class="tr"><p class="t"><small>汪昂按：這就是「熱因寒用」的意思）</small>。用來洗浴初生的小兒，可使他永遠不生瘡疥。</p></div></div>
+<div class="seg new"><p class="o">豬脬<small>（亦作胞）</small>，治遺溺疝氣，用作引經。</p><div class="tr"><p class="t">豬脬〔膀胱〕<small>（也寫作「胞」）</small>，治遺尿、疝氣，用作引經藥。</p></div></div>
+<div class="seg new"><p class="o">豬脂，甘寒。涼血潤燥，行水散風，解毒<small>（《千金方》：凡中惡及牛肉毒、百獸肝毒，服豬脂一斤，佳）</small>殺蟲<small>（故瘡藥多用之）</small>，利腸<small>（能通大便，退諸黃）</small>滑產。煎膏藥，主諸瘡<small>（臘月者佳。古方用之最多，治咳嗽亦用之）</small>。</p><div class="tr"><p class="t">豬油，味甘，性寒。能涼血潤燥，行水散風，解毒<small>（《千金方》：凡是中惡以及牛肉毒、各種獸肝的毒，服豬油一斤，很好）</small>，殺蟲<small>（所以瘡藥多用它）</small>，利腸<small>（能通大便，消退各種黃疸）</small>，使生產滑利。煎製膏藥，主治各種瘡<small>（臘月的品質好。古方用它最多，治咳嗽也用它）</small>。</p></div></div>
+<div class="seg new"><p class="o">豬蹄，煮湯，通乳汁<small>（加通草二兩，佳）</small>，洗敗瘡。</p><div class="tr"><p class="t">豬蹄，煮湯，能通乳汁<small>（加通草二兩，很好）</small>，洗潰爛的瘡。</p></div></div>
+<div class="seg new"><p class="o">懸蹄甲，治寒熱痰喘，痘瘡入目，五痔腸癰<small>（古人有用左甲者，有用後甲者）</small>。</p><div class="tr"><p class="t">豬的懸蹄甲，治寒熱、痰喘，痘瘡入眼，五種痔、腸癰<small>（古人有用左蹄甲的，也有用後蹄甲的）</small>。</p></div></div>
+<div class="seg new"><p class="o">豬肉反黃連、烏梅、桔梗，犯之瀉痢<small>（時珍曰：方有臟連丸、黃連豬肚丸，豈忌肉而不忌臟腑乎？昂按：《別錄》云，豬肉閉血脈，弱筋骨，虛人肌，不可久食。陶弘景曰：豬為用最多，唯肉不可食。</small></p><div class="tr"><p class="t">豬肉與黃連、烏梅、桔梗相反，觸犯了就會瀉痢<small>（李時珍說：方劑有臟連丸、黃連豬肚丸，難道是忌肉而不忌臟腑嗎？汪昂按：《名醫別錄》說：豬肉使血脈閉塞，使筋骨軟弱，使人肌肉虛浮，不可長久食用。陶弘景說：豬的用處最多，只有肉不可吃。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>孫思邈曰：久食令人少子，發宿病、筋骨碎痛之氣。孟詵曰：久食殺藥、動風、發疾。韓𢘅曰：凡肉皆補，惟豬肉無補。李時珍曰：南豬味厚汁濃，其毒尤甚，若將為大禁者然。</small></p><div class="tr"><p class="t"><small>孫思邈說：長久食用使人少子，引發舊病和筋骨碎痛之氣。孟詵說：長久食用會減弱藥力、動風、引發疾病。韓𢘅說：凡是肉都能補，只有豬肉沒有補益。李時珍說：南方的豬味厚汁濃，它的毒尤其厲害。好像要把它當作大禁忌似的。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>然今人終日食肉，內滋外腴，子孫蕃衍，未見為害若斯之甚也。又云：合黃豆、蕎麥、葵菜、生薑、胡荽、吳茱、牛肉、羊肝、龜、鱉、鯽魚、雞子食之，皆有忌。</small></p><div class="tr"><p class="t"><small>但是現在的人整天吃肉，內裡得到滋養、外表豐潤，子孫繁衍，沒有見過造成的害處像這樣嚴重的。又說：與黃豆、蕎麥、葵菜、生薑、胡荽、吳茱萸、牛肉、羊肝、龜、鱉、鯽魚、雞蛋合吃，都有禁忌。</small></p></div></div>
+<div class="seg new allnote"><p class="o"><small>然餚饌中合食者多，未見絲毫作害也。大抵肉能補肉，其味雋永，食之潤腸胃，生精液，豐肌體，澤皮膚，固其所也。惟多食，則助熱生痰、動風作濕，傷風寒及病初愈人為大忌耳。</small></p><div class="tr"><p class="t"><small>但是菜餚中把它們合在一起吃的很多，沒有見過絲毫害處。大抵肉能補肉，它的味道鮮美，吃了能潤腸胃，生精液，使肌體豐滿，使皮膚潤澤，本來就是應有的效果。只是多吃會助熱生痰、動風生濕，傷了風寒以及病剛好的人，是大忌罷了。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>先王教民，畜牧養彘為先，豈故為是以厲民歟？明太祖釋家字之義，亦曰無豕不成家。諸家之說，稽之於古則無徵，試之於人則不驗，徒令食忌不足取信於後世而已。</small></p><div class="tr"><p class="t"><small>古代聖王教導百姓，畜牧以養豬為先，難道是故意用這個來害百姓嗎？明太祖解釋「家」字的意義，也說「沒有豬就不成家」。各家的說法，考查古代沒有證據，試驗於人也沒有應驗，只是使飲食禁忌不足以取信於後世罷了。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>傷寒忌之者，以其補肌固表，油膩纏黏，風邪不能解散也。病初愈忌之者，以腸胃久枯，難受肥濃厚味也。</small></p><div class="tr"><p class="t"><small>傷寒忌吃它，是因為它補肌肉、固護體表，油膩黏滯，風邪不能解散。病剛好時忌吃它，是因為腸胃長久枯槁，難以承受肥膩濃厚的味道。</small></p></div></div>
+<div class="seg new allnote"><p class="o"><small>又按：豬肉生痰，惟風痰、濕痰、寒痰忌之。如老人燥痰乾咳，更須肥濃以滋潤之，不可執泥於豬肉生痰之說也）</small>。</p><div class="tr"><p class="t"><small>又按：豬肉生痰，只有風痰、濕痰、寒痰忌吃。如果是老人的燥痰乾咳，更需要肥濃的食物來滋潤，不可拘泥於豬肉生痰的說法）</small>。</p></div></div>
+</article>
+<article id="犬肉">
+<h2>犬肉 <span>禽獸部 第 7 條</span></h2>
+<div class="seg gang new"><p class="o">補虛寒</p><div class="tr"><p class="t">能補虛寒。</p></div></div>
+<div class="seg new"><p class="o">酸而鹹溫。暖脾益胃，脾胃暖則腰腎受蔭矣。補虛寒，助陽事<small>（兩腎、陰莖尤勝）</small>。黃者補脾，黑者補腎。畏杏仁。忌蒜<small>（道家以為地厭。黃犬血，酒服二碗，治腸癰）</small>。</p><div class="tr"><p class="t">味酸鹹，性溫。能暖脾益胃，脾胃溫暖，腰腎就受到庇蔭了。能補虛寒，助陽事<small>（兩個腎、陰莖尤其好）</small>。黃狗補脾，黑狗補腎。畏杏仁。忌蒜<small>（道家認為牠是「地厭」。黃狗血，用酒送服兩碗，治腸癰）</small>。</p><p class="ed">〔註〕「地厭」是道家禁食之物的名目。</p></div></div>
+</article>
+<article id="羊肉">
+<h2>羊肉 <span>禽獸部 第 8 條</span></h2>
+<div class="seg gang new"><p class="o">補虛勞</p><div class="tr"><p class="t">能補虛勞。</p></div></div>
+<div class="seg new"><p class="o">甘熱屬火。補虛勞，益氣血，壯陽道，開胃健力，通氣發瘡<small>（仲景治虛羸蓐勞，有當歸羊血湯。《十劑》曰：補可去弱，人參、羊肉之屬是也。東垣曰：人參補氣，羊肉補形。凡味同羊肉者，皆補血虛，陽生則陰長也）</small>。</p><div class="tr"><p class="t">味甘，性熱，屬火。能補虛勞，益氣血，壯陽道，開胃增強體力，通氣、發瘡<small>（張仲景治產後虛弱勞損，有當歸羊肉湯。《十劑》說「補可以去除虛弱，人參、羊肉之類就是」。李東垣說：人參補氣，羊肉補形。凡是味道與羊肉相同的，都能補血虛，這是陽生則陰長的道理）</small>。</p><p class="ed">〔註〕原文「當歸羊血湯」疑為「當歸羊肉湯」之誤，張仲景有當歸生薑羊肉湯，譯文依「肉」。</p></div></div>
+<div class="seg new"><p class="o">羊肝，苦寒<small>（蘇頌曰溫）</small>色青。補肝而明目<small>（肝以瀉為補。羊肝丸，治目疾加黃連）</small>。</p><div class="tr"><p class="t">羊肝，味苦，性寒<small>（蘇頌說性溫）</small>，顏色青。能補肝而明目<small>（肝以瀉為補。羊肝丸，治眼病，加黃連）</small>。</p></div></div>
+<div class="seg new"><p class="o">膽，苦寒。點風淚眼，赤障白翳<small>（臘月入蜜膽中，紙套籠住，懸檐下，待霜出，掃取點眼。又入蜜膽中蒸之，候乾，研為膏，每含少許，或點之。名二百味草花膏，以羊食百草，蜂採百花也。</small></p><div class="tr"><p class="t">羊膽，味苦，性寒。點迎風流淚的眼睛、紅腫的障和白翳<small>（臘月把蜜放入膽中，用紙套籠住，懸掛在屋簷下，等到出霜，掃取來點眼。又一法，把蜜放入膽中蒸，等它乾，研成膏，每次含少許，或用來點眼。名為二百味草花膏，因為羊吃百草，蜜蜂採百花。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>時珍曰：肝竅開於目，膽汁減則目暗。目者，肝之外候，膽之精華也，故諸膽皆治目病）</small>。</p><div class="tr"><p class="t"><small>李時珍說：肝開竅於眼，膽汁減少，眼睛就昏暗。眼睛是肝的外候、膽的精華，所以各種動物的膽都治眼病）</small>。</p></div></div>
+<div class="seg new"><p class="o">脛骨，入腎而補骨。燒灰擦牙良<small>（時珍曰：羊脛骨灰可以磨鏡，羊頭骨可以消鐵。誤吞銅錢者，脛骨三錢，米飲下）</small>。</p><div class="tr"><p class="t">羊脛骨，入腎而補骨。燒成灰擦牙很好<small>（李時珍說：羊脛骨灰可以磨鏡子，羊頭骨可以消鐵。誤吞銅錢的，用脛骨三錢，以米湯送下）</small>。</p></div></div>
+</article>
+<article id="羊血">
+<h2>羊血 <span>禽獸部 第 9 條</span></h2>
+<div class="seg gang new"><p class="o">解金銀、丹石、砒硫一切諸毒。</p><div class="tr"><p class="t">能解金銀、丹石、砒石、硫黃等一切毒。</p></div></div>
+<div class="seg new"><p class="o">乳，甘溫。補肺腎虛，潤胃脘、大腸之燥。治反胃消渴，口瘡舌腫<small>（含漱）</small>，蜘蛛咬傷<small>（有渾身生絲者，飲之瘥）</small>。</p><div class="tr"><p class="t">羊乳，味甘，性溫。能補肺腎虛，滋潤胃脘、大腸的乾燥。治反胃、消渴，口瘡、舌腫<small>（含漱）</small>，蜘蛛咬傷<small>（有全身長出絲的，喝了它就好）</small>。</p></div></div>
+<div class="seg new"><p class="o">肉、肝，青羖羊良；膽，青羯羊良；乳，白羜羊良。骨煅用。反半夏、菖蒲。忌銅器<small>（牡羊曰羖、曰羝，去勢曰羯。子曰羔，羔五月曰羜）</small>。</p><div class="tr"><p class="t">肉、肝，以青色公羊的為好；膽，以青色閹羊的為好；乳，以白色小羊的為好。骨煅過後使用。與半夏、菖蒲相反。忌銅器<small>（公羊叫羖、叫羝，去勢的叫羯。幼羊叫羔，五個月大的羔叫羜）</small>。</p><p class="ed">〔註〕「白羜羊」的「羜」是小羊，與產乳不合，原文如此，存疑。</p></div></div>
+<p class="care"><b>用藥安全</b>羊血不能解砒霜或重金屬中毒，不可當作中毒時的處置依據。</p>
+</article>
+<article id="牛肉">
+<h2>牛肉 <span>禽獸部 第 10 條</span></h2>
+<div class="seg gang new"><p class="o">補脾土</p><div class="tr"><p class="t">能補脾土。</p></div></div>
+<div class="seg new"><p class="o">甘溫屬土。安中補脾，益氣止渴<small>（倒倉法，用牡黃牛肉二十斤，洗淨，煮為糜，濾去渣，熬成琥珀色。前一晚不食，至日，空腹坐密室，取汁每飲一鍾。少時又飲，積數十鍾，身體覺痛。</small></p><div class="tr"><p class="t">味甘，性溫，屬土。能安中補脾，益氣止渴<small>（倒倉法：用公黃牛肉二十斤，洗淨，煮成糜爛，濾去渣，熬成琥珀色。前一晚不吃東西，到了當天，空腹坐在密閉的房間裡，取肉汁，每次喝一鍾。過一會兒又喝，累計數十鍾，身體會覺得痛。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>如病在上則吐，在下則利，在中則吐而利，利後必渴，即飲已溺數碗，以滌余垢。</small></p><div class="tr"><p class="t"><small>如果病在上部就吐，在下部就瀉，在中部就又吐又瀉。瀉後必定口渴，就喝自己已經排出的尿幾碗，用來洗滌殘餘的污垢。</small></p></div></div>
+<div class="seg new allnote"><p class="o"><small>飢倦先與米飲，二日與淡粥，次與厚粥軟飯，將養一月沉疴悉安矣。須斷房事半年，牛肉五年。</small></p><div class="tr"><p class="t"><small>飢餓疲倦時，先給米湯，兩天後給稀粥，再其次給稠粥、軟飯，調養一個月，深重的病全都好了。必須戒斷房事半年，戒牛肉五年。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>丹溪曰：牛坤土，黃中色，肉、胃藥，液、無形之物也！積聚既久，回薄腸胃曲折之處，豈銖兩丸散所能窺犯乎！肉液充滿流行，無處不到，如洪水泛漲，一切凝滯，皆順流而去矣。</small></p><div class="tr"><p class="t"><small>朱丹溪說：牛屬坤土，黃是中央的顏色；肉是養胃的藥，而汁液是沒有固定形狀的東西。積聚日久，盤繞停附在腸胃曲折的地方，哪裡是幾銖幾兩的丸散所能觸及的呢！肉汁充滿流行，沒有一處不到，就像洪水泛濫，一切凝滯都順流而去了。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>此方傳於西域異人，中年後行一二次，亦卻疾養壽之一助也。王綸曰：牛肉補中，非吐下藥，借補為瀉，因瀉為補，亦奇方也。</small></p><div class="tr"><p class="t"><small>這個方法傳自西域的異人，中年以後施行一兩次，也是去病養壽的一種幫助。王綸說：牛肉補中，不是催吐、攻下的藥，借補來達到瀉，由瀉而達到補，也是奇方。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>丹溪治林德方咳而咯血，調肺壅非吐不可，血耗非補不可，惟倒倉二法兼備，服之而愈。又治蕭伯善便濁滑精，亦用倒倉法而愈。</small></p><div class="tr"><p class="t"><small>朱丹溪治林德方咳嗽而咯血，要調治肺的壅塞，非吐不可；血耗損，非補不可；只有倒倉法兼備這兩種方法，服用後痊癒。又治蕭伯善小便混濁、滑精，也用倒倉法而痊癒。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>又治許文懿公病心痛，用燥藥、靈丹、艾灸雜治，數年不效，自分為棄人。丹溪先以防風通聖散下其積滯，而病稍起，思食。然兩足難移，次年行倒倉法，節節應手，復生子，活十四年。</small></p><div class="tr"><p class="t"><small>又治許文懿公患心痛，用燥藥、靈丹、艾灸等混雜治療，數年無效，自認為是被放棄的人了。朱丹溪先用防風通聖散攻下他的積滯，病就稍有起色，想吃東西。但是兩腳難以移動，第二年施行倒倉法，每一步都應手見效，又生了兒子，多活了十四年。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>又臨海林兄久嗽吐紅，發熱消瘦，眾以為瘵，百方不應。丹溪脈之，兩手弦數，日輕夜重，計無所出。時冬月也，以倒倉法而安，仍次年生子）</small>。</p><div class="tr"><p class="t"><small>又臨海的林兄久咳吐血，發熱消瘦，眾人認為是癆瘵，各種方子都不見效。朱丹溪為他診脈，兩手脈弦數，白天輕而夜裡重，想不出別的辦法。當時是冬月，用倒倉法治好，第二年也生了兒子）</small>。</p></div></div>
+<div class="seg new"><p class="o">牛乳，味甘微寒。潤腸胃，解熱毒，補虛勞，治反胃噎膈<small>（胃槁胃冷，脾不磨食，故氣逆而成反胃。氣血不足，其本也；曰痰飲，曰食積，其標也。胃槁者，滋血生津；胃冷者，溫中調氣。</small></p><div class="tr"><p class="t">牛乳，味甘，性微寒。能潤腸胃，解熱毒，補虛勞，治反胃、噎膈<small>（胃枯槁或胃寒冷，脾不能消磨食物，所以氣上逆而成反胃。氣血不足是它的根本；所謂痰飲，所謂食積，是它的標。胃枯槁的，要滋血生津；胃寒冷的，要溫中調氣。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>東垣曰：上焦吐者由乎氣，治在和中而降氣；中焦吐者由乎積，治在行氣而消積；下焦吐者由乎寒，治在溫中而散寒。丹溪曰：反胃噎膈，大便燥結，宜牛、羊乳時時咽之，兼服四物湯為上策。不可服人乳，人乳有五味之毒，七情之火也。</small></p><div class="tr"><p class="t"><small>李東垣說：上焦吐的，由於氣，治法在於和中而降氣；中焦吐的，由於積，治法在於行氣而消積；下焦吐的，由於寒，治法在於溫中而散寒。朱丹溪說：反胃、噎膈，大便燥結，應當時時喝牛、羊乳，兼服四物湯是上策。不可服人乳，因為人乳有五味的毒、七情的火。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>昂按：噎膈不通，服香燥藥取快一時，破氣而燥血，是速其死也。不如少服藥，飲牛乳加韭汁、或薑汁、或陳酒為佳。江南臬司多患噤口痢，粒米不進，鄭奠一令服牛乳，久之亦瘥）</small>。</p><div class="tr"><p class="t"><small>汪昂按：噎膈不通，服香燥的藥求得一時暢快，破氣而使血乾燥，這是加速他的死亡。不如少服藥，喝牛乳加韭菜汁、或薑汁、或陳酒為好。江南按察使多某患噤口痢，一粒米都吃不進，鄭奠一讓他服牛乳，日久也痊癒了）</small>。</p><p class="ed">〔註〕「江南臬司多患噤口痢」，「臬司」即按察使，「多」似為姓氏或稱呼，譯文依此，存疑。</p></div></div>
+<div class="seg new"><p class="o">白水牛喉，治反胃吐食，腸結不通<small>（除兩頭，去脂膜，醋浸炙末，每服二錢，陳米飲下）</small>。酥、酪、醍、醐，皆牛羊乳所作，滋潤滑澤，宜於血熱枯燥之人。牛膽，納石灰於內，懸掛風處百日，治金瘡良。</p><div class="tr"><p class="t">白水牛的喉管，治反胃吐食，腸結不通<small>（除去兩頭，去掉脂膜，用醋浸後炙，研末，每次服二錢，用陳米湯送下）</small>。酥、酪、醍醐，都是用牛羊乳製成的，滋潤滑澤，適合血熱枯燥的人。牛膽，把石灰裝進裡面，懸掛在通風的地方一百天，治金屬創傷很好。</p></div></div>
+<p class="care"><b>用藥安全</b>倒倉法以大量肉汁引發劇烈吐瀉，可致脫水與電解質失衡，不可仿效。石灰有腐蝕性，不宜敷在傷口。</p>
+</article>
+<article id="牛黃">
+<h2>牛黃 <span>禽獸部 第 11 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#牛黃">看卡片：牛黃</a></p>
+<div class="seg gang new"><p class="o">瀉熱，利痰，涼驚</p><div class="tr"><p class="t">瀉熱，祛痰，涼肝定驚。</p></div></div>
+<div class="seg new"><p class="o">甘涼。牛有病，在心、肝、膽之間凝結成黃，故還以治心、肝、膽之病<small>（《經疏》云：牛食百草，其精華凝結成黃，猶人之有內丹。故能散火、消痰、解毒，為世神物。或云牛病乃生黃者，非也）</small>。</p><div class="tr"><p class="t">味甘，性涼。牛有了病，在心、肝、膽之間凝結成黃，所以反過來用它治心、肝、膽的病<small>（《本草經疏》說：牛吃百草，草的精華凝結成黃，就像人有內丹。所以能散火、消痰、解毒，是世間的神物。有人說牛生病才會生黃，是不對的）</small>。</p></div></div>
+<div class="seg"><p class="o">清心解熱，利痰涼驚，通竅辟邪。</p><div class="tr"><p class="t">能清心解熱，祛痰涼驚，開通孔竅，辟除邪氣。</p></div></div>
+<div class="seg"><p class="o">治中風入臟，驚癇口噤<small>（心熱則火自生焰，肝熱則木自生風，風火相搏，膠痰上壅，遂致中風不語。東垣曰：中臟宜之。若中腑及血脈者用之，反能引風入骨，如油入面。</small></p><div class="tr"><p class="t">治中風邪入於臟、驚癇、牙關緊閉<small>（心熱則火自己生出烈焰，肝熱則木自己生風，風與火相搏，膠黏的痰向上壅塞，於是造成中風不能說話。李東垣說：風邪中臟的適合用它；如果是中腑和中血脈的用它，反而會引風入骨，像油滲進麵粉一樣。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>按：中風中臟者重，多滯九竅；中腑稍輕，多著四肢。若外無六經形證，內無便溺阻隔，為中經絡，為又輕。初宜順氣開痰，次宜養血活血，不宜專用風藥。</small></p><div class="tr"><p class="t"><small>按：中風以中臟的為重，九竅多半閉塞不通；中腑的稍輕，多半表現在四肢。如果外沒有六經的形證，內沒有大小便阻塞不通，則是中經絡，又更輕。起初宜順氣化痰，其次宜養血活血，不宜專用祛風藥。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>大抵五臟皆有風，而犯肝者為多。肝屬風木而主筋，肝病不能營筋，故有舌強口噤，喎斜、癱瘓、不遂、不仁等症。</small></p><div class="tr"><p class="t"><small>大致上五臟都有風病，而以侵犯肝的為多。肝屬風木而主筋，肝病了不能滋養筋，所以有舌頭強硬、牙關緊閉、口眼歪斜、癱瘓、半身不遂、麻木不仁等症狀。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>若口開為心絕；手散為脾絕；眼合為肝絕；遺尿為腎絕；吐沫鼻衄為肺絕；髮直頭搖、面赤如妝、汗綴如珠者，皆不治。若只見一二症，猶有可治者）</small>，</p><div class="tr"><p class="t"><small>如果嘴張開不合，是心氣絕；手撒開，是脾氣絕；眼睛閉合，是肝氣絕；遺尿，是腎氣絕；吐沫、流鼻血，是肺氣絕；頭髮豎直、頭搖動、臉紅得像上了妝、汗珠點綴如珠的，都不可治。如果只出現其中一兩種症狀，還有可以治的）</small>，</p></div></div>
+<div class="seg"><p class="o">小兒百病<small>（皆胎毒、痰熱所生。兒初生時未食乳，用三五釐，合黃連、甘草末蜜調，令咂之良）</small>，發痘墮胎<small>（善通竅）</small>。</p><div class="tr"><p class="t">治小兒各種疾病<small>（都是由胎毒、痰熱所生。嬰兒剛出生還沒吃奶時，用牛黃三五釐，加黃連、甘草末，用蜜調勻，讓他吸吮，很好）</small>，能透發痘瘡，也會墮胎<small>（因為善於通竅）</small>。</p><p class="ed">〔註〕書中的「痘」指天花。</p></div></div>
+<div class="seg"><p class="o">牛有黃，必多吼喚，以盆水承之，伺其吐出迫喝即墮水，名生黃，如雞子黃大，重疊可揭。輕虛、氣香者良<small>（觀此則非病乃生黃矣）</small>。</p><div class="tr"><p class="t">牛體內有黃，必定常常吼叫，用盆裝水在旁承接，等牠吐出時逼迫喝斥，黃就掉入水中，稱為生黃，像雞蛋黃那麼大，層層重疊可以揭開。質地輕虛、氣味香的品質好<small>（由此看來，並不是牛生病才生黃）</small>。</p></div></div>
+<div class="seg"><p class="o">殺死，角中得者名角黃，心中者名心黃，肝、膽中者名肝、膽黃。成塊成粒，總不及生者。</p><div class="tr"><p class="t">牛殺死後，在角中取得的稱為角黃，在心中取得的稱為心黃，在肝、膽中取得的稱為肝黃、膽黃。不論成塊或成粒，都比不上生黃。</p></div></div>
+<div class="seg"><p class="o">但磨指甲上，黃透指甲者為真<small>（駱駝黃極易得，能亂真）</small>。</p><div class="tr"><p class="t">只要磨在指甲上，黃色能透進指甲的就是真品<small>（駱駝黃很容易取得，能夠以假亂真）</small>。</p></div></div>
+<div class="seg"><p class="o">得牡丹、菖蒲良<small>（聰耳明目）</small>，人參為使。惡龍骨、龍膽、地黃、常山。</p><div class="tr"><p class="t">配牡丹皮、菖蒲效果好<small>（能使耳聰目明）</small>，以人參為使藥。惡龍骨、龍膽、地黃、常山。</p></div></div>
+<p class="care"><b>用藥安全</b>原文已載牛黃會墮胎，孕婦忌用。</p>
+</article>
+<article id="白馬溺">
+<h2>白馬溺 <span>禽獸部 第 12 條</span></h2>
+<div class="seg gang new"><p class="o">瀉，殺蟲，消症</p><div class="tr"><p class="t">性瀉，能殺蟲，消除腹中積塊。</p></div></div>
+<div class="seg new"><p class="o">辛寒。殺蟲，破症積，治反胃，<small>（祖臺之志怪云：昔有人與奴皆患心腹痛病，奴死，剖之得一鱉，尚活。以諸藥投口中，不死。有人乘白馬觀之，馬溺墜鱉而鱉縮，遂以灌之，即化成水。主乃服馬溺而愈）</small>。</p><div class="tr"><p class="t">味辛，性寒。能殺蟲，破除積塊，治反胃，<small>（祖臺之《志怪》說：從前有個人和他的奴僕都患了心腹疼痛的病，奴僕死了，剖開後得到一隻鱉，還活著。把各種藥投進鱉的口中，都不死。有人騎白馬來看，馬尿滴落在鱉身上，鱉就縮起來，於是用馬尿灌牠，立刻化成水。主人便服馬尿而病癒）</small>。</p></div></div>
+</article>
+<article id="驢溺">
+<h2>驢溺 <span>禽獸部 第 13 條</span></h2>
+<div class="seg gang new"><p class="o">瀉，殺蟲</p><div class="tr"><p class="t">性瀉，能殺蟲。</p></div></div>
+<div class="seg new"><p class="o">辛寒。殺蟲，治反胃噎膈<small>（須熱飲之。張文仲《備急方》曰：昔患反胃，奉敕調治，竟不能療。一衛士云：服驢屎極驗。遂服二合，只吐一半，再服二合，食粥便定。宮中患反胃者五六人，同服之俱瘥）</small>。</p><div class="tr"><p class="t">味辛，性寒。能殺蟲，治反胃、噎膈<small>（必須趁熱喝。張文仲《備急方》說：從前患反胃，奉皇帝之命調治，竟然治不好。一名衛士說：服驢尿極有效驗。於是服了二合，只吐出一半，再服二合，吃粥便安穩不吐了。宮中患反胃的有五六人，一同服用，全都痊癒）</small>。</p><p class="ed">〔註〕原文「服驢屎」，依條名與上下文，「屎」疑為「尿」之誤。</p></div></div>
+</article>
+<article id="阿膠">
+<h2>阿膠 <span>禽獸部 第 14 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#阿膠">看卡片：阿膠</a></p>
+<div class="seg gang new"><p class="o">平補而潤</p><div class="tr"><p class="t">平和補益而滋潤。</p></div></div>
+<div class="seg new"><p class="o">甘平。清肺養肝，滋腎益氣<small>（肺主氣，腎納氣）</small>，和血補陰<small>（肝主血，血屬陰）</small>，除風化痰，潤燥定喘，利大、小腸。</p><div class="tr"><p class="t">味甘，性平。能清肺養肝，滋腎益氣<small>（肺主氣，腎納氣）</small>，和血補陰<small>（肝主血，血屬陰）</small>，祛風化痰，潤燥定喘，通利大、小腸。</p></div></div>
+<div class="seg"><p class="o">治虛勞咳嗽，肺痿吐膿，吐血衄血，血淋血痔，腸風下痢<small>（傷暑伏熱成痢者，必用之。妊娠血痢尤宜）</small>，</p><div class="tr"><p class="t">治虛勞咳嗽，肺痿吐膿，吐血、流鼻血，血淋、痔瘡出血，腸風下血、痢疾<small>（傷於暑氣、熱邪內伏而成痢疾的，必定要用它。妊娠下痢帶血尤其適合）</small>，</p></div></div>
+<div class="seg"><p class="o">腰痠骨痛，血痛血枯，經水不調，崩帶胎動<small>（或妊娠下血，酒煎服）</small>。癰疽、腫毒及一切風病、瀉者忌用<small>（大抵補血與液，為肺、大腸要藥。</small></p><div class="tr"><p class="t">治腰痠骨痛，血虛作痛、經血枯竭，月經不調，崩漏帶下、胎動不安<small>（或妊娠出血，用酒煎服）</small>。癰疽、腫毒以及一切風病，瀉者忌用<small>（大致上能補血和津液，是肺、大腸的要藥。</small></p><p class="ed">〔註〕「癰疽、腫毒及一切風病、瀉者忌用」斷句有疑：前段可能是承上文說主治，只有「瀉者忌用」是禁忌；譯文依此理解，存疑。</p></div></div>
+<div class="seg allnote"><p class="o"><small>寇宗奭曰：驢皮煎膠，取其發散皮膚之外。用烏者，取其屬水以制熱則生風之義，故又治風也。陳自明曰：補虛用牛皮膠，去風用驢皮膠。</small></p><div class="tr"><p class="t"><small>寇宗奭說：用驢皮熬膠，是取它能發散到皮膚之外。用黑色的，是取它屬水，能克制熱盛生風，所以又能治風。陳自明說：補虛用牛皮膠，祛風用驢皮膠。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>楊士瀛曰：小兒驚風后，瞳人不正者，以阿膠倍人參服，最良。阿膠育神，人參益氣也。</small></p><div class="tr"><p class="t"><small>楊士瀛說：小兒驚風之後，瞳仁不正的，用阿膠，人參加倍，一起服用，最好。因為阿膠養神，人參益氣。</small></p><p class="ed">〔註〕「以阿膠倍人參服」，也可解為阿膠的用量是人參的一倍，存疑。</p></div></div>
+<div class="seg allnote"><p class="o"><small>按：阿井乃濟水伏流，其性趨下，用攪濁水則清。故治瘀濁及逆上之痰也）</small>。</p><div class="tr"><p class="t"><small>按：阿井的水是濟水潛行地下的伏流，性質趨向下行，用來攪動濁水，水就變清。所以阿膠能治瘀濁以及向上逆行的痰）</small>。</p></div></div>
+<div class="seg"><p class="o">用黑驢皮、阿井水煎成<small>（蘇頌曰：《本經》阿膠亦用牛皮，見二膠可通用。牛皮膠製作不精，故不堪用）</small>，以黑光帶綠色、夏月不軟者真。</p><div class="tr"><p class="t">用黑驢皮、阿井水熬成<small>（蘇頌說：《神農本草經》的阿膠也用牛皮，可見兩種膠可以通用。只是牛皮膠製作不精，所以不堪使用）</small>，以黑而有光、帶綠色、夏天不會變軟的為真品。</p></div></div>
+<div class="seg"><p class="o">銼炒成珠，或麵炒、蛤粉炒<small>（去痰）</small>、蒲黃炒<small>（止血）</small>，酒化、水化，童便和用。得火良。山藥為使。畏大黃。</p><div class="tr"><p class="t">銼碎後炒成珠狀，或用麵粉炒、蛤粉炒<small>（能去痰）</small>、蒲黃炒<small>（能止血）</small>，用酒溶化或用水溶化，調入童便服用。經火炮製效果好。以山藥為使藥。畏大黃。</p></div></div>
+</article>
+<article id="黃明膠">
+<h2>黃明膠 <span>禽獸部 第 15 條</span></h2>
+<div class="seg alias new"><p class="o">即牛皮膠</p><div class="tr"><p class="t">就是牛皮膠。</p></div></div>
+<div class="seg gang new"><p class="o">補虛</p><div class="tr"><p class="t">補虛。</p></div></div>
+<div class="seg new"><p class="o">甘平。功與阿膠相近，亦可代用。同蔥白煮粥，通大便<small>（李時珍曰：真阿膠難得，牛皮膠亦可權用。其性味皆平補，宜於虛熱之人。張仲景治瀉痢，阿膠與黃膠、黃蠟並用。</small></p><div class="tr"><p class="t">味甘，性平。功用與阿膠相近，也可以代替阿膠。和蔥白一起煮粥，能通大便<small>（李時珍說：真的阿膠難以得到，牛皮膠也可以權且使用。它的性味都屬平補，適合虛熱的人。張仲景治瀉痢，阿膠與黃膠、黃蠟並用。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>陳藏器曰：諸膠皆能療風補虛止泄，驢皮主風為最。《經驗方》云：癰疽初起，酒頓黃明膠四兩，服盡，毒不內攻。《唐氏方》：加穿山甲四片，燒存性用。昂謂：此方若驗，勝於服蠟礬丸也）</small>。</p><div class="tr"><p class="t"><small>陳藏器說：各種膠都能治風、補虛、止瀉，而以驢皮膠治風的效力最強。《經驗方》說：癰疽初起時，用酒燉化黃明膠四兩，全部服下，毒就不會向內攻。《唐氏方》：加穿山甲四片，燒存性後使用。汪昂認為：這個方子如果有效，就勝過服蠟礬丸）</small>。</p></div></div>
+</article>
+<article id="虎骨">
+<h2>虎骨 <span>禽獸部 第 16 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#虎骨">看卡片：虎骨</a></p>
+<div class="seg gang new"><p class="o">宣，去風，健骨</p><div class="tr"><p class="t">宣散，祛風，強健骨骼。</p></div></div>
+<div class="seg new"><p class="o">味辛微熱。虎屬金而制木，故嘯則風生。追風健骨，定痛辟邪。治風痹拘攣疼痛，驚悸顛癇，犬咬骨哽<small>（為末，水服，犬咬敷患處）</small>。</p><div class="tr"><p class="t">味辛，性微熱。虎屬金而能克制木，所以虎嘯則風生。能追逐風邪、強健骨骼，止痛辟邪。治風痹、肢體拘攣疼痛，驚悸、癲癇，狗咬傷、骨頭哽喉<small>（磨成粉末，用水服；狗咬傷則敷在患處）</small>。</p></div></div>
+<div class="seg"><p class="o">以頭骨、脛骨良<small>（虎雖死，猶立不僕，其氣力皆在前脛。時珍曰：凡辟邪疰，治驚癇，瘟瘧、頭風，當用頭骨。治手足風，當用脛骨。治腰脊風，當用脊骨，各從其類也）</small>。</p><div class="tr"><p class="t">以頭骨、脛骨的品質好<small>（虎雖然死了，仍站立不倒，因為牠的氣力都在前腿脛骨。李時珍說：凡是辟除邪疰，治驚癇、瘟瘧、頭風，應當用頭骨；治手足的風病，應當用脛骨；治腰脊的風病，應當用脊骨，各依同類相應的道理）</small>。</p><p class="ed">〔註〕原文「猶立不僕」，「僕」當作「仆」，倒下的意思。</p></div></div>
+<div class="seg new"><p class="o">虎肚，治反胃<small>（取生者，存滓穢勿洗，新瓦固煅存性，為末。入平胃散一兩，每服三錢，效。昂按：虎肚丸宜於食膈，若寒膈、氣膈、血膈、痰膈，恐難見功）</small>。</p><div class="tr"><p class="t">虎肚，治反胃<small>（取新鮮的，保留裡面的渣滓穢物不要洗，放在新瓦上封固，煅燒存性，磨成粉末。加入平胃散一兩，每次服三錢，有效。汪昂按：虎肚丸適合食膈，如果是寒膈、氣膈、血膈、痰膈，恐怕難以見效）</small>。</p></div></div>
+<div class="seg new"><p class="o">虎睛為散，竹瀝下，治小兒驚癇夜啼。</p><div class="tr"><p class="t">虎睛製成散劑，用竹瀝送服，治小兒驚癇、夜啼。</p></div></div>
+</article>
+<article id="犀角">
+<h2>犀角 <span>禽獸部 第 17 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#犀角">看卡片：犀角</a></p>
+<div class="seg gang new"><p class="o">瀉心、胃大熱</p><div class="tr"><p class="t">瀉心、胃的大熱。</p></div></div>
+<div class="seg new"><p class="o">苦酸鹹寒。涼心瀉肝，清胃中大熱，祛風利痰，辟邪解毒。治傷寒時疫，發黃發斑<small>（傷寒下早，熱乘虛入胃則發斑；下遲，熱留胃中亦發斑）</small>，</p><div class="tr"><p class="t">味苦、酸、鹹，性寒。能涼心瀉肝，清胃中大熱，祛風化痰，辟邪解毒。治傷寒、時疫，身體發黃、發斑<small>（傷寒攻下太早，熱邪乘虛入胃就會發斑；攻下太遲，熱邪滯留胃中也會發斑）</small>，</p><p class="ed">〔註〕本書的「傷寒」指外感寒邪一類的熱病，不是今日由傷寒桿菌引起的傷寒。</p></div></div>
+<div class="seg"><p class="o">吐血下血，蓄血譫狂，痘瘡黑陷，消癰化膿，定驚明目。妊婦忌之<small>（能消胎氣。</small></p><div class="tr"><p class="t">治吐血、便血，瘀血蓄積而胡言發狂，痘瘡黑陷，能消癰化膿，定驚明目。孕婦忌用<small>（因為能消損胎氣。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>時珍曰：五臟六腑，皆稟氣於胃。風邪熱毒，必先干之，飲食藥物，必先入胃。角，犀之精華所聚，足陽明胃藥也。故能入陽明，解一切毒，療一切血，及驚、狂、斑、痘之證。</small></p><div class="tr"><p class="t"><small>李時珍說：五臟六腑都從胃稟受氣。風邪熱毒，必定先侵犯胃；飲食藥物，必定先進入胃。角是犀牛精華聚集的地方，是足陽明胃經的藥。所以能入陽明經，解一切毒，治一切血病，以及驚、狂、斑、痘等證。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>《抱朴子》云：犀食百草之毒及棘，故能解毒。飲食有毒，以角攪之，則生白沫）</small>。</p><div class="tr"><p class="t"><small>《抱朴子》說：犀牛吃百草中的毒草和荊棘，所以能解毒。飲食如果有毒，用犀角攪動，就會生出白沫）</small>。</p></div></div>
+<div class="seg"><p class="o">烏而光潤者勝，角尖尤勝<small>（鹿取茸，犀取尖，其精氣盡在是也）</small>。現成器物，多被蒸煮，不堪入藥。</p><div class="tr"><p class="t">色黑而光潤的好，角尖尤其好<small>（鹿取茸，犀取角尖，因為精氣全在這裡）</small>。現成的器物，多半經過蒸煮，不能入藥。</p></div></div>
+<div class="seg"><p class="o">入湯劑磨汁用，人丸散銼細。紙裹納懷中，待熱搗之立碎<small>（《歸田錄》云：人氣粉犀）</small>。升麻為使。忌鹽。</p><div class="tr"><p class="t">入湯劑磨汁使用，入丸散則銼細。用紙包好放在懷中，等它溫熱後再搗，立刻就碎<small>（《歸田錄》說：人的體氣能使犀角成粉）</small>。以升麻為使藥。忌鹽。</p><p class="ed">〔註〕原文「人丸散銼細」，「人」疑為「入」之誤，譯文依「入」。</p></div></div>
+</article>
+<article id="羚羊角">
+<h2>羚羊角 <span>禽獸部 第 18 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#羚羊角">看卡片：羚羊角</a></p>
+<div class="seg gang new"><p class="o">瀉心、肝火</p><div class="tr"><p class="t">瀉心、肝的火。</p></div></div>
+<div class="seg new"><p class="o">苦鹹微寒。羊屬火，而羚羊屬木，入足厥陰<small>（肝）</small>、手太陰、少陰<small>（肺、心）</small>經。目為肝竅，此能清肝，故明目去障。</p><div class="tr"><p class="t">味苦、鹹，性微寒。羊屬火，而羚羊屬木，入足厥陰經<small>（肝）</small>和手太陰、手少陰經<small>（肺、心）</small>。眼睛是肝的竅，羚羊角能清肝，所以能明目、去除翳障。</p></div></div>
+<div class="seg"><p class="o">肝主風，其合在筋，此能祛風舒筋，故治驚癇搐搦，骨痛筋攣；肝藏魂，心主神明，此能瀉心、肝邪熱，故治狂越僻謬，夢魘驚駭；</p><div class="tr"><p class="t">肝主風，與筋相合，羚羊角能祛風舒筋，所以治驚癇、手足抽搐，骨痛、筋脈攣急；肝藏魂，心主神明，羚羊角能瀉心、肝的邪熱，所以治發狂亂走、言行乖謬，夢魘、驚嚇；</p></div></div>
+<div class="seg"><p class="o">肝主血，此能散血，故治瘀滯惡血，血痢腫毒；相火寄於肝膽，在志為怒，<small>（經曰：大怒則形氣絕，而血菀於上）</small>，此能下氣降火，故治傷寒伏熱，煩懣氣逆，食噎不通；</p><div class="tr"><p class="t">肝主血，羚羊角能散血，所以治瘀滯的惡血，血痢、腫毒；相火寄居於肝膽，在情志為怒，<small>（《內經》說：大怒則形氣阻絕，而血鬱積在上部）</small>，羚羊角能降氣降火，所以治傷寒熱邪內伏，煩悶氣逆，食物噎塞不通；</p></div></div>
+<div class="seg"><p class="o">羚之性靈，而精在角，故又辟邪而解諸毒<small>（昂按：痘科多用以清肝火，而《本草》不言治痘）</small>。</p><div class="tr"><p class="t">羚羊天性靈敏，而精華在角，所以又能辟邪而解各種毒<small>（汪昂按：痘科多用它來清肝火，而《本草綱目》卻沒有說它能治痘）</small>。</p><p class="ed">〔註〕原文只作「《本草》」，譯為《本草綱目》是依本書常例推定。</p></div></div>
+<div class="seg"><p class="o">似羊而大，角有節、最堅勁、能碎金剛石與貘骨<small>（貘，音麥，能食鐵）</small>。夜宿防患，以角掛樹而棲<small>（角有掛紋者真。一邊有節而疏，乃山驢、山羊，非羚也）</small>。多兩角。一角者勝。銼研極細，或磨用。</p><div class="tr"><p class="t">羚羊像羊而較大，角上有節、最為堅硬強勁，能打碎金剛石和貘骨<small>（貘，音麥，能吃鐵）</small>。夜間睡覺時為了防備禍患，把角掛在樹上棲息<small>（角上有掛痕的是真品。一邊有節而節距稀疏的，是山驢、山羊，不是羚羊）</small>。多半是兩隻角，一隻角的更好。銼碎後研成極細的粉，或磨汁用。</p></div></div>
+</article>
+<article id="鹿茸">
+<h2>鹿茸 <span>禽獸部 第 19 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#鹿茸">看卡片：鹿茸</a></p>
+<div class="seg gang new"><p class="o">大補陽虛</p><div class="tr"><p class="t">大補陽虛。</p></div></div>
+<div class="seg new"><p class="o">甘溫<small>（一云咸熱）</small>純陽。生精補髓，養血助陽，強筋健骨。治腰腎虛冷<small>（《百一方》：鹿角屑熬黃為末，酒服，主腰脊虛冷刺痛）</small>，</p><div class="tr"><p class="t">味甘，性溫<small>（另一說味鹹，性熱）</small>，屬純陽。能生精補髓，養血助陽，強筋健骨。治腰腎虛冷<small>（《百一方》：鹿角屑炒黃，磨成粉末，用酒送服，主治腰脊虛冷刺痛）</small>，</p></div></div>
+<div class="seg"><p class="o">四肢痠痛，頭眩眼黑，崩帶遺精，一切虛損勞傷。惟脈沉細、相火衰者宜之。</p><div class="tr"><p class="t">治四肢痠痛，頭暈、眼睛發黑，崩漏帶下、遺精，一切虛損勞傷。只有脈沉細、相火衰弱的人才適合。</p></div></div>
+<div class="seg"><p class="o">鹿角初生，長二三寸，分歧如鞍，紅如瑪瑙。破之如朽木者良<small>（太嫩者，血氣未足，無力）</small>。</p><div class="tr"><p class="t">鹿角剛長出來時，長二三寸，分岔像馬鞍，紅得像瑪瑙，剖開後像朽木的品質好<small>（太嫩的，血氣還不足，沒有效力）</small>。</p></div></div>
+<div class="seg"><p class="o">酥塗微炙用<small>（不酥塗則傷茸）</small>，或酒炙。不可嗅之，有蟲恐入鼻顙<small>（獵人得鹿，縶之取茸，然後斃鹿，以血未散故也。最難得不破，未出血者。</small></p><div class="tr"><p class="t">塗上酥油，稍微烤過再用<small>（不塗酥油就會烤傷鹿茸）</small>，或用酒炙。不可以用鼻子聞，因為有蟲，恐怕會進入鼻腔<small>（獵人捕得鹿，先綁起來取茸，然後才把鹿殺死，為的是血還沒有散掉。最難得的是沒有破損、沒有出過血的。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>沈存中《筆談》云：凡含血之物，血易長，筋次之，骨最難長。故人二十歲，骨髓方堅，麋、鹿角無兩月長至二十餘斤，凡骨之長，無速於此，草木亦不及之。頭為諸陽之會，鍾於茸角，豈與凡血比哉！</small></p><div class="tr"><p class="t"><small>沈存中《夢溪筆談》說：凡是含血的東西，血容易生長，筋其次，骨最難長。所以人到二十歲，骨髓才堅實；而麋角、鹿角不到兩個月就能長到二十多斤，骨的生長沒有比這更快的，草木也比不上。頭是諸陽經會聚之處，陽氣聚集在茸角，哪裡能和一般的血相比呢！</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>鹿陽獸，喜居山；麋陰獸，喜居澤，麋似鹿，色青而大。皆性淫，一牡輒交十餘牝。麋補陰，鹿補陽，故冬至麋角解，夏至鹿角解也。麋、鹿茸角，罕能分別。</small></p><div class="tr"><p class="t"><small>鹿是陽獸，喜歡住在山上；麋是陰獸，喜歡住在沼澤，麋像鹿，毛色青而體形較大。兩者都性淫，一頭雄的往往與十多頭雌的交配。麋補陰，鹿補陽，所以冬至時麋角脫落，夏至時鹿角脫落。麋、鹿的茸角，很少有人能分辨。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>雷斆曰：鹿角勝麋角。孟詵、蘇恭、蘇頌，並云麋茸、麋膠勝於鹿。時珍曰：鹿補右腎精氣，麋補左腎血液）</small>。</p><div class="tr"><p class="t"><small>雷斆說：鹿角勝過麋角。孟詵、蘇恭、蘇頌都說麋茸、麋膠勝過鹿。李時珍說：鹿補右腎的精氣，麋補左腎的血液）</small>。</p></div></div>
+<div class="seg new"><p class="o">鹿角鹹溫。生用則散熱行血，消腫<small>（醋磨，塗腫毒。為末，酒服，治折傷。《醫余》曰：有肷瘡赤腫而痛，用黃連涼藥久不愈者，卻當用溫藥，如鹿角灰、發灰、乳香之類，此陰陽寒暑往來之理也）</small>辟邪，治夢與鬼交<small>（酒服一撮，鬼精即出。能逐陰中邪氣惡血）</small>。</p><div class="tr"><p class="t">鹿角味鹹，性溫。生用能散熱行血，消腫<small>（用醋磨汁，塗腫毒。磨成粉末，用酒送服，治跌打骨折。《醫余》說：有臁瘡紅腫疼痛，用黃連等涼藥久治不癒的，卻應當用溫藥，如鹿角灰、頭髮灰、乳香之類，這是陰陽寒暑往來變化的道理）</small>辟邪，治夢中與鬼交合<small>（用酒送服一撮，鬼精就會排出。能驅逐陰分中的邪氣和惡血）</small>。</p><p class="ed">〔註〕原文「肷瘡」，「肷」疑為「臁」之誤，臁瘡是生在小腿脛部的瘡。</p></div></div>
+<div class="seg"><p class="o">煉霜熬膏，則專於滋補<small>（時珍曰：鹿仍仙獸，純陽多壽，能通督脈。又食良草，故其角、肉食之，有益無損。鹿，一名斑龍，西蜀道士嘗貨斑龍丸，歌曰：尾閭不禁滄海竭，九轉靈丹都漫說，惟有斑龍頂上珠，能補玉堂門下穴。蓋用鹿茸與膠、霜也）</small>。</p><div class="tr"><p class="t">煉成霜或熬成膏，則專門用於滋補<small>（李時珍說：鹿是仙獸，純陽而長壽，能通督脈。又吃好的草，所以牠的角和肉，吃了有益無損。鹿，又名斑龍，西蜀有個道士曾經賣斑龍丸，歌訣說：尾閭守不住，滄海也會枯竭，九轉靈丹都是空談，只有斑龍頭頂上的珠，能補玉堂門下的穴。原來用的是鹿茸和鹿角膠、鹿角霜）</small>。</p><p class="ed">〔註〕原文「鹿仍仙獸」，「仍」疑為「乃」之誤，譯文依「乃」。</p></div></div>
+<div class="seg"><p class="o">造膠、霜法，取新角寸截，河水浸七日，刮淨，桑火煮七日，入醋少許，取角搗成霜用，其汁加無灰酒熬成膏用。畏大黃<small>（鹿䘒，鹿相交之精也。設法取之，大補虛勞）</small>。</p><div class="tr"><p class="t">製作膠、霜的方法：取新角截成一寸長，用河水浸泡七天，刮洗乾淨，用桑柴火煮七天，加入少許醋，取出角搗成霜使用，煮出的汁加無灰酒熬成膏使用。畏大黃<small>（鹿䘒，是鹿交配時的精液。設法取得，能大補虛勞）</small>。</p></div></div>
+</article>
+<article id="麝香">
+<h2>麝香 <span>禽獸部 第 20 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#麝香">看卡片：麝香</a></p>
+<div class="seg gang new"><p class="o">宣，通竅</p><div class="tr"><p class="t">宣散，通竅。</p></div></div>
+<div class="seg new"><p class="o">辛溫香竄。開經絡，通諸竅，透肌骨，暖水臟。治卒中諸風、諸氣、諸血、諸痛，痰厥驚癇<small>（嚴用和云：中風不醒者，以麝香清油灌之，先通其關。</small></p><div class="tr"><p class="t">味辛，性溫，香氣走竄。能打開經絡，通利各竅，透達肌骨，溫暖腎臟。治突然中風及各種風病、氣病、血病、痛證，痰厥、驚癇<small>（嚴用和說：中風昏迷不醒的，用麝香、清油灌服，先疏通他的關竅。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>東垣曰：風病在骨髓者宜之。若在肌肉用之，反引風入骨，如油入面。時珍曰：嚴氏言風病必先用，東垣謂必不可用，皆非通論。若經絡壅閉，孔竅不利者，安得不用為引導以開通之耶！但不可過耳。</small></p><div class="tr"><p class="t"><small>李東垣說：風病在骨髓的適合用；如果病在肌肉而用它，反而會引風入骨，像油滲進麵粉一樣。李時珍說：嚴氏說風病必須先用它，東垣說一定不可用，都不是通達的議論。如果經絡壅塞、孔竅不通利，怎麼能不用它作為引導來開通呢！只是不可過量罷了。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>昂按：據李氏之言，似乃以嚴說為長。《廣利方》中惡客忤垂死，麝香一錢，醋和灌之）</small>，</p><div class="tr"><p class="t"><small>汪昂按：依李氏的話看來，似乎是認為嚴氏的說法較好。《廣利方》中載，中惡、客忤將死的，用麝香一錢，以醋調和灌服）</small>，</p></div></div>
+<div class="seg"><p class="o">癥瘕瘴瘧，鼻窒耳聾，目翳陰冷。辟邪解毒，殺蟲墮胎。壞果敗酒，故治果積、酒積<small>（東垣曰：麝香入脾治肉，牛黃入肝治筋，冰片入腎治骨）</small>。</p><div class="tr"><p class="t">治腹中積塊、瘴瘧，鼻塞、耳聾，目生翳障，陰部寒冷。能辟邪解毒，殺蟲墮胎。它能使瓜果壞爛、使酒敗壞，所以治果積、酒積<small>（李東垣說：麝香入脾治肉，牛黃入肝治筋，冰片入腎治骨）</small>。</p></div></div>
+<div class="seg"><p class="o">研用。凡使麝香，用當門子尤妙。忌蒜。不可近鼻，防蟲入腦<small>（麝見人捕之，則自剔出其香，為生香尤難得。其香聚處，草木皆黃。市人或攙荔枝核偽之）</small>。</p><div class="tr"><p class="t">研細使用。凡是用麝香，用「當門子」尤其好。忌蒜。不可靠近鼻子，以防蟲進入腦中<small>（麝看見有人捕捉牠，就自己剔出香來，這是生香，尤其難得。香聚集的地方，草木都會變黃。市面上有人摻入荔枝核來作假）</small>。</p><p class="ed">〔註〕當門子，指麝香囊中成顆粒狀的麝香。</p></div></div>
+<p class="care"><b>用藥安全</b>麝香會墮胎，孕婦忌用。</p>
+</article>
+<article id="熊膽">
+<h2>熊膽 <span>禽獸部 第 21 條</span></h2>
+<div class="seg gang new"><p class="o">瀉熱</p><div class="tr"><p class="t">瀉熱。</p></div></div>
+<div class="seg new"><p class="o">苦寒。涼心平肝，明目殺蟲。治驚癇五痔<small>（塗之取瘥）</small>。通明者佳。性善闢塵。撲塵水上，投膽少許，則豁然而開。</p><div class="tr"><p class="t">味苦，性寒。能涼心平肝，明目殺蟲。治驚癇、各種痔瘡<small>（塗上就能痊癒）</small>。通透明亮的品質好。它的性質善於闢開灰塵。把灰塵撒在水面上，投入少許熊膽，灰塵就豁然散開。</p></div></div>
+</article>
+<article id="象皮">
+<h2>象皮 <span>禽獸部 第 22 條</span></h2>
+<div class="seg gang new"><p class="o">外用，斂金瘡</p><div class="tr"><p class="t">外用，收斂刀劍創傷。</p></div></div>
+<div class="seg new"><p class="o">象肉壅腫，以刀刺之，半日即合。治金瘡不合者，用其皮灰，亦可以熬膏入散。象膽亦能闢塵，與熊膽同功。</p><div class="tr"><p class="t">象的肉肥厚臃腫，用刀刺牠，半天就癒合。治刀劍創傷不癒合的，用象皮燒成的灰，也可以熬膏或加入散劑。象膽也能闢開灰塵，與熊膽功用相同。</p></div></div>
+</article>
+<article id="獺肝">
+<h2>獺肝 <span>禽獸部 第 23 條</span></h2>
+<div class="seg gang new"><p class="o">補肝腎，殺傳屍</p><div class="tr"><p class="t">補肝腎，殺滅傳屍的癆蟲。</p></div></div>
+<div class="seg new"><p class="o">甘鹹而溫。益陰補虛，殺蟲止嗽，治傳屍鬼疰有神功<small>（屍疰、鬼疰乃五疰之一，變動有三十三種，乃至九十九種。其症使人寒熱，沉沉默默，不知病之所苦，而無處不惡，死後傳入，乃至滅門。</small></p><div class="tr"><p class="t">味甘、鹹，性溫。能滋陰補虛，殺蟲止咳，治傳屍、鬼疰有神奇的功效<small>（屍疰、鬼疰是五疰之一，變化有三十三種，甚至九十九種。症狀是使人忽冷忽熱，沉默昏悶，說不出病苦在哪裡，卻又沒有一處不難受，人死後又傳給他人，甚至全家滅絕。</small></p><p class="ed">〔註〕傳屍、鬼疰，指會在人與人之間相傳的慢性消耗病。</p></div></div>
+<div class="seg"><p class="o"><small>古方有獺肝丸。獺肝烘乾，炙為末。水服二錢，日三次，以瘥為度）</small>。諸肝皆有葉數，惟獺肝一月一葉，其間又有退葉，須於獺身取下，不爾多偽<small>（吳鶴皋曰：獺陰物，晝伏夜出，故治鬼疰。昂謂：不然，緣其肝獨異於他獸也）</small>。</p><div class="tr"><p class="t"><small>古方有獺肝丸。獺肝烘乾，烤過後磨成粉末。用水送服二錢，每天三次，以病癒為限度）</small>。各種動物的肝都有一定的葉數，只有獺肝一個月長一葉，其中又有退葉，必須從獺身上親手取下，不然多半是假的<small>（吳鶴皋說：獺是陰物，白天潛伏夜晚出來，所以治鬼疰。汪昂認為：不是這樣，是因為牠的肝和其他獸類特別不同）</small>。</p></div></div>
+</article>
+<article id="蝟皮">
+<h2>蝟皮 <span>禽獸部 第 24 條</span></h2>
+<div class="seg gang new"><p class="o">瀉，涼血</p><div class="tr"><p class="t">性瀉，涼血。</p></div></div>
+<div class="seg new"><p class="o">苦平。治腸風瀉血，五痔<small>（燒末，油調敷，水服亦佳）</small>陰腫。脂滴耳中治聾。膽點痘後風眼。</p><div class="tr"><p class="t">味苦，性平。治腸風便血，各種痔瘡<small>（燒成灰末，用油調敷；用水送服也好）</small>、陰部腫痛。刺蝟的脂肪滴入耳中治耳聾。膽汁點眼，治出痘後的風眼。</p></div></div>
+<div class="seg"><p class="o">似鼠而圓大，褐色，攢毛，外刺如慄房。煅黑存性用。</p><div class="tr"><p class="t">刺蝟像鼠而體形圓大，褐色，毛叢聚，外面的刺像栗子的殼斗。煅黑存性使用。</p></div></div>
+</article>
+<article id="兔矢">
+<h2>兔矢 <span>禽獸部 第 25 條</span></h2>
+<div class="seg alias new"><p class="o">一名明月砂</p><div class="tr"><p class="t">又名明月砂。</p></div></div>
+<div class="seg gang new"><p class="o">宣，明目，殺蟲</p><div class="tr"><p class="t">宣散，明目，殺蟲。</p></div></div>
+<div class="seg new"><p class="o">殺蟲明目，治癆瘵五疳，痘後生翳。</p><div class="tr"><p class="t">能殺蟲明目，治癆瘵、五疳，出痘後眼生翳障。</p></div></div>
+<div class="seg new"><p class="o">兔肝瀉肝熱，故能明目。</p><div class="tr"><p class="t">兔肝能瀉肝熱，所以能明目。</p></div></div>
+<div class="seg new"><p class="o">兔肉治消渴<small>（《海上方》：澄汁冷飲）</small>，小兒食之稀痘瘡<small>（陶弘景曰：孕婦食之，令兒缺唇。保壽堂兔血丸，令小兒永不出痘，雖出亦稀。臘八日取生兔刺血，和蕎麥麵，加雄黃四五分，和丸，如綠豆大。初生小兒，乳汁送下二三丸，遍身發出紅點，此其驗也）</small>。</p><div class="tr"><p class="t">兔肉治消渴<small>（《海上方》：取肉湯澄清後冷飲）</small>，小兒吃了能使痘瘡稀少<small>（陶弘景說：孕婦吃了，會使孩子缺唇。保壽堂兔血丸，能使小兒永遠不出痘，即使出了也稀少。臘月初八取活兔刺血，和蕎麥麵，加雄黃四五分，揉成丸，像綠豆那麼大。初生的小兒，用乳汁送服二三丸，全身發出紅點，這就是見效的徵象）</small>。</p></div></div>
+<p class="care"><b>用藥安全</b>兔血丸含雄黃，為含砷的礦物，有毒；給初生小兒服用有砷中毒的危險，不可仿用。</p>
+</article>
+<article id="豭鼠矢">
+<h2>豭鼠矢 <span>禽獸部 第 26 條</span></h2>
+<div class="seg gang new"><p class="o">宣，調陰陽</p><div class="tr"><p class="t">宣散，調和陰陽。</p></div></div>
+<div class="seg new"><p class="o">甘而微寒。治傷寒勞復發熱，男子陰易腹痛<small>（婦人傷寒初愈，即與交接，毒中男人，名陰易。若女人與傷寒男子交者，名陽易。《活人》有鼠矢湯）</small>。兩頭尖者，為雄鼠屎。</p><div class="tr"><p class="t">味甘，性微寒。治傷寒勞復發熱，男子陰易腹痛<small>（婦人傷寒剛好，就與人交合，毒傳到男子身上，稱為陰易。如果女子與患傷寒的男子交合而得病，稱為陽易。《活人書》有鼠矢湯）</small>。兩頭尖的，是雄鼠屎。</p><p class="ed">〔註〕勞復，指病剛好因勞累而復發。</p></div></div>
+<div class="seg new"><p class="o">鼠膽明目。汁滴耳中，治二十年老聾<small>（陶弘景曰：鼠膽隨死輒消，不易得也）</small>。</p><div class="tr"><p class="t">鼠膽能明目。膽汁滴入耳中，治二十年的老聾<small>（陶弘景說：鼠膽在鼠死後隨即消失，不容易取得）</small>。</p></div></div>
+<div class="seg new"><p class="o">鼠肉治兒疳鼠瘻<small>（河間曰：鼠性善穿，而治瘡瘻，因其性為用也）</small>。</p><div class="tr"><p class="t">鼠肉治小兒疳病、鼠瘻<small>（劉河間說：鼠天性善於打洞，用來治瘡瘻，是順著牠的特性而加以利用）</small>。</p></div></div>
+</article>
+<nav class="pn" aria-label="前後頁"><a href="jinshi.html">← 金石水土部</a><a href="linjie.html">鱗介魚蟲部 →</a></nav></main>
+<footer><p>原文取自<a href="https://jicheng.tw/">中醫笈成</a>（編輯部分以 CC0 釋出），底本為《增批本草備要》1947 年廣益書局刊本。白話譯文僅供學習，以原文為準。</p></footer>
+<script>
+{const b=document.body,V=[...document.querySelectorAll('[data-v]')].filter(e=>e!==b),N=document.querySelector('button[data-n]');
+const get=(k,d)=>{try{return localStorage.getItem(k)||d}catch(e){return d}},put=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const show=()=>{V.forEach(e=>e.setAttribute('aria-pressed',e.dataset.v===b.dataset.v));N.setAttribute('aria-pressed',b.dataset.n==='1')};
+const top=e=>e.getBoundingClientRect().top;
+const keep=f=>{const s=[...document.querySelectorAll('h2,.seg')],i=s.findIndex(e=>e.offsetHeight&&e.getBoundingClientRect().bottom>72),y=i<0?0:top(s[i]),far=scrollY>200;
+ f();show();const a=s.slice(Math.max(i,0)).find(e=>e.offsetHeight);if(far&&i>=0&&a)scrollBy(0,top(a)-y)};
+document.querySelector('.up').onclick=()=>{document.querySelector('.toc').open=true};
+b.dataset.v=get('book-v','b');b.dataset.n=get('book-n','1');show();
+V.forEach(e=>e.onclick=()=>keep(()=>{b.dataset.v=e.dataset.v;put('book-v',e.dataset.v)}));
+N.onclick=()=>keep(()=>{b.dataset.n=b.dataset.n==='1'?'0':'1';put('book-n',b.dataset.n)})}
+</script>
+</body>
+</html>

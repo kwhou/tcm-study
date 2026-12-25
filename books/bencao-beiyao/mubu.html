@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>本草備要・木部</title>
+<meta name="description" content="清．汪昂《本草備要》木部，原文與白話譯文逐節對照。">
+<!-- 由 tools/build_books.py 產生，請勿直接修改 -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;900&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf8f3,#15191a);--ink:light-dark(#1d1c1a,#e9e6df);--mute:light-dark(#6b665e,#a29d93);
+ --red:light-dark(#b02a24,#ec8078);--line:light-dark(#e4ded2,#33393a);--wash:light-dark(#e4eee8,#1f302a);--tmute:light-dark(#53625a,#a3b3aa);--care:light-dark(#fbeee0,#33271a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;overflow-anchor:none}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+header,main,footer{max-width:760px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left))}
+header{padding-top:28px}
+.crumb{font-size:14px!important}.crumb a{color:var(--mute);display:inline-block;padding:6px 0}
+.toc{margin:14px 0;border:1px solid var(--line);border-radius:8px}summary{padding:10px 14px;cursor:pointer;font-weight:500}.toc nav{margin:4px 14px 14px}
+.up{margin-left:auto;color:var(--ink);font-size:15px;padding:8px 0}
+.pn{justify-content:space-between;margin:28px 0 0}
+.alias .o{font-size:16px;color:var(--mute)}
+h1{font:900 clamp(28px,6vw,40px)/1.2 "Noto Serif TC",serif;margin:8px 0}
+header p{margin:0 0 6px;color:var(--mute);font-size:15px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+nav a,.go a{color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:15px;text-decoration:none}
+.go a{color:var(--red);font-size:14px;margin-right:8px;display:inline-block}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-block:1px solid var(--line)}
+.bar div{max-width:760px;margin:0 auto;padding:8px 16px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.bar button{font:500 15px/1 "Noto Sans TC",sans-serif;color:var(--ink);background:none;border:1px solid var(--line);padding:0 14px;min-height:40px;cursor:pointer}
+.bar span{display:inline-flex}.bar span button{margin-left:-1px}
+.bar span button:first-child{border-radius:8px 0 0 8px;margin-left:0}.bar span button:last-child{border-radius:0 8px 8px 0}
+.bar>div>button{border-radius:8px}
+.bar button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+article{padding:36px 0 28px;border-bottom:1px solid var(--line)}
+h2{font:900 30px/1.3 "Noto Serif TC",serif;margin:0 0 6px;letter-spacing:.06em}
+h2 span{font:400 14px/1 "Noto Sans TC",sans-serif;color:var(--mute);letter-spacing:0}
+.go{margin:0 0 18px}
+.seg{margin:0 0 28px}.seg p{margin:0}
+.o{font:400 18px/1.9 "Noto Serif TC",serif}
+.o small{font-size:15px;color:var(--mute)}
+.tr{background:var(--wash);border-radius:8px;padding:10px 14px;margin-top:8px}
+.t{font-size:16px}.t small{font-size:15px;color:var(--tmute)}
+.gang .o{font-weight:600;font-size:20px;color:var(--red)}
+.seg .ed{margin-top:6px;padding-top:6px;border-top:1px solid var(--line);font-size:14px;color:var(--tmute)}
+.care{background:var(--care);border-radius:8px;padding:12px 16px;margin:8px 0 0;font-size:15px}.care b{display:block;font-weight:500}
+body[data-v=o] .tr,body[data-v=t] .o{display:none}
+body[data-v=t] .tr{background:none;padding:0;margin:0}body[data-v=t] .t{font-size:17px}
+body[data-v=o] .seg:not(.new),body[data-v=t] .seg:not(.new){margin-top:-18px}
+body[data-n="0"] small,body[data-n="0"] .allnote{display:none}
+footer{padding-block:24px 48px;color:var(--mute);font-size:14px}footer a{color:inherit}
+@media print{:root{color-scheme:light}.tr{print-color-adjust:exact;-webkit-print-color-adjust:exact}.bar,nav,.crumb,.toc,.go{display:none}article{break-inside:auto}}
+</style>
+</head>
+<body data-v="b" data-n="1">
+<header id="top">
+<p class="crumb"><a href="https://kwhou.github.io/tcm-study/">中醫學習</a> › <a href="../">古籍閱讀</a> › <a href="./">本草備要</a></p>
+<h1>木部</h1>
+<p>清．汪昂《本草備要》，共 83 條。</p>
+<p>白話譯文僅供學習，以原文為準。對照時，有底色的是譯文，沒有底色的是原文；括號內較小的字是原書小註，〔〕是譯文補充。</p>
+<details class="toc"><summary>目錄</summary><nav aria-label="目錄"><a href="#茯苓">茯苓</a><a href="#茯神">茯神</a><a href="#琥珀">琥珀</a><a href="#松節">松節</a><a href="#柏子仁">柏子仁</a><a href="#側柏葉">側柏葉</a><a href="#肉桂">肉桂</a><a href="#桂心">桂心</a><a href="#桂枝">桂枝</a><a href="#枸杞子">枸杞子</a><a href="#地骨皮">地骨皮</a><a href="#山茱萸">山茱萸</a><a href="#酸棗仁">酸棗仁</a><a href="#杜仲">杜仲</a><a href="#女貞子">女貞子</a><a href="#楮實">楮實</a><a href="#桑白皮">桑白皮</a><a href="#桑寄生">桑寄生</a><a href="#梔子">梔子</a><a href="#豬苓">豬苓</a><a href="#黃柏">黃柏</a><a href="#枳實、枳殼">枳實、枳殼</a><a href="#厚朴">厚朴</a><a href="#檳榔">檳榔</a><a href="#大腹皮">大腹皮</a><a href="#槐實">槐實</a><a href="#苦楝子">苦楝子</a><a href="#蔓荊子">蔓荊子</a><a href="#石南葉">石南葉</a><a href="#辛夷">辛夷</a><a href="#郁李仁">郁李仁</a><a href="#金櫻子">金櫻子</a><a href="#訶子">訶子</a><a href="#烏藥">烏藥</a><a href="#五加皮">五加皮</a><a href="#椿樗白皮">椿樗白皮</a><a href="#榆白皮">榆白皮</a><a href="#秦皮">秦皮</a><a href="#海桐皮">海桐皮</a><a href="#蕤仁">蕤仁</a><a href="#密蒙花">密蒙花</a><a href="#芙蓉花">芙蓉花</a><a href="#山茶花">山茶花</a><a href="#木槿">木槿</a><a href="#杉木">杉木</a><a href="#烏臼木">烏臼木</a><a href="#水楊柳">水楊柳</a><a href="#皂角">皂角</a><a href="#肥皂莢">肥皂莢</a><a href="#棕櫚">棕櫚</a><a href="#茶">茶</a><a href="#吳茱萸">吳茱萸</a><a href="#川椒">川椒</a><a href="#胡椒">胡椒</a><a href="#蘇木">蘇木</a><a href="#沉香">沉香</a><a href="#檀香">檀香</a><a href="#紫檀">紫檀</a><a href="#降真香">降真香</a><a href="#丁香">丁香</a><a href="#乳香">乳香</a><a href="#沒藥">沒藥</a><a href="#楓脂香">楓脂香</a><a href="#冰片">冰片</a><a href="#樟腦">樟腦</a><a href="#蘇合香">蘇合香</a><a href="#血竭">血竭</a><a href="#阿魏">阿魏</a><a href="#蘆薈">蘆薈</a><a href="#胡桐淚">胡桐淚</a><a href="#蕪夷">蕪夷</a><a href="#沒石子">沒石子</a><a href="#衛矛">衛矛</a><a href="#漆">漆</a><a href="#巴豆">巴豆</a><a href="#大風子">大風子</a><a href="#荊瀝">荊瀝</a><a href="#竹瀝">竹瀝</a><a href="#竹茹">竹茹</a><a href="#淡竹葉">淡竹葉</a><a href="#天竹黃">天竹黃</a><a href="#雷丸">雷丸</a><a href="#赤檉柳">赤檉柳</a></nav></details>
+</header>
+<div class="bar"><div>
+<span role="group" aria-label="顯示方式"><button data-v="b">對照</button><button data-v="o">原文</button><button data-v="t">譯文</button></span>
+<button data-n>小註</button>
+<a class="up" href="#top" aria-label="回到目錄">目錄</a>
+</div></div>
+<main>
+<article id="茯苓">
+<h2>茯苓 <span>木部 第 1 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#茯苓">看卡片：茯苓</a></p>
+<div class="seg gang new"><p class="o">補心脾，通，行水</p><div class="tr"><p class="t">補心脾，通利，行水。</p></div></div>
+<div class="seg new"><p class="o">甘溫益脾助陽，淡滲利竅除濕。色白入肺瀉熱，而下通膀胱<small>（能通心氣於腎，使熱從小便出，然必其上行入肺，能清化源，而後能下降利水也）</small>，寧心益氣，調營理衛，定魄安魂<small>（營主血，衛主氣，肺藏魄，肝藏魂）</small>。</p><div class="tr"><p class="t">味甘，性溫，能益脾助陽；味淡能滲濕利竅、除濕。色白入肺而瀉熱，向下通達膀胱<small>（能使心氣通於腎，使熱從小便排出，但它必須先上行入肺，能清水液化生之源，然後才能下降而利水）</small>，能寧心益氣，調理營衛，安定魂魄<small>（營主血，衛主氣，肺藏魄，肝藏魂）</small>。</p></div></div>
+<div class="seg new"><p class="o">治憂恚驚悸<small>（心肝不足）</small>，心下結痛，寒熱煩滿，口焦舌乾<small>（口為脾竅，舌為心苗。火下降則熱除）</small>，咳逆<small>（肺火）</small>嘔噦<small>（胃火）</small>，膈中痰水<small>（脾虛）</small>，水腫淋瀝，</p><div class="tr"><p class="t">治憂愁、惱怒、驚悸<small>（心肝不足）</small>，心下結痛，寒熱煩滿，口舌乾燥<small>（口為脾之竅，舌為心之苗。火下降則熱就消除）</small>，咳逆<small>（肺火）</small>、嘔噦<small>（胃火）</small>，膈中痰水<small>（脾虛）</small>，水腫、小便淋瀝，</p></div></div>
+<div class="seg"><p class="o">泄瀉<small>（滲濕）</small>遺精<small>（益心腎。若虛寒遺溺、泄精者，又當用溫熱之劑峻補其下。忌用茯苓淡滲之藥）</small>。小便結者能通，多者能止<small>（濕除則便自止）</small>，生津止渴<small>（濕熱去則津生）</small>，退熱安胎。</p><div class="tr"><p class="t">泄瀉<small>（因能滲濕）</small>、遺精<small>（能益心腎。如果是虛寒的遺尿、泄精，又應當用溫熱的藥劑峻補下焦。忌用茯苓等淡滲的藥）</small>。小便不通的能使它通，小便過多的能使它止<small>（濕邪去除則小便自然止住）</small>，生津止渴<small>（濕熱去除則津液自生）</small>，退熱、安胎。</p></div></div>
+<div class="seg new"><p class="o">松根靈氣結成，以大塊、堅白者良。去皮，乳拌蒸，多拌良。</p><div class="tr"><p class="t">由松根的靈氣結成，以塊大、堅實而色白的品質好。去皮，用乳汁拌蒸，多拌幾次更好。</p></div></div>
+<div class="seg new"><p class="o">白者入肺、膀胱氣分，赤者入心、小腸氣分<small>（時珍曰：白入氣，赤入血）</small>，補心脾白勝，利濕熱赤勝。惡白蘞。畏地榆、秦艽、龜甲、雄黃。忌醋。</p><div class="tr"><p class="t">白的入肺、膀胱氣分，紅的入心、小腸氣分<small>（李時珍說：白的入氣分，紅的入血分）</small>，補心脾以白的為優，利濕熱以紅的為優。惡白蘞。畏地榆、秦艽、龜甲、雄黃。忌醋。</p></div></div>
+<div class="seg new"><p class="o">皮，專能行水，治水腫膚脹<small>（以皮行皮之義，五皮散用之。凡腫而煩渴，便秘溺赤，屬陽水，宜五皮散、疏鑿飲；不煩渴，大便溏，小便數，屬陰水，宜實脾飲、流氣飲。腰以上腫，宜汗；腰以下腫，宜利小便）</small>。</p><div class="tr"><p class="t">茯苓皮，專能行水，治水腫、皮膚腫脹<small>（取以皮行皮的意思，五皮散用它。凡是水腫而煩渴，大便祕結、小便紅的，屬陽水，宜用五皮散、疏鑿飲；不煩渴，大便稀溏，小便頻數的，屬陰水，宜用實脾飲、流氣飲。腰以上腫，宜發汗；腰以下腫，宜利小便）</small>。</p></div></div>
+</article>
+<article id="茯神">
+<h2>茯神 <span>木部 第 2 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#茯神">看卡片：茯神</a></p>
+<div class="seg gang new"><p class="o">補心</p><div class="tr"><p class="t">補心。</p></div></div>
+<div class="seg new"><p class="o">主治略同茯苓，但茯苓入脾，腎之用多，茯神入心之用多。開心益智，安魂養神。療風眩心虛，健忘多恚。</p><div class="tr"><p class="t">主治與茯苓大略相同，但茯苓入脾、腎的作用較多，茯神入心的作用較多。能開心竅、益智慧，安魂養神。治風眩、心虛，健忘、易怒。</p></div></div>
+<div class="seg new"><p class="o">即茯苓抱根生者<small>（昂按：以其抱心，故能補心也）</small>。去皮及中木用。</p><div class="tr"><p class="t">就是環抱松根而生的茯苓<small>（汪昂按：因為它抱著木心，所以能補心）</small>。去掉皮和中間的木質使用。</p></div></div>
+<div class="seg new"><p class="o">茯神心木，名黃松節。療諸筋攣縮，偏風喎斜，心掣健忘<small>（心木一兩，乳香一錢，石器炒研，名松節散。每服二錢，木瓜湯下，治一切筋攣疼痛。乳香能伸筋，木瓜能舒筋也）</small>。</p><div class="tr"><p class="t">茯神中心的木質，名為黃松節。治各種筋脈攣縮，半身不遂、口眼喎斜，心中掣動、健忘<small>（心木一兩，乳香一錢，在石器中炒過研末，名為松節散。每次服二錢，用木瓜湯送服，治一切筋攣疼痛。乳香能伸筋，木瓜能舒筋）</small>。</p></div></div>
+</article>
+<article id="琥珀">
+<h2>琥珀 <span>木部 第 3 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#琥珀">看卡片：琥珀</a></p>
+<div class="seg gang new"><p class="o">通，行水，散瘀，安神</p><div class="tr"><p class="t">通利，行水，散瘀，安神。</p></div></div>
+<div class="seg new"><p class="o">甘平。以脂入土而成實，故能通塞以寧心。安魂魄，療癲邪<small>（從鎮墜藥，則安心神）</small>。色赤入手少陰、足厥陰<small>（心、肝）</small>血分，故能消瘀血，破癥瘕，生肌肉，合金瘡<small>（從辛溫藥、則破血生肌）</small>。</p><div class="tr"><p class="t">味甘，性平。因為是松脂入土而凝成堅實之物，所以能疏通阻塞而安寧心神。能安魂魄，治癲狂邪祟<small>（配合鎮墜的藥，就能安心神）</small>。色紅，入手少陰、足厥陰經<small>（心、肝）</small>血分，所以能消瘀血，破癥瘕，生肌肉，癒合金屬創傷<small>（配合辛溫的藥，則能破血生肌）</small>。</p></div></div>
+<div class="seg"><p class="o">其味甘淡上行，能使肺氣下降而通膀胱<small>（經曰：飲食入胃，遊溢精氣。上輸於脾，脾氣散精，上歸於肺，通調水道，下輸膀胱。凡滲藥皆上行而後下降）</small>，故能治五淋，利小便，燥脾土<small>（從淡滲藥，則利竅行水。然石藥終燥，若血少而小便不利者，僅致燥急之苦）</small>，又能明目磨翳。</p><div class="tr"><p class="t">它味甘淡而上行，能使肺氣下降而通達膀胱<small>（《內經》說：飲食入胃，精氣遊溢，向上輸送到脾，脾氣散布精氣，向上歸於肺，通調水道，向下輸送到膀胱。凡是滲利的藥，都是先上行而後下降）</small>，所以能治五淋，利小便，使脾土乾燥<small>（配合淡滲的藥，就能利竅行水。但石類藥終究偏燥，如果是血少而小便不利的，反而會招致燥急之苦）</small>，又能明目，磨去翳膜。</p></div></div>
+<div class="seg new"><p class="o">松脂入土，年日久結成，或云楓脂結成。以摩熱拾芥者真<small>（市人多煮雞子及青魚枕偽之。摩呵亦能拾芥，宜辨）</small>。用柏子仁末，入瓦鍋同煮半日，搗末用。</p><div class="tr"><p class="t">松脂入土，年久凝結而成，也有人說是楓脂結成。以摩擦發熱後能吸起細小草屑的為真品<small>（市上的人多用煮過的雞蛋和青魚枕骨偽造。摩擦、呵氣後也能吸起草屑，應當辨別）</small>。與柏子仁末一起放入瓦鍋同煮半天，搗成末使用。</p></div></div>
+</article>
+<article id="松節">
+<h2>松節 <span>木部 第 4 條</span></h2>
+<div class="seg gang new"><p class="o">燥濕，去風</p><div class="tr"><p class="t">燥濕，去風。</p></div></div>
+<div class="seg new"><p class="o">松之骨也，堅勁不凋，故取其苦溫之性，以治骨節間之風濕<small>（丹溪曰：能燥血中之濕）</small>。</p><div class="tr"><p class="t">松節是松樹的骨，堅硬強勁而不凋零，所以取它苦溫之性，來治骨節之間的風濕<small>（朱丹溪說：能燥血中的濕）</small>。</p></div></div>
+<div class="seg new"><p class="o">杵碎浸酒良<small>（史國公藥酒中用之）</small>。</p><div class="tr"><p class="t">搗碎浸酒，效果好<small>（史國公藥酒中用它）</small>。</p></div></div>
+<div class="seg new"><p class="o">松脂　苦甘性燥。祛風去濕，化毒殺蟲，生肌止痛。養生家煉之服食，今熬膏多用之<small>（齲齒有孔，松脂紝塞，蟲即從脂出）</small>。</p><div class="tr"><p class="t">松脂　味苦甘，性燥。能祛風去濕，化毒殺蟲，生肌止痛。養生家提煉後服食，現在熬膏藥多用它<small>（蛀牙有孔的，用松脂捻條塞入，蟲就會隨松脂出來）</small>。</p></div></div>
+<div class="seg new"><p class="o">松毛　釀酒<small>（煮汁代水）</small>，亦治風痹腳氣。</p><div class="tr"><p class="t">松毛　用來釀酒<small>（以煮出的汁代替水）</small>，也治風痹、腳氣。</p></div></div>
+</article>
+<article id="柏子仁">
+<h2>柏子仁 <span>木部 第 5 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#柏子仁">看卡片：柏子仁</a></p>
+<div class="seg gang new"><p class="o">補心脾，潤肝腎</p><div class="tr"><p class="t">補心脾，潤肝腎。</p></div></div>
+<div class="seg new"><p class="o">辛甘而潤。其氣清香，能透心腎而悅脾<small>（昂按：凡補脾藥多燥，此潤藥而香能舒脾，燥脾藥中兼用最良）</small>。養心氣，潤腎燥，助脾滋肝<small>（王好古曰：肝經氣分藥）</small>，</p><div class="tr"><p class="t">味辛甘而質潤。它的氣味清香，能透達心腎而使脾舒暢<small>（汪昂按：凡是補脾的藥多偏燥，這是潤藥而香氣能舒脾，在燥脾的藥中兼用它最好）</small>。能養心氣，潤腎燥，助脾滋肝<small>（王好古說：是肝經氣分的藥）</small>，</p></div></div>
+<div class="seg"><p class="o">益智寧神<small>（養心）</small>，聰耳明目<small>（甘益血，香通竅）</small>，益血止汗<small>（心生血，汗為心液）</small>，除風濕。愈驚癇，澤皮膚，闢鬼魅。</p><div class="tr"><p class="t">增益智慧、安寧心神<small>（養心）</small>，使耳聰目明<small>（甘味能益血，香氣能通竅）</small>，益血止汗<small>（心生血，汗為心之液）</small>，除風濕。治癒驚癇，潤澤皮膚，辟除鬼魅。</p></div></div>
+<div class="seg new"><p class="o">炒研去油，油透者勿用。畏菊花。</p><div class="tr"><p class="t">炒過、研碎、去油，油已滲透變質的不要用。畏菊花。</p></div></div>
+</article>
+<article id="側柏葉">
+<h2>側柏葉 <span>木部 第 6 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#側柏葉">看卡片：側柏葉</a></p>
+<div class="seg gang new"><p class="o">補陰，涼血</p><div class="tr"><p class="t">補陰，涼血。</p></div></div>
+<div class="seg new"><p class="o">苦澀微寒<small>（《本草》微溫）</small>。養陰滋肺而燥土最清血分，為補陰要藥。</p><div class="tr"><p class="t">味苦澀，性微寒<small>（《本草》說是微溫）</small>。能養陰滋肺、燥脾土，最能清血分，是補陰的要藥。</p></div></div>
+<div class="seg new"><p class="o">止吐衄崩淋，腸風尿<small>（血）</small>痢<small>（血）</small>，一切血證，去冷風濕痹，歷節風痛<small>（肢節大痛，晝靜夜劇，名白虎歷節風。亦風寒濕所致）</small>。塗湯火傷<small>（搗爛水調塗）</small>，生肌殺蟲，炙罨凍瘡，汁烏髭發。</p><div class="tr"><p class="t">能止吐血、鼻出血、崩漏、淋證，腸風、尿<small>（血）</small>、痢<small>（血）</small>，一切出血的病證，去除寒冷風濕的痹痛，歷節風痛<small>（肢節劇痛，白天安靜、夜晚加劇，名為白虎歷節風。也是風寒濕所引起）</small>。塗治燙傷、火傷<small>（搗爛用水調塗）</small>，能生肌、殺蟲，烤熱後熨敷凍瘡，汁能使鬚髮變黑。</p></div></div>
+<div class="seg new"><p class="o">取側者<small>（丹溪曰：多得月令之氣，隨月建方取）</small>，或炒或生用。桂、牡蠣為使。惡菊花。宜酒<small>（萬木皆向陽，柏獨四指，受金之正氣，堅勁不凋，多壽之木，故元旦飲椒柏酒以辟邪）</small>。</p><div class="tr"><p class="t">取側生的葉<small>（朱丹溪說：它多得時令之氣，要隨著每月月建的方位採取）</small>，或炒用或生用。以桂、牡蠣為使藥。惡菊花。宜用酒<small>（各種樹木都向陽，唯獨柏樹指向西方，稟受金的正氣，堅勁而不凋零，是長壽的樹木，所以元旦飲椒柏酒來辟邪）</small>。</p><p class="ed">〔註〕原文「柏獨四指」，「四」疑為「西」之誤，譯文依「西」。</p></div></div>
+</article>
+<article id="肉桂">
+<h2>肉桂 <span>木部 第 7 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#肉桂">看卡片：肉桂</a></p>
+<div class="seg gang new"><p class="o">大燥，補腎命火</p><div class="tr"><p class="t">大燥，補腎中命門之火。</p></div></div>
+<div class="seg new"><p class="o">辛甘大熱，氣厚純陽。入肝、腎血分<small>（平肝、補腎）</small>，補命門相火之不足<small>（兩腎中間，先天祖氣，乃真火也。人非此火，不能有生，無此真陽之火，則無以蒸糟粕而化精微，脾胃衰敗，氣盡而亡矣）</small>，益陽消陰。</p><div class="tr"><p class="t">味辛甘，大熱，氣厚純陽。入肝、腎血分<small>（平肝、補腎）</small>，能補命門相火的不足<small>（兩腎中間，是先天的祖氣，就是真火。人沒有這個火，就不能生存；沒有這個真陽之火，就無法蒸化糟粕、化生精微，脾胃衰敗，氣盡而死亡）</small>，增益陽氣、消除陰寒。</p></div></div>
+<div class="seg"><p class="o">治痼冷沉寒，能發汗疏通血脈，宣導百藥<small>（辛則善散，熱則通行）</small>。去營衛風寒，表虛自汗<small>（陽虛）</small>，腹中冷痛，咳逆結氣<small>（咳逆亦由氣不歸元，桂能引火，歸宿丹田）</small>。</p><div class="tr"><p class="t">治沉久頑固的寒冷病證，能發汗，疏通血脈，引導各種藥物通達<small>（辛味善於發散，熱性則能通行）</small>。祛除營衛的風寒，治表虛自汗<small>（陽虛）</small>，腹中冷痛，咳逆、結氣<small>（咳逆也是由於氣不歸於本元，桂能引火歸宿到丹田）</small>。</p></div></div>
+<div class="seg new"><p class="o">木得桂而枯<small>（削桂釘木根，其木即死）</small>，又能抑肝風而扶脾土<small>（肝木盛則剋土，辛散肝風，甘益脾土）</small>，從治目赤腫痛<small>（以熱攻熱，名曰從治）</small>，</p><div class="tr"><p class="t">樹木遇到桂就枯萎<small>（削桂木釘入樹根，那棵樹就會死）</small>，又能抑制肝風而扶助脾土<small>（肝木旺盛就剋土，辛味能散肝風，甘味能益脾土）</small>，用從治的方法治目赤腫痛<small>（用熱藥攻治熱證，稱為從治）</small>，</p></div></div>
+<div class="seg"><p class="o">及脾虛惡食<small>（命火不足）</small>，濕盛泄瀉<small>（土為木克，不能防水。古行水方中，亦多用桂，如五苓散、滋腎丸之類）</small>，補勞明目，通經墮胎<small>（辛熱能動血故也）</small>。</p><div class="tr"><p class="t">以及脾虛厭食<small>（因命門火不足）</small>，濕盛泄瀉<small>（土被木剋，不能防水。古時行水的方中，也多用桂，如五苓散、滋腎丸之類）</small>，能補虛勞、明目，通經、墮胎<small>（因為辛熱能動血）</small>。</p></div></div>
+<div class="seg new"><p class="o">出嶺南桂州者良<small>（州因桂名）</small>。色紫肉厚，味辛甘者，為肉桂<small>（入肝、腎、命門）</small>。去粗皮用<small>（其毒在皮）</small>，去裡外皮，當中心者，為桂心<small>（入心）</small>，枝上嫩皮，為桂枝<small>（入肺、膀胱及手足）</small>。</p><div class="tr"><p class="t">產於嶺南桂州的品質好<small>（州名因桂而來）</small>。色紫、肉厚，味辛甘的，是肉桂<small>（入肝、腎、命門）</small>。去掉粗皮使用<small>（毒在皮）</small>，去掉裡外的皮、取正中心的，是桂心<small>（入心）</small>，枝上的嫩皮，是桂枝<small>（入肺、膀胱及手足）</small>。</p></div></div>
+<div class="seg"><p class="o">得人參、甘草、麥冬良。忌生蔥、石脂<small>（本草有菌桂、筒桂、牡桂、版桂之殊。今用者亦罕分別，惟以肉厚氣香者良）</small>。</p><div class="tr"><p class="t">得人參、甘草、麥冬則效果好。忌生蔥、赤石脂<small>（本草有菌桂、筒桂、牡桂、版桂的不同。現在使用的人也很少分別，只以肉厚、氣香的為好）</small>。</p><p class="ed">〔註〕原文「石脂」，譯文依習用說法作「赤石脂」。</p></div></div>
+<p class="care"><b>用藥安全</b>本品大熱動血，原文載能墮胎，孕婦忌用。</p>
+</article>
+<article id="桂心">
+<h2>桂心 <span>木部 第 8 條</span></h2>
+<div class="seg gang new"><p class="o">燥，補陽，活血</p><div class="tr"><p class="t">燥，補陽，活血。</p></div></div>
+<div class="seg new"><p class="o">苦入心，辛走血。能引血、化汗、化膿，內托癰、疽、痘瘡<small>（同丁香，治痘瘡灰塌）</small>，益精明目，消瘀生肌，補勞傷，暖腰膝，續筋骨。</p><div class="tr"><p class="t">苦味入心，辛味走血分。能引血、化汗、化膿，從內托出癰、疽、痘瘡<small>（與丁香同用，治痘瘡色灰、塌陷）</small>，增益精氣、明目，消瘀生肌，補勞傷，溫暖腰膝，接續筋骨。</p></div></div>
+<div class="seg new"><p class="o">治風痹癥瘕，噎膈腹滿，腹內冷痛，九種心痛<small>（一蟲、二疰、三風、四悸、五食、六飲、七冷、八熱、九去來痛，皆邪乘於手少陰之絡，邪正相激，故令心痛）</small>。</p><div class="tr"><p class="t">治風痹、癥瘕，噎膈、腹滿，腹內冷痛，九種心痛<small>（一是蟲、二是疰、三是風、四是悸、五是食、六是飲、七是冷、八是熱、九是去來痛，都是邪氣侵襲手少陰經的絡脈，邪正互相激盪，所以使人心痛）</small>。</p></div></div>
+<p class="care"><b>用藥安全</b>本品辛熱動血，孕婦忌用。</p>
+</article>
+<article id="桂枝">
+<h2>桂枝 <span>木部 第 9 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#桂枝">看卡片：桂枝</a></p>
+<div class="seg gang new"><p class="o">輕，解肌，調營衛</p><div class="tr"><p class="t">輕清，解肌，調和營衛。</p></div></div>
+<div class="seg new"><p class="o">辛甘而溫，氣薄升浮。入太陰肺、太陽膀胱經。溫經通脈，發汗解肌<small>（能利肺氣。經曰：辛甘發散為陽）</small>。</p><div class="tr"><p class="t">味辛甘，性溫，氣薄而升浮。入手太陰肺經、足太陽膀胱經。能溫經通脈，發汗解肌<small>（能通利肺氣。《內經》說：辛甘發散屬陽）</small>。</p></div></div>
+<div class="seg new"><p class="o">治傷風頭痛<small>（無汗能發）</small>，中風自汗<small>（有汗能止。中，猶傷也，古文通用，自汗屬陽虛。</small></p><div class="tr"><p class="t">治傷風頭痛<small>（無汗時能發汗）</small>，中風自汗<small>（有汗時能止汗。「中」就是「傷」，古文通用，自汗屬陽虛。</small></p><p class="ed">〔註〕這裡的「中風」指外感風邪而發熱、汗出、怕風的病證，不是現代所說的腦中風。</p></div></div>
+<div class="seg new"><p class="o"><small>桂枝為君，芍藥，甘草為佐。加薑、棗名桂枝湯，能和營實表）</small>，調和營衛，使邪從汗出，而汗自止。</p><div class="tr"><p class="t"><small>桂枝為君藥，芍藥、甘草為佐藥。加生薑、大棗，名為桂枝湯，能調和營分、充實肌表）</small>，能調和營衛，使邪氣隨汗而出，汗也就自然停止。</p></div></div>
+<div class="seg"><p class="o">亦治手足痛風、脅風<small>（痛風有風痰、風濕、濕痰、瘀血、氣虛、血虛之異。桂枝用作引經。脅風屬肝，桂能平肝。東垣曰：桂枝橫行手臂，以其為枝也。又曰：氣薄則發泄，桂枝上行而解表。氣厚則發熱，肉桂下行而補腎。</small></p><div class="tr"><p class="t">也治手足痛風、脅風<small>（痛風有風痰、風濕、濕痰、瘀血、氣虛、血虛的不同。桂枝用來作引經藥。脅風屬肝，桂能平肝。李東垣說：桂枝橫行於手臂，因為它是樹枝。又說：氣薄的就發泄，所以桂枝上行而解表；氣厚的就發熱，所以肉桂下行而補腎。</small></p><p class="ed">〔註〕這裡的「痛風」泛指肢體遊走性的關節疼痛，不專指現代尿酸過高的痛風。</p></div></div>
+<div class="seg allnote"><p class="o"><small>王好古曰：或問桂枝止煩出汗，仲景治傷寒發汗，數處皆用桂枝湯。又曰無汗不得用桂枝，汗多者桂枝甘草湯，此又能閉汗也，二義相通否乎？</small></p><div class="tr"><p class="t"><small>王好古說：有人問，桂枝能止煩、出汗，張仲景治傷寒發汗，有幾處都用桂枝湯；又說無汗不可以用桂枝，汗多的用桂枝甘草湯，這又是能閉汗了，這兩種意思相通嗎？</small></p><p class="ed">〔註〕「傷寒」是古代外感熱病的總稱，不是現代由傷寒桿菌引起的傷寒。</p></div></div>
+<div class="seg allnote"><p class="o"><small>曰：仲景云太陽病發熱汗出者，此為營弱衛強。陰虛，陽必湊之，故以桂枝發其汗，此乃調其營氣，則衛氣自和，風邪無所容，遂自汗而解，非若麻黃能開腠理，發出其汗也。</small></p><div class="tr"><p class="t"><small>回答說：張仲景說太陽病發熱汗出的，這是營弱衛強。陰虛，陽就必定來侵併，所以用桂枝發汗，這是調和他的營氣，衛氣就自然和順，風邪沒有容身之處，於是自然出汗而解，並非像麻黃能打開腠理，把汗發出來。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>汗多用桂枝者，以之調和營衛，則邪從汗出，而汗自止，非桂枝能閉汗孔也，亦惟有汗者宜之。若傷寒無汗，則當以發汗為主，而不獨調其營衛矣！故曰無汗不得服桂枝，有汗不得服麻黃也。《傷寒例》曰：桂枝下咽，陽盛則斃；承氣入胃，陰盛則亡）</small>。</p><div class="tr"><p class="t"><small>汗多而用桂枝，是用它來調和營衛，邪氣隨汗而出，汗就自然停止，並不是桂枝能關閉汗孔，也只有有汗的人才適合用。如果是傷寒無汗，就應當以發汗為主，而不只是調和營衛了！所以說無汗不可以服桂枝，有汗不可以服麻黃。《傷寒例》說：桂枝一嚥下，陽盛的人就會斃命；承氣湯入胃，陰盛的人就會死亡）</small>。</p></div></div>
+</article>
+<article id="枸杞子">
+<h2>枸杞子 <span>木部 第 10 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#枸杞子">看卡片：枸杞子</a></p>
+<div class="seg gang new"><p class="o">平補而潤</p><div class="tr"><p class="t">平和地補益而滋潤。</p></div></div>
+<div class="seg new"><p class="o">甘平<small>（《本草》苦寒）</small>。潤肺清肝，滋腎益氣，生精助陽，補虛勞，強筋骨<small>（肝主筋，腎主骨）</small>，去風明目<small>（目為肝竅，瞳子屬腎）</small>，利大小腸。</p><div class="tr"><p class="t">味甘，性平<small>（《本草》說是苦寒）</small>。能潤肺清肝，滋腎益氣，生精助陽，補虛勞，強筋骨<small>（肝主筋，腎主骨）</small>，去風、明目<small>（眼睛是肝之竅，瞳孔屬腎）</small>，通利大小腸。</p></div></div>
+<div class="seg"><p class="o">治嗌乾消渴<small>（昂按：古諺有云，出家千里，勿食枸杞。其色赤屬火，能補精壯陽。然氣味甘寒而性潤，仍是補水之藥，所以能滋腎、益肝、明目而治消渴也）</small>。</p><div class="tr"><p class="t">治咽乾、消渴<small>（汪昂按：古諺說「出家千里，勿食枸杞」。它顏色紅、屬火，能補精壯陽。但是氣味甘寒而性質滋潤，仍然是補水的藥，所以能滋腎、益肝、明目而治消渴）</small>。</p></div></div>
+<div class="seg new"><p class="o">南方樹高數尺，北方並是大樹。以甘州所產、紅潤少核者良。酒浸搗用。根名地骨皮<small>（見下）</small>。</p><div class="tr"><p class="t">南方的樹高幾尺，北方的都是大樹。以甘州所產、紅潤少核的品質好。用酒浸過、搗碎使用。根名為地骨皮<small>（見下條）</small>。</p></div></div>
+<div class="seg new"><p class="o">葉，名天精草，苦甘而涼。清上焦心、肺客熱，代茶止消渴<small>（時珍曰：皆三焦氣分之藥）</small>。</p><div class="tr"><p class="t">葉，名為天精草，味苦甘，性涼。能清上焦心、肺的客熱，代茶飲用能止消渴<small>（李時珍說：都是三焦氣分的藥）</small>。</p></div></div>
+</article>
+<article id="地骨皮">
+<h2>地骨皮 <span>木部 第 11 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#地骨皮">看卡片：地骨皮</a></p>
+<div class="seg gang new"><p class="o">瀉熱涼血，補正氣</p><div class="tr"><p class="t">瀉熱涼血，補正氣。</p></div></div>
+<div class="seg new"><p class="o">甘淡而寒。降肺中伏火，瀉肝、腎虛熱，能涼血而補正氣。</p><div class="tr"><p class="t">味甘淡，性寒。能降肺中的伏火，瀉肝、腎的虛熱，能涼血而補正氣。</p></div></div>
+<div class="seg new"><p class="o">內治五內邪熱<small>（熱淫於內，治以甘寒。地骨一斤，生地五斤，酒煮服，治帶下）</small>，吐血尿血<small>（搗鮮汁服）</small>，咳嗽消渴<small>（清肺）</small>。外治肌熱虛汗，上除頭風痛<small>（能除風者，肝、腎同治也。</small></p><div class="tr"><p class="t">內治五臟的邪熱<small>（熱邪侵淫於內，用甘寒的藥來治。地骨皮一斤，生地黃五斤，用酒煮後服，治帶下）</small>，吐血、尿血<small>（搗鮮汁服）</small>，咳嗽、消渴<small>（因能清肺）</small>。外治肌膚發熱、虛汗，上能除頭風痛<small>（能除風，是因為肝、腎同治。</small></p></div></div>
+<div class="seg new"><p class="o"><small>肝有熱，則自生風，與外感之風不同，熱退則風自息）</small>，中平胸脅痛<small>（清肝）</small>，下利大、小腸。</p><div class="tr"><p class="t"><small>肝有熱，就會自己生風，與外感的風不同，熱退則風自然平息）</small>，中能平胸脅痛<small>（清肝）</small>，下能通利大、小腸。</p></div></div>
+<div class="seg"><p class="o">療在表無定之風邪，傳屍，有汗之骨蒸<small>（李東垣曰：地為陰，骨為里，皮為表。地骨皮瀉腎火，牡丹皮瀉包絡火，總治熱在外，無汗而骨蒸。知母瀉腎火，治熱在內有汗而骨蒸。四物湯加二皮，治婦人骨蒸。</small></p><div class="tr"><p class="t">治在表游走不定的風邪，傳屍癆病，有汗的骨蒸<small>（李東垣說：地為陰，骨為裡，皮為表。地骨皮瀉腎火，牡丹皮瀉心包絡之火，都治熱在外、無汗的骨蒸。知母瀉腎火，治熱在內、有汗的骨蒸。四物湯加地骨皮、牡丹皮二皮，治婦人骨蒸。</small></p><p class="ed">〔註〕正文說地骨皮治「有汗之骨蒸」，所引李東垣說則為「無汗而骨蒸」，原書兩說並存。</p></div></div>
+<div class="seg allnote"><p class="o"><small>朱二允曰：能退內潮，人所知也；能退外潮，人實不知。病或風寒散而未盡，作潮往來，非柴、葛所能治，用地骨皮走表又走里之藥，消其浮游之邪，服之未有不愈者，特表明之。</small></p><div class="tr"><p class="t"><small>朱二允說：它能退體內的潮熱，這是人們知道的；能退外感的潮熱，人們實在不知道。病或因風寒發散而沒有完全清除，往來發作潮熱，不是柴胡、葛根所能治的，用地骨皮這種能走表又能走裡的藥，消除浮游的邪氣，服後沒有不痊癒的，所以特別說明。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>時珍曰：枸杞、地骨，甘寒平補，使精氣充足，則邪火自退。世人多用苦寒，以芩、連降上焦，知、柏降下焦，致傷元氣惜哉！予嘗青蒿佐地骨退熱，累有殊功）</small>。</p><div class="tr"><p class="t"><small>李時珍說：枸杞、地骨皮，味甘性寒而平補，使精氣充足，邪火就自然消退。世人多用苦寒藥，以黃芩、黃連降上焦的火，以知母、黃柏降下焦的火，以致損傷元氣，可惜啊！我曾用青蒿輔佐地骨皮退熱，屢次有特殊的功效）</small>。</p></div></div>
+<div class="seg new"><p class="o">甘草水浸一宿用<small>（腸滑者，忌枸杞子。中寒者，忌地骨皮。掘鮮者同鮮小薊煎濃汁，浸下疳甚效）</small>。</p><div class="tr"><p class="t">用甘草水浸一夜後使用<small>（腸滑的人忌枸杞子。中焦有寒的人忌地骨皮。挖取新鮮的，與鮮小薊一起煎成濃汁，浸洗下疳很有效）</small>。</p></div></div>
+</article>
+<article id="山茱萸">
+<h2>山茱萸 <span>木部 第 12 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#山茱萸">看卡片：山茱萸</a></p>
+<div class="seg gang new"><p class="o">補肝腎，澀精氣</p><div class="tr"><p class="t">補肝腎，收澀精氣。</p></div></div>
+<div class="seg new"><p class="o">辛溫酸澀。補腎溫肝<small>（入二經氣分）</small>。固精秘氣，強陰助陽，安五臟，通九竅<small>（《聖濟》云：如何澀劑以通九竅？《經疏》云：精氣充則九竅通利。</small></p><div class="tr"><p class="t">味辛酸而澀，性溫。能補腎溫肝<small>（入此二經的氣分）</small>。能固守精氣，強陰助陽，安和五臟，通利九竅<small>（《聖濟》說：為什麼澀的藥劑能通九竅？《本草經疏》說：精氣充足則九竅通利。</small></p></div></div>
+<div class="seg"><p class="o"><small>昂按：山茱萸通九竅，古今疑之，得《經疏》一言，而意旨豁然。始嘆前人識見深遠，不易測識，多有如此類者，即《經疏》一語而擴充之，實可發醫人之慧悟也）</small>，暖腰膝，縮小便。</p><div class="tr"><p class="t"><small>汪昂按：山茱萸能通九竅，古今都有懷疑，得到《本草經疏》這一句話，意旨就豁然明白了。這才感嘆前人見識深遠，不容易測度，有很多像這樣的例子；就以《本草經疏》這一句話擴充開來，實在可以啟發醫者的聰慧領悟）</small>，溫暖腰膝，減少小便。</p></div></div>
+<div class="seg new"><p class="o">治風寒濕痹<small>（溫肝故能逐風）</small>，鼻塞目黃<small>（肝虛邪客，則目黃）</small>，耳鳴耳聾<small>（腎虛則耳鳴耳聾，皆固精通竅之功。王好古曰：滑則氣脫，澀劑所以收之，仲景八味丸用之為君，其性味可知矣。</small></p><div class="tr"><p class="t">治風寒濕痹<small>（能溫肝，所以能驅逐風邪）</small>，鼻塞、眼睛發黃<small>（肝虛而邪氣侵入，眼睛就發黃）</small>，耳鳴、耳聾<small>（腎虛就耳鳴耳聾，這都是固精通竅的功效。王好古說：滑則氣脫，澀劑就是用來收斂它的，張仲景的八味丸用它作君藥，它的性味就可想而知了。</small></p><p class="ed">〔註〕王好古稱八味丸以山茱萸為君；一般以地黃為君，說法不同。</p></div></div>
+<div class="seg"><p class="o"><small>昂按：《別錄》、甄權皆云能發汗，恐屬誤文。酸劑斂澀，何以反發？仲景亦安取發汗之藥為君乎？李士材曰：酸屬東方，而功多在北方者，乙癸同源也。肝為乙木，腎為癸水）</small>，去核<small>（核能滑精）</small>用。惡桔梗、防風、防己。</p><div class="tr"><p class="t"><small>汪昂按：《名醫別錄》、甄權都說它能發汗，恐怕是錯誤的文字。酸味藥劑收斂固澀，怎麼反而能發汗？張仲景又怎麼會取發汗的藥作君藥呢？李士材說：酸味屬東方，而功效多在北方，是因為乙癸同源。肝為乙木，腎為癸水）</small>，去核<small>（核能使人滑精）</small>使用。惡桔梗、防風、防己。</p></div></div>
+</article>
+<article id="酸棗仁">
+<h2>酸棗仁 <span>木部 第 13 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#酸棗仁">看卡片：酸棗仁</a></p>
+<div class="seg gang new"><p class="o">補而潤，斂汗，寧心</p><div class="tr"><p class="t">補益而滋潤，斂汗，寧心。</p></div></div>
+<div class="seg new"><p class="o">甘酸而潤<small>（凡仁皆潤）</small>。專補肝膽。炒熟酸溫而香，亦能醒脾<small>（故歸脾湯用之）</small>。助陰氣，堅筋骨，除煩止渴<small>（斂陰生津）</small>，</p><div class="tr"><p class="t">味甘酸而質潤<small>（凡是果仁都質潤）</small>。專補肝膽。炒熟後味酸性溫而氣香，也能醒脾<small>（所以歸脾湯用它）</small>。能助陰氣，堅筋骨，除煩止渴<small>（能斂陰生津）</small>，</p></div></div>
+<div class="seg"><p class="o">斂汗<small>（《經疏》曰：凡服固表藥，而汗不止者，用棗仁炒研，同生地、白芍、五味，麥冬、竹葉、龍眼肉煎服多效。汗為心液故也）</small>寧心<small>（心君易動，皆由膽怯所致。經曰：凡十一官皆取決於膽也）</small>。</p><div class="tr"><p class="t">斂汗<small>（《本草經疏》說：凡是服了固表藥而汗仍不止的，用酸棗仁炒過研碎，與生地黃、白芍、五味子、麥冬、竹葉、龍眼肉一起煎服，多有效。因為汗是心之液）</small>，寧心<small>（心為君主而容易動搖，都由膽怯所致。《內經》說：十一個臟腑都取決於膽）</small>。</p></div></div>
+<div class="seg new"><p class="o">療膽虛不眠<small>（溫膽湯中或用之。肝虛則膽也虛，肝不藏魂，故不寐。血不歸脾，臥亦不安。《金匱》治虛勞煩不眠，用酸棗仁湯。棗仁二升，甘草一兩炙，知母、茯苓、芎藭各二兩，深師加生薑二兩，此補肝之劑。</small></p><div class="tr"><p class="t">治膽虛失眠<small>（溫膽湯中有時用它。肝虛則膽也虛，肝不能藏魂，所以睡不著。血不歸於脾，睡臥也不安穩。《金匱要略》治虛勞心煩失眠，用酸棗仁湯。酸棗仁二升，炙甘草一兩，知母、茯苓、川芎各二兩，深師加生薑二兩，這是補肝的方劑。</small></p></div></div>
+<div class="seg"><p class="o"><small>經曰：臥則血歸於肝。蘇頌曰：一方加桂一兩，二方棗仁並生用，治不得眠，豈得以煮過便為熟乎？）</small>，酸痹久瀉<small>（酸收澀，香舒脾）</small>。</p><div class="tr"><p class="t"><small>《內經》說：躺臥時血歸於肝。蘇頌說：有一個方子加桂一兩，兩個方子的酸棗仁都是生用，治失眠，難道能把煮過就當作熟的嗎？）</small>，酸痹、久瀉<small>（酸味能收澀，香氣能舒脾）</small>。</p></div></div>
+<div class="seg new"><p class="o">生用酸平，療膽熱好眠<small>（時珍曰：今人專以為心家藥，殊昧此理。昂按：膽熱必有心煩口苦之證，何以反能好眠乎？溫膽湯治不眠，用二陳加竹茹、枳實，二味皆涼藥，乃以涼肺、胃之熱，非以溫膽經之寒也。</small></p><div class="tr"><p class="t">生用味酸，性平，治膽熱嗜睡<small>（李時珍說：現在的人專把它當作心經的藥，實在不明白這個道理。汪昂按：膽熱必定有心煩口苦的證候，怎麼反而能嗜睡呢？溫膽湯治失眠，用二陳湯加竹茹、枳實，這兩味都是涼藥，是用來清涼肺、胃之熱，不是用來溫暖膽經之寒。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>其以溫膽名湯者，以膽欲不寒不燥，當溫為候耳。膽熱好眠四字，不能無疑也）</small>。</p><div class="tr"><p class="t"><small>它以「溫膽」為湯名，是因為膽要不寒不燥，應當以溫和為標準。「膽熱好眠」這四個字，不能沒有疑問）</small>。</p></div></div>
+<div class="seg new"><p class="o">炒，研用。惡防己。</p><div class="tr"><p class="t">炒過，研碎使用。惡防己。</p></div></div>
+</article>
+<article id="杜仲">
+<h2>杜仲 <span>木部 第 14 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#杜仲">看卡片：杜仲</a></p>
+<div class="seg gang new"><p class="o">補腰膝</p><div class="tr"><p class="t">補腰膝。</p></div></div>
+<div class="seg new"><p class="o">甘溫能補，微辛能潤。色紫入肝經氣分。潤肝燥，補肝虛。子能令母實，故兼補腎。肝充則筋健，腎充則骨強，能使筋骨相著<small>（皮中有絲，有筋骨相著之象）</small>。</p><div class="tr"><p class="t">甘溫能補，微辛能潤。色紫，入肝經氣分。能潤肝燥，補肝虛。子能使母充實，所以兼能補腎。肝氣充足則筋強健，腎氣充足則骨強壯，能使筋骨互相附著<small>（皮中有絲，有筋骨互相附著的形象）</small>。</p></div></div>
+<div class="seg new"><p class="o">治腰膝痠痛<small>（經曰：腰者腎之府，轉移不能，腎將憊矣；膝者筋之府，屈伸不能，筋將憊矣。一少年新娶，得腳軟病，且痛甚，作腳氣治，不效。孫林曰：此腎虛也。用杜仲一兩，半酒半水煎服，六日全愈。</small></p><div class="tr"><p class="t">治腰膝痠痛<small>（《內經》說：腰是腎之府，轉動不靈，腎就要衰憊了；膝是筋之府，屈伸不利，筋就要衰憊了。一位少年新婚後，得了腳軟的病，而且痛得厲害，當作腳氣治療，沒有效。孫林說：這是腎虛。用杜仲一兩，半酒半水煎服，六天就完全好了。</small></p></div></div>
+<div class="seg"><p class="o"><small>按：腰痛不已者，屬腎虛；痛有定處，屬死血；往來走痛，屬痰；腰冷身重、遇寒即發，屬寒濕；或痛或止，屬濕熱，而其原多本於腎虛，以腰者腎之府也）</small>，陰下濕癢，小便餘瀝，</p><div class="tr"><p class="t"><small>按：腰痛不停的，屬腎虛；疼痛有固定位置的，屬死血；往來走竄疼痛的，屬痰；腰部寒冷、身體沉重，遇寒就發作的，屬寒濕；時痛時止的，屬濕熱，而根源多本於腎虛，因為腰是腎之府）</small>，陰部潮濕發癢，小便後餘滴不盡，</p></div></div>
+<div class="seg"><p class="o">胎漏<small>（懷孕瀝血）</small>胎墜<small>（慣墜胎者，受孕一、兩月，用杜仲八兩，糯米煎湯浸透，炒斷絲，續斷二兩，酒浸，山藥六兩，為糊丸，或棗肉為丸，米飲下。二藥大補腎氣，托住胎元，則胎不墜）</small>。</p><div class="tr"><p class="t">胎漏<small>（懷孕時滴血）</small>、墮胎<small>（慣性流產的人，受孕一、兩個月時，用杜仲八兩，以糯米煎湯浸透，炒到絲斷，續斷二兩，用酒浸過，山藥六兩，調成糊做丸，或用棗肉做丸，用米湯送服。這兩味藥大補腎氣，托住胎元，胎就不會墮下）</small>。</p></div></div>
+<div class="seg new"><p class="o">出漢中。厚潤者良。去粗皮銼，或酥炙、酒炙、蜜炙，鹽酒炒、薑汁炒，斷絲用。惡黑參。</p><div class="tr"><p class="t">產於漢中。厚而潤的品質好。去掉粗皮、銼碎，或用酥炙、酒炙、蜜炙，或用鹽酒炒、薑汁炒，炒到絲斷後使用。惡玄參。</p><p class="ed">〔註〕原文「黑參」即玄參。</p></div></div>
+</article>
+<article id="女貞子">
+<h2>女貞子 <span>木部 第 15 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#女貞子">看卡片：女貞子</a></p>
+<div class="seg gang new"><p class="o">平補肝腎</p><div class="tr"><p class="t">平和地補益肝腎。</p></div></div>
+<div class="seg new"><p class="o">甘苦而平。少陰之精，隆冬不雕。益肝腎，安五臟，強腰膝，明耳目，烏髭發，補風虛，除百病<small>（女貞酒蒸，曬乾，二十兩，桑椹干十兩，旱蓮草十兩，蜜丸，治虛損百病。如四月即搗桑椹汁，七月即搗旱蓮汁，和藥，不必用蜜。</small></p><div class="tr"><p class="t">味甘苦，性平。它稟受少陰的精氣，隆冬也不凋謝。能補益肝腎，安和五臟，強健腰膝，使耳聰目明，鬚髮變黑，補風虛，除百病<small>（女貞子用酒蒸過、曬乾，二十兩，桑椹乾十兩，旱蓮草十兩，用蜜做丸，治虛損百病。如果四月就搗桑椹取汁，七月就搗旱蓮草取汁，用來和藥，就不必用蜜。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>時珍曰：女貞子上品妙藥，古方罕用何哉）</small>。</p><div class="tr"><p class="t"><small>李時珍說：女貞子是上品的妙藥，古方卻很少用，為什麼呢）</small>。</p></div></div>
+<div class="seg new"><p class="o">女貞、冬青，《本草》作二種，實一物也。冬至採佳。酒蒸用<small>（近人放蠟蟲於此樹）</small>。</p><div class="tr"><p class="t">女貞、冬青，《本草》當作兩種，其實是一種東西。冬至採收最好。用酒蒸過使用<small>（近來人們把蠟蟲放養在這種樹上）</small>。</p></div></div>
+</article>
+<article id="楮實">
+<h2>楮實 <span>木部 第 16 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#楮實子">看卡片：楮實子</a></p>
+<div class="seg gang new"><p class="o">平，補，助陽</p><div class="tr"><p class="t">平和，補益，助陽。</p></div></div>
+<div class="seg new"><p class="o">甘寒。助陽氣，起陰痿，補虛勞，壯筋骨，明目充肌<small>（時珍曰：《別錄》、《大明》皆云楮實大補益，而《修真秘書》又云久服令人骨痿，《濟生秘覽》治骨哽用楮實煎湯，豈非軟骨之徵乎？《本草發明》甚言其功，而云今補藥中罕用，惜未之察耳）</small>。</p><div class="tr"><p class="t">味甘，性寒。能助陽氣，治陽痿，補虛勞，壯筋骨，明目，充實肌肉<small>（李時珍說：《名醫別錄》、《大明本草》都說楮實大能補益，而《修真祕書》又說久服使人骨痿，《濟生祕覽》治骨鯁用楮實煎湯，這難道不是它能軟化骨的證明嗎？《本草發明》極力稱說它的功效，又說現在的補藥中很少使用，可惜人們沒有細察）</small>。</p></div></div>
+<div class="seg new"><p class="o">取子浸去浮者，酒蒸用。</p><div class="tr"><p class="t">取種子浸水，去掉浮起的，用酒蒸過使用。</p></div></div>
+<div class="seg new"><p class="o">楮皮善行水。治水腫氣滿<small>（皮可為紙。楮汁和白芨飛面，調糊接紙，永不解脫）</small>。</p><div class="tr"><p class="t">楮皮善於行水。治水腫、氣滿<small>（皮可以造紙。楮樹汁調和白芨、細麵粉，做成糊來接紙，永遠不會脫開）</small>。</p></div></div>
+</article>
+<article id="桑白皮">
+<h2>桑白皮 <span>木部 第 17 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#桑白皮">看卡片：桑白皮</a></p>
+<div class="seg gang new"><p class="o">瀉肺，行水，十劑作燥，以其行水也</p><div class="tr"><p class="t">瀉肺，行水，《十劑》把它歸為燥劑，因為它能行水。</p></div></div>
+<div class="seg new"><p class="o">甘辛而寒。瀉肺火<small>（羅謙甫曰：是瀉肺中火邪，非瀉肺氣也。火與元氣不兩立，火去則氣得安矣，故《本經》又云益氣。東垣曰：甘，固元氣之不足而補虛。辛，瀉肺氣之有餘而止嗽。然性不純良，不宜多用。</small></p><div class="tr"><p class="t">味甘辛，性寒。能瀉肺火<small>（羅謙甫說：這是瀉肺中的火邪，不是瀉肺氣。火與元氣不能並存，火去除則氣得以安寧，所以《本經》又說它能益氣。李東垣說：甘味能鞏固元氣的不足而補虛，辛味能瀉肺氣的有餘而止咳。但它藥性並不純良，不宜多用。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>錢乙瀉白散，桑皮、地骨各一兩，甘草五錢，每服二錢，入粳米百粒煎。時珍曰：桑皮、地骨，皆能瀉火從小便出。甘草瀉火緩中，粳米清肺養血，乃瀉肺諸方之準繩也。</small></p><div class="tr"><p class="t"><small>錢乙的瀉白散，用桑白皮、地骨皮各一兩，甘草五錢，每次服二錢，加粳米一百粒同煎。李時珍說：桑白皮、地骨皮，都能瀉火，使火從小便排出。甘草瀉火而緩和中焦，粳米清肺養血，這是瀉肺各方的準則。</small></p></div></div>
+<div class="seg"><p class="o"><small>一婦，鼻久不聞香臭，後因他疾，繆仲醇為處方，每服桑皮至七八錢，服久而鼻塞忽通）</small>，利二便，散瘀血，下氣行水，止嗽清痰<small>（《發明》曰：肺中有水，則生痰而作嗽，除水氣，正所以瀉火邪，實則瀉其子也。火退氣寧，則補益在其中矣。</small></p><div class="tr"><p class="t"><small>一位婦人，鼻子長久聞不到香臭，後來因為其他的病，繆仲醇替她處方，每次服桑白皮達七、八錢，服久了，鼻塞忽然通了）</small>，通利大小便，散瘀血，下氣行水，止咳、清痰<small>（《本草發明》說：肺中有水，就生痰而咳嗽，除去水氣，正是用來瀉火邪的，這就是「實則瀉其子」。火退而氣安寧，補益就在其中了。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>《十劑》曰：燥可去濕，桑白皮、赤小豆之類是也）</small>。</p><div class="tr"><p class="t"><small>《十劑》說「燥可以去除濕，桑白皮、赤小豆之類就是」）</small>。</p></div></div>
+<div class="seg new"><p class="o">治肺熱喘滿，唾血熱渴，水腫臚脹。肺氣虛及風寒作嗽者慎用。為線可縫金瘡。</p><div class="tr"><p class="t">治肺熱喘滿，唾血、熱渴，水腫、腹部脹滿。肺氣虛以及因風寒而咳嗽的人慎用。做成線可以縫合金屬創傷。</p></div></div>
+<div class="seg new"><p class="o">刮去外皮，取白用<small>（如恐其瀉氣，用蜜炙之）</small>。續斷，桂心為使。忌鐵。</p><div class="tr"><p class="t">刮去外皮，取白的部分使用<small>（如果怕它瀉氣，用蜜炙過）</small>。以續斷、桂心為使藥。忌鐵器。</p></div></div>
+<div class="seg new"><p class="o">桑乃箕星之精。其木利關節，養津液，行水<small>（《錄驗》方：枝皮細剉，釀酒服良）</small>祛風<small>（桑枝一升，細銼，炒香，水三升，熬至二升，一日服盡，名桑枝煎，治風氣、腳氣、口渴）</small>。</p><div class="tr"><p class="t">桑是箕星的精華。桑木能通利關節，滋養津液，行水<small>（《錄驗方》：桑枝皮切細，釀酒服用，效果好）</small>，祛風<small>（桑枝一升，切細，炒香，水三升，熬到二升，一天服完，名為桑枝煎，治風氣、腳氣、口渴）</small>。</p></div></div>
+<div class="seg"><p class="o">其火拔引毒氣，祛風寒濕痹<small>（凡癰疽不起，瘀肉不腐，瘰癧、流注、臁頑、惡瘡不愈，用桑木片紮成小把，燃火，吹息，灸患處。內服補托藥良）</small>。煎補藥，熬諸膏，宜用桑柴，內亦宜桑枝攪。</p><div class="tr"><p class="t">桑木燃燒的火能拔引毒氣，祛除風寒濕痹<small>（凡是癰疽不能突起，瘀肉不腐化，瘰癧、流注、小腿頑瘡、惡瘡不癒合的，用桑木片紮成小把，點燃，吹熄火焰，灸患處。同時內服補托的藥，效果好）</small>。煎補藥、熬各種膏，宜用桑柴，鍋內也宜用桑枝攪拌。</p></div></div>
+<div class="seg new"><p class="o">桑椹甘涼。色黑入腎而補水。利五臟關節，安魂鎮神，聰耳明目。生津止渴<small>（煉膏，治服金石藥熱渴）</small>，利水消腫，解酒烏髭。曬乾為末，蜜丸良。</p><div class="tr"><p class="t">桑椹味甘，性涼。色黑，入腎而補水。能通利五臟和關節，安魂鎮神，使耳聰目明。能生津止渴<small>（煉成膏，治服食金石藥引起的熱渴）</small>，利水消腫，解酒，使鬚髮變黑。曬乾研末，用蜜做丸效果好。</p></div></div>
+<div class="seg"><p class="o">取極熟者，滬汁熬膏，入蜜煉稠，點湯和酒並妙。入燒酒經年愈佳<small>（每日湯點服，亦治瘰癧，名文武膏，以椹名文武實也）</small>。</p><div class="tr"><p class="t">取熟透的，濾出汁來熬膏，加蜜煉到濃稠，用開水沖服或調酒都很妙。加入燒酒中，經過多年更好<small>（每天用開水沖服，也治瘰癧，名為文武膏，因為桑椹又名文武實）</small>。</p><p class="ed">〔註〕原文「滬汁」，「滬」為「濾」之誤。</p></div></div>
+<div class="seg new"><p class="o">桑葉甘寒。手、足陽明<small>（大腸、胃）</small>之藥，涼血<small>（刀斧傷者，為末干貼之妙）</small>燥濕，去風明目<small>（採經霜者，煎湯洗眼，去風淚。洗手足，去風痹。桑葉、黑芝麻等分，蜜丸，名扶桑丸，除濕去風，烏須明目。以五月五日，六月六日，立冬日，採者佳。</small></p><div class="tr"><p class="t">桑葉味甘，性寒。是手、足陽明經<small>（大腸、胃）</small>的藥，能涼血<small>（刀斧所傷的，把桑葉研末乾敷，效果很妙）</small>、燥濕，去風明目<small>（採經過霜的，煎湯洗眼，能去迎風流淚。洗手足，能去風痹。桑葉、黑芝麻等分，用蜜做丸，名為扶桑丸，能除濕去風，使鬍鬚變黑、眼睛明亮。以五月五日、六月六日、立冬日採的最好。</small></p><p class="ed">〔註〕原文「烏須」，「須」為「鬚」之誤。</p></div></div>
+<div class="seg"><p class="o"><small>一老人年八十四，夜能細書，詢之云得一奇方，每年九月二十三日，桑葉洗目一次，永絕昏暗）</small>。末服止盜汗<small>（嚴州有僧，每就枕，汗出遍身，比旦，衣被皆透，二十年不能療。監寺教採帶露桑葉，焙乾為末，空心米飲下二錢，數日而愈）</small>，代茶止消渴。</p><div class="tr"><p class="t"><small>一位老人八十四歲，夜裡能寫細小的字，問他，說是得到一個奇方，每年九月二十三日，用桑葉洗眼一次，就永遠不再昏暗）</small>。研末服用能止盜汗<small>（嚴州有一位僧人，每次一睡下，就全身出汗，到天亮時，衣服被子都濕透，二十年治不好。監寺教他採帶露水的桑葉，焙乾研末，空腹用米湯送服二錢，幾天就好了）</small>，代茶飲用能止消渴。</p></div></div>
+</article>
+<article id="桑寄生">
+<h2>桑寄生 <span>木部 第 18 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#桑寄生">看卡片：桑寄生</a></p>
+<div class="seg gang new"><p class="o">補筋骨，散風濕</p><div class="tr"><p class="t">補筋骨，散風濕。</p></div></div>
+<div class="seg new"><p class="o">苦堅腎，助筋骨而固齒、長髮<small>（齒者骨之餘，發者血之餘）</small>。甘益血，止崩漏而下乳、安胎<small>（三症皆由血虛）</small>。外科散瘡瘍，追風濕。</p><div class="tr"><p class="t">苦味能堅腎，助筋骨而使牙齒堅固、頭髮增長<small>（牙齒是骨之餘，頭髮是血之餘）</small>。甘味能益血，止崩漏而下乳、安胎<small>（這三種病證都由血虛引起）</small>。外科用來散瘡瘍，也能驅風濕。</p></div></div>
+<div class="seg new"><p class="o">他樹多寄生，以桑上採者為真，雜樹恐反有害。莖、葉並用。忌火。</p><div class="tr"><p class="t">其他樹也多有寄生，以桑樹上採的為真品，雜樹上的恐怕反而有害。莖、葉一併使用。忌火。</p></div></div>
+</article>
+<article id="梔子">
+<h2>梔子 <span>木部 第 19 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#梔子">看卡片：梔子</a></p>
+<div class="seg gang new"><p class="o">瀉心、肺、三焦之火</p><div class="tr"><p class="t">瀉心、肺、三焦之火。</p></div></div>
+<div class="seg new"><p class="o">苦寒。輕飄象肺，色赤入心，瀉心、肺之邪熱，使之屈曲下行，從小便出<small>（海藏曰：或用為利小便藥，非利小便，乃肺清則化行，而膀胱津液之府，得此氣化而出也）</small>，而三焦之鬱火以解，</p><div class="tr"><p class="t">味苦，性寒。質地輕飄像肺，色紅入心，能瀉心、肺的邪熱，使它曲折下行，從小便排出<small>（王海藏說：有人把它當作利小便的藥，其實它不是利小便，而是肺清肅則氣化運行，膀胱是津液之府，得到這種氣化就能排出了）</small>，三焦的鬱火因此得以解除，</p></div></div>
+<div class="seg"><p class="o">熱厥<small>（厥有寒、熱二證）</small>心痛以平<small>（丹溪曰：治心痛，當分新久。若初起因寒、因食，宜當溫散。久則鬱而成熱，若用溫劑，不助痛添病乎？古方多用梔子為君，熱藥為之響導，則邪易伏。</small></p><div class="tr"><p class="t">熱厥<small>（厥有寒、熱兩種證候）</small>心痛因此得以平息<small>（朱丹溪說：治心痛，應當分新病與久病。如果初起是因寒、因食，自然應當溫散。久了就鬱結成熱，如果用溫性藥劑，不是助長疼痛、增添疾病嗎？古方多用梔子為君藥，以熱藥作嚮導，邪氣就容易降伏。</small></p></div></div>
+<div class="seg"><p class="o"><small>此病雖日久，不食不死，若痛止恣食，病必再作也）</small>，吐衄、血淋、血痢之病以息<small>（最清胃脘之血。炒黑末服，吹鼻治衄。《本草匯》曰：治實火之血，順氣為先，氣行則血自歸經；治虛火之血，養正為先，氣壯則自能攝血。</small></p><div class="tr"><p class="t"><small>這種病雖然日子長久，不進飲食也不會死；如果疼痛停止後就放縱飲食，病必定再發作）</small>，吐血、鼻出血、血淋、血痢等病因此得以止息<small>（它最能清胃脘的血。炒黑研末服用，或吹入鼻中，能治鼻出血。《本草匯》說：治實火的出血，以順氣為先，氣運行則血自然歸經；治虛火的出血，以扶養正氣為先，氣壯則自然能統攝血液。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>丹溪曰：治血不可單行、單止，亦不可純用寒藥。氣逆為火，順氣即是降火）</small>。</p><div class="tr"><p class="t"><small>朱丹溪說：治血證不可以單單行血、單單止血，也不可以純用寒藥。氣上逆就是火，順氣就是降火）</small>。</p></div></div>
+<div class="seg"><p class="o">治心煩懊憹不眠<small>（仲景用梔子豉湯。王好古曰：煩者氣也，燥者血也，故用梔子治肺煩，香豉治腎燥。亦用作吐藥，以邪在上焦，吐之邪散，經所謂其高者因而越之也。按：梔豉湯，吐虛煩客熱；瓜蒂散，吐痰食宿寒）</small>，</p><div class="tr"><p class="t">治心煩懊憹、失眠<small>（張仲景用梔子豉湯。王好古說：煩屬於氣，躁屬於血，所以用梔子治肺煩，用香豉治腎躁。也用它作湧吐藥，因為邪在上焦，吐出則邪氣散去，就是《內經》所說的「病在高處的，就趁勢使它上越」。按：梔豉湯，用來吐虛煩客熱；瓜蒂散，用來吐痰食和宿寒）</small>，</p><p class="ed">〔註〕原文「燥者血也」「腎燥」，「燥」疑為「躁」之誤，譯文依「躁」。</p></div></div>
+<div class="seg"><p class="o">五黃<small>（古方多用梔子、茵陳）</small>五淋，亡血津枯，口渴目赤，紫癜白癩，皰皶瘡瘍<small>（皮腠，肺所主故也）</small>。</p><div class="tr"><p class="t">五種黃疸<small>（古方多用梔子、茵陳）</small>、五淋，失血而津液枯竭，口渴、眼睛紅，紫癜、白癩，皰疹、面瘡、瘡瘍<small>（因為皮膚腠理由肺主管）</small>。</p></div></div>
+<div class="seg new"><p class="o">生用瀉火，炒黑止血，薑汁炒止煩嘔。內熱用仁，表熱用皮。</p><div class="tr"><p class="t">生用瀉火，炒黑止血，薑汁炒止煩嘔。內熱用仁，表熱用皮。</p></div></div>
+</article>
+<article id="豬苓">
+<h2>豬苓 <span>木部 第 20 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#豬苓">看卡片：豬苓</a></p>
+<div class="seg gang new"><p class="o">通，行水</p><div class="tr"><p class="t">通利，行水。</p></div></div>
+<div class="seg new"><p class="o">苦泄滯，淡利竅，甘助陽。入膀胱、腎經。升而能降，開腠發汗，利便行水，與茯苓同而不補。</p><div class="tr"><p class="t">苦味能泄積滯，淡味能利孔竅，甘味能助陽。入膀胱、腎經。能升又能降，能開腠理、發汗，利小便、行水，與茯苓相同，但沒有補益作用。</p></div></div>
+<div class="seg new"><p class="o">治傷寒、溫疫大熱，<small>（《經疏曰：大熱利小便，亦分消之意）</small>，懊憹消渴，腫脹淋濁，瀉痢痎瘧<small>（瘧多由暑，暑必兼濕。經曰：夏傷於暑，秋必痎瘧）</small>。</p><div class="tr"><p class="t">治傷寒、溫疫的大熱<small>（《本草經疏》說：大熱而用利小便的方法，也是分消的意思）</small>，懊憹、消渴，腫脹、小便淋濁，瀉痢、瘧疾<small>（瘧疾多由暑邪引起，暑必定兼濕。《內經》說：夏天被暑所傷，秋天必定生瘧疾）</small>。</p><p class="ed">〔註〕原文「《經疏曰」漏「》」號，譯文補足。</p></div></div>
+<div class="seg"><p class="o">然耗津液，多服損腎昏目<small>（腎水不足則目昏。仲景五苓散，豬苓、茯苓、澤瀉、白朮、桂，為治水之總劑。昂按：經曰：膀胱者，州都之官，津液藏焉，氣化則能出矣。用肉桂辛熱引入膀胱，所以化其氣也。除桂名四苓散。</small></p><div class="tr"><p class="t">但它耗損津液，多服會損傷腎、使眼睛昏花<small>（腎水不足，眼睛就昏花。張仲景的五苓散，用豬苓、茯苓、澤瀉、白朮、桂，是治水的總方。汪昂按：《內經》說：膀胱是州都之官，津液藏在其中，經過氣化就能排出。用肉桂的辛熱引入膀胱，就是為了化膀胱之氣。去掉桂名為四苓散。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>《資生經》曰：五苓散能生津液，亦通大便。曾世榮治驚風，亦用五苓散。白茯苓安心神，澤瀉導小便，小腸利而心氣平，木得桂而枯，能抑肝而風自止，可謂善用五苓者矣）</small>。</p><div class="tr"><p class="t"><small>《資生經》說：五苓散能生津液，也能通大便。曾世榮治驚風，也用五苓散。白茯苓安定心神，澤瀉疏導小便，小腸通利則心氣平和，木遇到桂就枯萎，所以能抑制肝氣而風自然停止，可說是善於運用五苓散的人了）</small>。</p></div></div>
+<div class="seg new"><p class="o">多生楓樹下，塊如豬屎故名<small>（馬屎曰通，豬屎曰苓。苓即屎也，古字通用）</small>。肉白而實者良。去皮用。</p><div class="tr"><p class="t">多生在楓樹下，成塊像豬屎，因此得名<small>（馬屎叫「通」，豬屎叫「苓」。苓就是屎，古字通用）</small>。肉白而堅實的品質好。去皮使用。</p></div></div>
+</article>
+<article id="黃柏">
+<h2>黃柏 <span>木部 第 21 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#黃柏">看卡片：黃柏</a></p>
+<div class="seg gang new"><p class="o">瀉相火，補腎水</p><div class="tr"><p class="t">瀉相火，補腎水。</p></div></div>
+<div class="seg new"><p class="o">苦寒微辛，沉陰下降。瀉膀胱相火<small>（足太陽引經藥）</small>，補腎水不足，堅腎潤燥<small>（《發明》曰：非真能補也。腎苦燥，急食辛以潤之，腎欲堅，急食苦以堅之也，相火退而腎固，則無狂蕩之患矣。按：腎本屬水，虛則熱矣；心本屬火，虛則寒矣）</small>，除濕清熱。</p><div class="tr"><p class="t">味苦微辛，性寒，沉降屬陰。能瀉膀胱相火<small>（是足太陽經的引經藥）</small>，補腎水的不足，使腎堅固、潤其乾燥<small>（《本草發明》說：並不是真的能補。腎苦於乾燥，趕緊吃辛味來潤它；腎要堅固，趕緊吃苦味來使它堅固；相火消退則腎氣固守，就沒有狂亂放蕩的憂患了。按：腎本屬水，虛了就會熱；心本屬火，虛了就會寒）</small>，除濕清熱。</p></div></div>
+<div class="seg new"><p class="o">療下焦虛，骨蒸勞熱<small>（陰虛生內熱）</small>，諸痿癱瘓<small>（熱勝則傷血，血不榮筋，則軟短而為拘。濕勝則傷筋，筋不束骨，則弛長而為痿。合蒼朮名二妙散，清熱利濕，為治痿要藥。或兼氣虛、血虛、脾虛、腎虛、濕痰、死血者，當隨證加治）</small>，</p><div class="tr"><p class="t">治下焦虛，骨蒸勞熱<small>（陰虛生內熱）</small>，各種痿證、癱瘓<small>（熱邪勝則傷血，血不能滋養筋，筋就軟縮變短而成拘攣。濕邪勝則傷筋，筋不能約束骨，就鬆弛變長而成痿。與蒼朮合用名為二妙散，能清熱利濕，是治痿的要藥。如果兼有氣虛、血虛、脾虛、腎虛、濕痰、死血的，應當隨證加藥治療）</small>，</p></div></div>
+<div class="seg"><p class="o">目赤耳鳴<small>（腎火）</small>，消渴便閉，黃疸水腫<small>（王善夫病便閉，腹堅如石，腿裂出水，飲食不下，治以利小便藥，遍服不效。東垣曰：此奉養太過，膏梁積熱，損傷腎水，致膀胱乾涸，小便不化，火又逆上，而為嘔噦，《難經》所謂關則不得小便，格則吐逆者。《內經》所謂無陰則陽無以化也。</small></p><div class="tr"><p class="t">眼睛紅、耳鳴<small>（腎火）</small>，消渴、小便不通，黃疸、水腫<small>（王善夫患小便不通，腹部堅硬如石，腿部裂開流水，飲食嚥不下，用利小便的藥治療，全都服遍了也沒有效。李東垣說：這是奉養太過，肥美厚味積成熱，損傷腎水，使膀胱乾涸，小便不能化生，火又上逆，而成嘔噦，就是《難經》所說「關則不能小便，格則吐逆」，《內經》所說「沒有陰則陽無從化生」。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>遂處以北方大苦寒之劑，黃柏、知母各一兩，酒洗焙研，桂一錢為引，名滋腎丸，每服二百丸，未幾，前陰如刀刺火燒，溺出床下成流，腫脹遂消）</small>。</p><div class="tr"><p class="t"><small>於是開出北方大苦寒的方劑，用黃柏、知母各一兩，酒洗、焙乾、研末，桂一錢為引藥，名為滋腎丸，每次服二百丸，不久，前陰像刀刺火燒一樣，尿液流出，在床下成了水流，腫脹於是消退）</small>。</p></div></div>
+<div class="seg"><p class="o">水瀉熱痢，痔血腸風，漏下赤白<small>（皆濕熱為病）</small>，諸瘡痛癢，頭瘡<small>（研末敷之）</small>口瘡<small>（蜜炒研含。凡口瘡用涼藥不效者，乃中氣不足，虛火上炎。宜用反治之法，參、朮、甘草補上之虛，乾薑散火之際。甚者加附子，或噙官桂，引火歸元）</small>，殺蟲安蛔。</p><div class="tr"><p class="t">治水瀉、熱痢，痔瘡出血、腸風，漏下赤白<small>（都是濕熱所引起的病）</small>，各種瘡瘍痛癢，頭瘡<small>（研末外敷）</small>、口瘡<small>（用蜜炒，研末含在口中。凡是口瘡用涼藥無效的，是因為中氣不足，虛火上炎。宜用反治的方法，以人參、白朮、甘草補脾土之虛，以乾薑散去火之標。嚴重的加附子，或口含官桂，引火歸於本元）</small>，能殺蟲、安蛔。</p><p class="ed">〔註〕原文「補上之虛」疑為「補土之虛」之誤，「散火之際」疑為「散火之標」之誤，譯文依此。</p></div></div>
+<div class="seg"><p class="o">久服傷胃，尺脈弱者禁用<small>（若虛火上炎，服此苦寒之劑，有寒中之變。時珍曰：知母佐黃柏，滋陰降火，有金水相生之義。古云黃柏無知母，猶水母之無蝦也。蓋黃柏能制命門、膀胱陰中之火，知母能清肺金、滋腎水之化源。</small></p><div class="tr"><p class="t">久服會傷胃，尺脈弱的人禁用<small>（如果是虛火上炎，服用這種苦寒的藥劑，會轉變成中焦寒證。李時珍說：知母輔佐黃柏，能滋陰降火，有金水相生的意義。古人說黃柏沒有知母，就像水母沒有蝦一樣。因為黃柏能制伏命門、膀胱陰分中的火，知母能清肺金、滋養腎水的化源。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>丹溪曰：君火者，人火也，心火也。可以水滅，可以直折，黃連之屬，可以制之。相火者，天火也，龍雷之火也。陰火也，不可以水濕制之，當從其性而伏之，惟黃柏之屬，可以降之。</small></p><div class="tr"><p class="t"><small>朱丹溪說：君火，是人火，也就是心火。可以用水撲滅，可以直接折伏，黃連之類的藥可以制伏它。相火，是天火，是龍雷之火，是陰火，不可以用水濕制伏它，應當順從它的性質來降伏它，只有黃柏之類的藥可以使它下降。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>按：火有虛火、實火、燥火、濕火、鬱火、相火之異。虛火宜補，實火宜瀉，燥火宜滋潤，鬱火宜升發。濕火由濕鬱為熱，多病胕腫。經所謂諸腹脹大，皆屬於熱；諸病胕腫，皆屬於火是也。宜利濕清熱而兼補脾。相火寄於肝腎，乃龍雷之火，非苦寒所能勝，宜滋陰養血，壯水之主，以制陽光。</small></p><div class="tr"><p class="t"><small>按：火有虛火、實火、燥火、濕火、鬱火、相火的不同。虛火宜補，實火宜瀉，燥火宜滋潤，鬱火宜升發。濕火由濕邪鬱結成熱，多患浮腫，就是《內經》所說的「各種腹部脹大，都屬於熱；各種浮腫的病，都屬於火」。宜利濕清熱，並兼補脾。相火寄於肝腎，是龍雷之火，不是苦寒藥所能克制的，宜滋陰養血，壯大水的主宰，來制約陽光。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>又按：諸病之中，火證為多，有本經自病者，如忿怒生肝火，焦思生心火之類是也；有子母相剋者，如金火克肺金，肝木克脾火之類是也；有臟腑相移者，如肺火咳嗽，久則移熱於大腸而泄瀉，心火煩焦，久則移熱於小腸，而為淋閉之類是也。又有別經相移者，有數經合病者，當從其重者而治之）</small>。</p><div class="tr"><p class="t"><small>又按：各種病中，火證最多，有本經自己生病的，如忿怒生肝火，焦慮思慮生心火之類就是；有母子相剋的，如心火剋肺金，肝木剋脾土之類就是；有臟腑互相轉移的，如肺火咳嗽，久了就移熱到大腸而泄瀉，心火煩躁，久了就移熱到小腸而成淋證、小便不通之類就是。又有從別的經轉移來的，有幾經合併生病的，應當從病重的一方來治療）</small>。</p><p class="ed">〔註〕原文「金火克肺金，肝木克脾火」，疑為「心火克肺金，肝木克脾土」之誤，譯文依此。</p></div></div>
+<div class="seg new"><p class="o">川產、肉厚色深者良。生用降實火，蜜炙則不傷胃，炒黑能止崩帶。酒製治上，蜜制治中，鹽制治下<small>（又末乳調，能塗凍瘡）</small>。</p><div class="tr"><p class="t">四川所產、肉厚而色深的品質好。生用能降實火，用蜜炙過則不傷胃，炒黑能止崩漏帶下。酒製治上焦，蜜製治中焦，鹽製治下焦<small>（又，研末用乳汁調和，能塗治凍瘡）</small>。</p></div></div>
+</article>
+<article id="枳實、枳殼">
+<h2>枳實、枳殼 <span>木部 第 22 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#枳實">看卡片：枳實</a><a href="https://kwhou.github.io/tcm-study/cards/herbs/#枳殼">看卡片：枳殼</a></p>
+<div class="seg gang new"><p class="o">瀉，破氣，行痰。枳實小，枳殼大</p><div class="tr"><p class="t">瀉，破氣，行痰。枳實小，枳殼大。</p></div></div>
+<div class="seg new"><p class="o">苦酸微寒。其功皆能破氣。氣行則痰行喘止，痞脹消<small>（脾無積血；心下不痞；濁氣在上，則生腹脹。東垣曰：枳實治下而主血，枳殼治上而主氣）</small>，痛刺息，後重除。</p><div class="tr"><p class="t">味苦酸，性微寒。它們的功效都是能破氣。氣運行則痰也運行而氣喘停止，痞滿脹滿消除<small>（脾沒有積血，心下就不會痞滿；濁氣在上，就產生腹脹。李東垣說：枳實治下部而主血分，枳殼治上部而主氣分）</small>，刺痛停止，裡急後重消除。</p><p class="ed">〔註〕原文「濁氣在上，則生腹脹」，今本《素問》作「䐜脹」。</p></div></div>
+<div class="seg new"><p class="o">治胸痹結胸，食積五膈，痰癖癥結，嘔逆咳嗽，水腫脅脹<small>（肝鬱）</small>，瀉痢淋閉，痔腫腸風。除風去痹<small>（辛散風）</small>，開胃健脾。</p><div class="tr"><p class="t">治胸痹、結胸，食積、五膈，痰癖、癥塊，嘔逆、咳嗽，水腫、脅脹<small>（肝鬱）</small>，瀉痢、淋證與小便不通，痔瘡腫痛、腸風。能祛風除痹<small>（辛味能散風）</small>，開胃健脾。</p></div></div>
+<div class="seg"><p class="o">所主略同，但枳實利胸膈，枳殼寬腸胃。枳實力猛<small>（大、小承氣湯皆用之。丹溪曰：枳實瀉痰，能沖牆倒壁）</small>，枳殼力緩為少異。</p><div class="tr"><p class="t">兩者主治大略相同，只是枳實通利胸膈，枳殼寬暢腸胃。枳實藥力猛<small>（大、小承氣湯都用它。朱丹溪說：枳實瀉痰，能沖垮牆、推倒壁）</small>，枳殼藥力緩，這是稍有不同的地方。</p></div></div>
+<div class="seg"><p class="o">孕婦及氣虛人忌用<small>（按：《本草》殼、實皆云明目。思之不得其解，然目疾方中多用之，豈以其破濁氣？即能升清氣乎？《本經》又言枳實益氣，想亦同此理也。故厚朴調中，亦有益氣明目之文。</small></p><div class="tr"><p class="t">孕婦和氣虛的人忌用<small>（按：《本草》枳殼、枳實都說能明目。想來想去不得其解，但治眼病的方中多用它們，難道是因為破除濁氣，就能使清氣上升嗎？《本經》又說枳實益氣，想來也是同樣的道理。所以厚朴能調和中焦，也有益氣明目的說法。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>王好古曰：枳實佐以參、朮、乾薑則益氣，佐以硝、黃、牽牛則破氣，此本經所以言益氣，而復言消痞也。張元素曰：枳殼泄肺、走大腸，多用損胸中至高之氣。</small></p><div class="tr"><p class="t"><small>王好古說：枳實以人參、白朮、乾薑輔佐就能益氣，以芒硝、大黃、牽牛子輔佐就能破氣，這就是《本經》既說它益氣，又說它消痞的原因。張元素說：枳殼宣泄肺氣、走大腸，多用會損傷胸中最高處的氣。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>昔湖陽公主難產，方士進瘦胎飲，用枳殼四兩，甘草三兩，五月後日服一錢。張潔古改以枳朮名束胎丸。寇宗奭明其不然，蓋孕婦全賴血氣以養胎，血氣充實，胎乃易生。彼公主奉養太過，氣實有餘，故可服之，若概施則誤矣。</small></p><div class="tr"><p class="t"><small>從前湖陽公主難產，方士進獻瘦胎飲，用枳殼四兩，甘草三兩，懷孕五個月後每天服一錢。張潔古改用枳實、白朮，名為束胎丸。寇宗奭說明這種做法不對，因為孕婦全靠血氣來養胎，血氣充實，胎兒才容易生下。那位公主奉養太過，氣實有餘，所以可以服用，如果一概施用就錯了。</small></p><p class="ed">〔註〕張潔古即張元素。</p></div></div>
+<div class="seg allnote"><p class="o"><small>時珍曰：八九月胎，氣盛壅滯，用枳殼、蘇梗以順氣，胎前無滯，則產後無虛也。氣弱者，大非所宜矣）</small>。</p><div class="tr"><p class="t"><small>李時珍說：懷胎八、九個月，氣盛而壅滯，用枳殼、蘇梗來順氣，產前沒有氣滯，產後就不會虛。氣弱的人，就很不適宜了）</small>。</p></div></div>
+<div class="seg new"><p class="o">皮厚而小為枳實，殼薄虛大為枳殼。陳者良。麩炒用<small>（時珍曰：殼、實上世未分，魏、晉始分用。潔古、東垣，始分殼治上，實治下。海藏始分殼主氣，實主血。</small></p><div class="tr"><p class="t">皮厚而小的是枳實，殼薄而中虛、大的是枳殼。陳久的品質好。用麩炒過使用<small>（李時珍說：枳殼、枳實上古時代沒有區分，魏、晉時才開始分開使用。張潔古、李東垣，才開始分枳殼治上部，枳實治下部。王海藏才開始分枳殼主氣分，枳實主血分。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>然仲景治上焦胸痹、痞滿用枳實；諸方治下血、痢、痔、腸秘、後重用枳殼，則實不獨治下，而殼不獨治高也。蓋自飛門至魄門，皆肺主之，三焦相通，一氣而已。飛門，口也。魄門，即肛門）</small>。</p><div class="tr"><p class="t"><small>但是張仲景治上焦的胸痹、痞滿用枳實；各方治便血、痢疾、痔瘡、便祕、後重用枳殼，可見枳實不只治下部，枳殼也不只治上部。因為從飛門到魄門，都由肺主管，三焦相通，只是一氣而已。飛門，就是口。魄門，就是肛門）</small>。</p></div></div>
+</article>
+<article id="厚朴">
+<h2>厚朴 <span>木部 第 23 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#厚朴">看卡片：厚朴</a></p>
+<div class="seg gang new"><p class="o">瀉，下氣，散滿</p><div class="tr"><p class="t">瀉，能降氣，消散脹滿。</p></div></div>
+<div class="seg new"><p class="o">苦降能瀉實滿，辛溫能散濕滿<small>（王好古曰：《別錄》言厚朴溫中益氣，消痰下氣。果泄氣乎？益氣乎？益與枳實、大黃同用，則瀉實滿，所謂消痰下氣是也；與橘皮、蒼朮同用，則除濕滿，所謂溫中益氣是也。</small></p><div class="tr"><p class="t">苦味沉降，能瀉實滿；辛溫發散，能散濕滿<small>（王好古說：《名醫別錄》說厚朴溫中益氣、消痰下氣。它究竟是洩氣，還是益氣呢？其實它與枳實、大黃同用，就瀉實滿，所謂「消痰下氣」就是指這個；與橘皮、蒼朮同用，就除濕滿，所謂「溫中益氣」就是指這個。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>與解利藥同用，則治傷寒頭痛；與瀉利藥同用，則厚腸胃。大抵味苦性溫，用苦則瀉，用溫則補也。同大黃、枳實，即承氣湯。同橘皮、蒼朮，即平胃散。</small></p><div class="tr"><p class="t"><small>與解表疏利的藥同用，就治傷寒頭痛；與瀉利的藥同用，就能使腸胃厚實。大抵厚朴味苦性溫，用它的苦味就是瀉，用它的溫性就是補。與大黃、枳實同用，就是承氣湯；與橘皮、蒼朮同用，就是平胃散。</small></p><p class="ed">〔註〕這裡的「傷寒」指外感寒邪一類的病，不是現代的傷寒桿菌感染。</p></div></div>
+<div class="seg allnote"><p class="o"><small>按：脹滿症多不同，清、補貴得其宜。氣虛宜補氣，血虛宜補血，食積宜消導，瘀滯宜行痰，挾熱宜清熱，濕盛宜利濕，寒鬱者散寒，怒郁者行氣，蓄血者消瘀，不宜專用行散藥。亦有服參、耆而脹反甚者，以挾食、挾血、挾熱、挾寒，不可概作脾虛氣弱治也）</small>。</p><div class="tr"><p class="t"><small>按：脹滿的病證有許多不同，清法、補法貴在用得適宜。氣虛宜補氣，血虛宜補血，食積宜消導，瘀滯宜行痰，夾熱宜清熱，濕盛宜利濕，寒鬱的要散寒，怒鬱的要行氣，蓄血的要消瘀，不宜專用行氣發散的藥。也有服人參、黃耆而脹得更厲害的，那是因為夾食、夾血、夾熱、夾寒，不可一概當作脾虛氣弱來治）</small>。</p></div></div>
+<div class="seg"><p class="o">入足太陰、陽明<small>（脾、胃）</small>。平胃調中<small>（佐蒼朮為平胃散。平濕土之太過，以致於中和）</small>，消痰化食，厚腸胃，行結水，破宿血，殺臟蟲。</p><div class="tr"><p class="t">入足太陰、足陽明經<small>（脾、胃）</small>。能平胃氣、調和中焦<small>（佐以蒼朮，就是平胃散。平抑濕土的太過，使它達到中和）</small>，消痰，化食，使腸胃厚實，行除積水，破除宿血，殺臟腑的蟲。</p></div></div>
+<div class="seg new"><p class="o">治反胃嘔逆，喘咳瀉痢，冷痛霍亂。誤服脫人元氣，孕婦忌之。</p><div class="tr"><p class="t">治反胃嘔逆，喘咳，瀉痢，冷痛，霍亂。誤服會耗脫人的元氣，孕婦忌用。</p><p class="ed">〔註〕古書的「霍亂」泛指上吐下瀉的急症，不專指現代的霍亂。</p></div></div>
+<div class="seg new"><p class="o">榛樹皮也，肉厚、紫潤者良。去粗皮，薑汁炙，或醋炒用。乾薑為使。惡澤瀉、硝石。</p><div class="tr"><p class="t">就是榛樹的皮，肉厚、色紫而潤澤的品質好。去掉粗皮，用薑汁炙，或用醋炒後使用。以乾薑為使藥。惡澤瀉、硝石。</p></div></div>
+<div class="seg new"><p class="o">忌豆，犯之動氣。</p><div class="tr"><p class="t">忌豆，犯了禁忌會引動氣。</p></div></div>
+</article>
+<article id="檳榔">
+<h2>檳榔 <span>木部 第 24 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#檳榔">看卡片：檳榔</a></p>
+<div class="seg gang new"><p class="o">瀉氣，行水，破脹，攻堅</p><div class="tr"><p class="t">瀉氣，行水，破除脹滿，攻逐堅積。</p></div></div>
+<div class="seg new"><p class="o">苦溫破滯，辛溫散邪。瀉胸中至高之氣，使之下行。性如鐵石，能墜諸藥至於極下。攻堅去脹，消食行痰，下水除風，殺蟲醒酒。</p><div class="tr"><p class="t">苦溫能破除積滯，辛溫能發散邪氣。能瀉胸中最高處的氣，使它下行。性質沉重如鐵石，能帶著各種藥物墜到最下部。攻逐堅積、消除脹滿，消食行痰，下水除風，殺蟲醒酒。</p></div></div>
+<div class="seg new"><p class="o">治痰癖癥結，瘴癘瘧痢，水腫腳氣<small>（腳氣衝心，尤須用之，童便、薑汁溫酒調服）</small>。治大、小便氣秘，裡急後重<small>（同木香用，木香能利氣）</small>。</p><div class="tr"><p class="t">治痰癖、癥結，瘴癘、瘧疾、痢疾，水腫、腳氣<small>（腳氣衝心，尤其必須用它，以童便、薑汁、溫酒調服）</small>。治大、小便因氣滯而不通，裡急後重<small>（與木香同用，因為木香能疏利氣機）</small>。</p><p class="ed">〔註〕古書的「腳氣」指腿腳腫痛、軟弱，甚至上衝心胸的病，不是俗稱「香港腳」的足癬。</p></div></div>
+<div class="seg"><p class="o">過服則損真氣<small>（嶺南多瘴，以檳榔代茶，其功有四：醒能使醉，醉能使醒，飢能使飽，飽能使飢。然泄臟氣，無瘴之地忌用）</small>。</p><div class="tr"><p class="t">服用過量就會損傷真氣<small>（嶺南多瘴氣，當地人以檳榔代茶，說它的功用有四：清醒的能使他醉，醉的能使他醒，飢餓的能使他飽，吃飽的能使他餓。然而它會洩臟氣，沒有瘴氣的地方忌用）</small>。</p></div></div>
+<div class="seg new"><p class="o">雞心尖長，破之作錦紋者良<small>（程星海曰：陰毛生蝨，也鮮良方，以檳榔煎水洗，即除。又方，以心紅擦之亦好）</small>。</p><div class="tr"><p class="t">形狀像雞心而尖長，剖開有錦紋的品質好<small>（程星海說：陰毛生蝨，世上少有良方，用檳榔煎水洗，立即除去。另一方，用檳榔心紅的部分擦也很好）</small>。</p><p class="ed">〔註〕原文「也鮮良方」，「也」疑為「世」之誤；「心紅」所指不明，譯文依字面，存疑。</p></div></div>
+<p class="care"><b>用藥安全</b>檳榔所含的檳榔鹼過量可致流涎、嘔吐、心跳變慢甚至昏迷；長期嚼食檳榔會致口腔癌。原文「以檳榔代茶」不宜仿效，孕婦忌用。</p>
+</article>
+<article id="大腹皮">
+<h2>大腹皮 <span>木部 第 25 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#大腹皮">看卡片：大腹皮</a></p>
+<div class="seg gang new"><p class="o">瀉，下氣，通，行水</p><div class="tr"><p class="t">瀉，降氣；通，行水。</p></div></div>
+<div class="seg new"><p class="o">辛泄肺、溫和脾。下氣行水，通大、小腸。</p><div class="tr"><p class="t">辛味能疏泄肺氣，溫性能調和脾胃。能降氣行水，通利大、小腸。</p></div></div>
+<div class="seg new"><p class="o">治水腫腳氣，痞脹痰膈，瘴瘧霍亂。氣虛者忌用。</p><div class="tr"><p class="t">治水腫、腳氣，痞脹、痰阻胸膈，瘴瘧、霍亂。氣虛的人忌用。</p></div></div>
+<div class="seg new"><p class="o">子，似檳榔，腹大形扁<small>（故與檳榔同功）</small>。取皮，酒洗，黑豆湯再洗。煨用<small>（鳩鳥多棲其樹，故宜洗淨）</small>。</p><div class="tr"><p class="t">它的子像檳榔，腹部大而形狀扁<small>（所以與檳榔功效相同）</small>。取它的皮，用酒洗，再用黑豆湯洗。煨過使用<small>（鴆鳥多棲息在這種樹上，所以應當洗淨）</small>。</p><p class="ed">〔註〕原文「鳩鳥」，疑為「鴆鳥」之誤；鴆是古代傳說中的毒鳥。</p></div></div>
+</article>
+<article id="槐實">
+<h2>槐實 <span>木部 第 26 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#槐花">看卡片：槐花</a></p>
+<div class="seg alias new"><p class="o">即槐角</p><div class="tr"><p class="t">就是槐角。</p></div></div>
+<div class="seg gang new"><p class="o">瀉風熱，涼大腸</p><div class="tr"><p class="t">瀉風熱，清涼大腸。</p></div></div>
+<div class="seg new"><p class="o">苦寒純陰。入肝經氣分。疏風熱，潤肝燥，涼大腸。</p><div class="tr"><p class="t">味苦性寒，屬純陰。入肝經氣分。能疏散風熱，滋潤肝燥，清涼大腸。</p></div></div>
+<div class="seg new"><p class="o">治煩悶風眩，痔血腸風<small>（糞前有血名外痔，糞後有血名內痔，穀道胬肉名舉痔，頭上有孔名痔瘻，瘡內有蟲名蟲痔。大法用槐角、地榆、生地以涼血，芩、連、梔、柏以清熱。</small></p><div class="tr"><p class="t">治煩悶、風邪眩暈，痔瘡出血、腸風下血<small>（大便前有血的叫外痔，大便後有血的叫內痔，肛門有胬肉的叫舉痔，頭上有孔的叫痔瘻，瘡內有蟲的叫蟲痔。治療的大法，用槐角、地榆、生地來涼血，用黃芩、黃連、梔子、黃柏來清熱，</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>防風、秦艽以祛風濕，芎、歸、人參以和血生血，枳殼以寬腸，升麻以升提。治腸風略同，不宜專用寒涼，須兼補劑收功）</small>，</p><div class="tr"><p class="t"><small>用防風、秦艽來祛風濕，用川芎、當歸、人參來和血生血，用枳殼來寬腸，用升麻來升提。治腸風的方法大致相同，不宜專用寒涼藥，必須兼用補劑才能收功）</small>，</p></div></div>
+<div class="seg"><p class="o">陰瘡濕癢，明目止淚<small>（清肝，淚為肝熱）</small>，固齒烏髭<small>（十月上已採，漬牛膽中，陰乾百日。食後吞一枚，明目補腦，發白還黑，腸風痔血，尤宜服之）</small>，殺蟲<small>（根、皮皆能洗痔）</small>墮胎。</p><div class="tr"><p class="t">治陰部生瘡、濕癢，能明目止淚<small>（因為能清肝，流淚是肝熱所致）</small>，使牙齒堅固、鬍鬚變黑<small>（十月上巳日採收，浸在牛膽中，陰乾一百天。飯後吞一枚，能明目補腦，使白髮轉黑；腸風痔血的人，尤其適合服用）</small>，殺蟲<small>（根、皮都能洗痔瘡）</small>，墮胎。</p><p class="ed">〔註〕原文「上已」為「上巳」之誤，指該月上旬的巳日。</p></div></div>
+<div class="seg new"><p class="o">去單子及五子者，銅槌槌碎，牛乳拌蒸<small>（槐乃虛星之精）</small>。</p><div class="tr"><p class="t">去掉只有一粒子和有五粒子的，用銅槌敲碎，拌牛乳蒸過<small>（槐是虛星的精氣所化）</small>。</p></div></div>
+<div class="seg new"><p class="o">槐花苦涼，入肝、大腸血分而涼血<small>（血涼則陰自足）</small>。治風熱目赤，赤白泄痢，五痔腸風，吐崩諸血<small>（舌上無故出血如線者，名血衄，炒研摻之）</small>。陳者良。</p><div class="tr"><p class="t">槐花味苦性涼，入肝、大腸血分而能涼血<small>（血涼，陰自然充足）</small>。治風熱目赤，赤白痢疾，五種痔瘡、腸風，吐血、崩漏等各種出血<small>（舌上無故出血、細如絲線的，叫血衄，把它炒過研末摻在患處）</small>。存放久的品質好。</p></div></div>
+<p class="care"><b>用藥安全</b>槐角原文載有墮胎作用，孕婦忌用。</p>
+</article>
+<article id="苦楝子">
+<h2>苦楝子 <span>木部 第 27 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#苦楝皮">看卡片：苦楝皮</a><a href="https://kwhou.github.io/tcm-study/cards/herbs/#川楝子">看卡片：川楝子</a></p>
+<div class="seg alias new"><p class="o">一名金鈴子</p><div class="tr"><p class="t">又名金鈴子。</p></div></div>
+<div class="seg gang new"><p class="o">瀉濕熱，治疝，殺蟲</p><div class="tr"><p class="t">瀉濕熱，治疝氣，殺蟲。</p></div></div>
+<div class="seg new"><p class="o">苦寒有小毒。能入肝舒筋，能導小腸、膀胱之熱，因引心包相火下行，通利小便。為疝氣要藥。亦治傷寒熱狂、熱厥，腹痛心痛。</p><div class="tr"><p class="t">味苦性寒，有小毒。能入肝經、舒緩筋脈，能導引小腸、膀胱的熱，並因此引心包相火下行，通利小便。是治疝氣的要藥。也治傷寒的熱狂、熱厥，腹痛、心痛。</p></div></div>
+<div class="seg"><p class="o">殺三蟲，療瘍疥<small>（《夷堅志》：消渴症有蟲、耗其津液者，取根、皮濃煎，加少麝服，下其蟲而渴自止）</small>。脾胃虛寒忌之。</p><div class="tr"><p class="t">殺三蟲，治瘡瘍、疥癬<small>（《夷堅志》說：消渴病有因蟲耗損津液而起的，取它的根、皮濃煎，加少許麝香服下，把蟲打下來，口渴就自然停止）</small>。脾胃虛寒的人忌用。</p></div></div>
+<div class="seg new"><p class="o">川產良。酒蒸<small>（寒因熱用）</small>。去皮取肉、去核用。用核則槌碎，漿水煮一伏時去肉用。茴香為使。</p><div class="tr"><p class="t">四川出產的品質好。用酒蒸過<small>（這是寒藥藉熱性使用）</small>。去皮取肉，去核使用。若用核，就要敲碎，以漿水煮一晝夜，去肉使用。以茴香為使藥。</p></div></div>
+<p class="care"><b>用藥安全</b>苦楝子有毒，過量可致嘔吐、腹瀉、肝損害，甚至呼吸抑制；根皮毒性更強，原文以根皮濃煎驅蟲的方法不可自行試用。</p>
+</article>
+<article id="蔓荊子">
+<h2>蔓荊子 <span>木部 第 28 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#蔓荊子">看卡片：蔓荊子</a></p>
+<div class="seg gang new"><p class="o">輕宣，散上部風熱</p><div class="tr"><p class="t">輕揚宣散，疏散上部的風熱。</p></div></div>
+<div class="seg new"><p class="o">辛苦微寒、輕浮升散。入足太陽、陽明、厥陰<small>（膀胱、胃、肝）</small>經。搜風涼血，通利九竅。</p><div class="tr"><p class="t">味辛、苦，性微寒，輕浮而能升散。入足太陽、足陽明、足厥陰經<small>（膀胱、胃、肝）</small>。能搜風涼血，通利九竅。</p></div></div>
+<div class="seg"><p class="o">治濕痹拘攣，頭痛腦鳴<small>（太陽脈絡於腦）</small>，目赤齒痛<small>（齒雖屬腎，為骨之餘。而上齦屬足陽明，下齦屬手陽明。陽明風熱上攻，則動搖腫痛）</small>，頭面風虛之證。明目固齒，長髮澤肌。</p><div class="tr"><p class="t">治濕痹、筋脈拘攣，頭痛腦鳴<small>（太陽經脈絡於腦）</small>，目赤齒痛<small>（牙齒雖屬腎，是骨之餘，但上牙齦屬足陽明經，下牙齦屬手陽明經。陽明風熱上攻，牙齒就會動搖腫痛）</small>，以及頭面風虛的病證。能明目固齒，使頭髮生長、肌膚潤澤。</p></div></div>
+<div class="seg new"><p class="o">去膜，打碎用，亦有酒蒸、炒用者。惡石膏、烏頭。</p><div class="tr"><p class="t">去掉膜，打碎使用，也有用酒蒸或炒過使用的。惡石膏、烏頭。</p></div></div>
+</article>
+<article id="石南葉">
+<h2>石南葉 <span>木部 第 29 條</span></h2>
+<div class="seg gang new"><p class="o">宣，去風，補腎</p><div class="tr"><p class="t">宣散，祛風，補腎。</p></div></div>
+<div class="seg new"><p class="o">辛散風、苦堅腎。補內傷陰衰，利筋骨皮毛，為治腎虛、腳弱、風痹要藥。</p><div class="tr"><p class="t">辛味能散風，苦味能堅腎。能補內傷所致的陰衰，利筋骨、皮毛，是治腎虛、腳弱、風痹的要藥。</p></div></div>
+<div class="seg"><p class="o">婦人不可久服，令思男<small>（時珍曰：今人絕不知用，蓋為《藥性論》有令人陰痿之說也。不知此藥能令腎強，人或藉此縱欲，以致痿弱，歸咎於藥，良可慨也。</small></p><div class="tr"><p class="t">婦人不可長久服用，會使她思念男子<small>（李時珍說：現在的人完全不知道用它，大概是因為《藥性論》有「令人陽痿」的說法。卻不知這藥能使腎強健，有人或許藉它來縱慾，以致痿弱，反而歸罪於藥，實在令人感慨。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>昂按：石南補陰祛風則有之，然味辛不熱，不助相火，亦未聞淫邪方中用石南者，《別錄》思男之說，殆不可信）</small>。</p><div class="tr"><p class="t"><small>汪昂按：石南補陰祛風的作用是有的，但它味辛而不熱，不助長相火，也沒聽說淫邪的方子裡有用石南的，《名醫別錄》「思男」的說法，恐怕不可信）</small>。</p></div></div>
+<div class="seg new"><p class="o">關中者佳。炙用。</p><div class="tr"><p class="t">關中出產的品質好。炙過使用。</p></div></div>
+</article>
+<article id="辛夷">
+<h2>辛夷 <span>木部 第 30 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#辛夷">看卡片：辛夷</a></p>
+<div class="seg alias new"><p class="o">即木筆花</p><div class="tr"><p class="t">就是木筆花。</p></div></div>
+<div class="seg gang new"><p class="o">宣散上焦風熱</p><div class="tr"><p class="t">宣散上焦的風熱。</p></div></div>
+<div class="seg new"><p class="o">辛溫輕浮。入肺、胃氣分，能助胃中清陽上行，通於頭腦。溫中解肌，通九竅，利關節。</p><div class="tr"><p class="t">味辛性溫，輕揚上浮。入肺、胃氣分，能幫助胃中清陽上行，通達頭腦。能溫中、解肌，通九竅，利關節。</p></div></div>
+<div class="seg new"><p class="o">主治鼻淵鼻塞<small>（肺主鼻。膽移熱於腦，則鼻多濁涕而淵，風寒客於腦則鼻塞。經曰：腦滲為涕。王冰曰：膽液不澄，則為濁涕，如泉不已，故曰鼻淵）</small>，</p><div class="tr"><p class="t">主治鼻淵、鼻塞<small>（肺主管鼻。膽把熱移到腦，鼻就多流濁涕而成鼻淵；風寒侵入腦，就鼻塞。《內經》說：腦髓下滲就成為涕。王冰說：膽液不清，就成為濁涕，像泉水一樣流個不停，所以叫鼻淵）</small>，</p></div></div>
+<div class="seg"><p class="o">及頭痛面䵟<small>（音旱，黑斑。可作面脂）</small>，目眩齒痛，九竅風熱之病。然性走竄，氣虛火盛者忌服<small>（時珍曰：肺開竅於鼻，陽明胃脈環鼻上行。腦為元神之府，鼻為命門之竅。人之中氣不足，清陽不升，則頭為之傾，九竅為之不利。</small></p><div class="tr"><p class="t">以及頭痛、面䵟<small>（䵟，音旱，就是黑斑。可以用來製作面脂）</small>，目眩、齒痛，九竅風熱的病證。但它性質走竄，氣虛火盛的人忌服<small>（李時珍說：肺開竅於鼻，陽明胃脈環繞鼻子上行。腦是元神所在之處，鼻是命門的孔竅。人的中氣不足，清陽不能上升，頭就因此傾垂，九竅也因此不通利。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>吾鄉金正希先生嘗語余曰：人之記性，皆在腦中。小兒善忘者，腦未滿也；老人健忘者，腦漸空也。凡人外見一物，必有一形影留於腦中。昂按：今人每記憶往事，必閉目上瞪而思索之，此即凝神於腦之意也。不經先生道破，人皆習焉而不察矣。</small></p><div class="tr"><p class="t"><small>我〔汪昂〕的同鄉金正希先生曾告訴我：人的記性，都在腦中。小孩健忘，是腦還沒充滿；老人健忘，是腦逐漸空虛。人凡是在外看見一樣東西，必定有一個形影留在腦中。汪昂按：現在的人每次回憶往事，必定閉上眼睛、眼珠上翻來思索，這就是把神凝聚在腦的意思。若不經先生點破，人人都習以為常而不察覺了。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>李時珍曰：腦為元氣之府，其於此義，殆暗符歟）</small>。</p><div class="tr"><p class="t"><small>李時珍說：腦是元氣所在之處。他對這層道理，大概是暗中相合吧）</small>。</p><p class="ed">〔註〕同一條前文引作「元神之府」，此處作「元氣之府」，「氣」疑為「神」之誤。</p></div></div>
+<div class="seg new"><p class="o">去外皮毛<small>（毛射肺，令人咳）</small>，微炒用。芎藭為使。惡石脂。畏黃耆、菖蒲、石膏。</p><div class="tr"><p class="t">去掉外皮上的毛<small>（毛會刺激肺，使人咳嗽）</small>，稍微炒過使用。以川芎為使藥。惡石脂。畏黃耆、菖蒲、石膏。</p></div></div>
+</article>
+<article id="郁李仁">
+<h2>郁李仁 <span>木部 第 31 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#郁李仁">看卡片：郁李仁</a></p>
+<div class="seg gang new"><p class="o">潤燥，瀉氣，破血</p><div class="tr"><p class="t">潤燥，瀉氣，破血。</p></div></div>
+<div class="seg new"><p class="o">辛苦而甘。入脾經氣分。性降下氣行水，破血潤燥。</p><div class="tr"><p class="t">味辛、苦而甘。入脾經氣分。性質沉降，能降氣行水，破血潤燥。</p></div></div>
+<div class="seg new"><p class="o">治水腫癃急，大腸氣滯，關格不通。用酒能入膽，治悸、目張不眠<small>（一婦因大恐而病，愈後目張不瞑。</small></p><div class="tr"><p class="t">治水腫、小便不通而急迫，大腸氣滯，大小便閉塞不通。用酒送服能入膽經，治驚悸、眼睛張開而不能閉眼入睡<small>（有一婦人因受到極大驚嚇而得病，病好以後眼睛張著閉不上。</small></p></div></div>
+<div class="seg"><p class="o"><small>錢乙曰：目系內連肝膽，恐則氣結，膽橫不下。郁李潤能散結，隨酒入膽，結去膽下，而目瞑矣）</small>。然治標之劑，多服滲人津液。</p><div class="tr"><p class="t"><small>錢乙說：眼睛的脈絡向內連著肝膽，恐懼就使氣鬱結，膽氣橫逆而不下行。郁李仁潤澤，能散鬱結，隨著酒進入膽，鬱結解除、膽氣下行，眼睛就能閉上了）</small>。但它是治標的藥，多服會滲洩人的津液。</p></div></div>
+<div class="seg new"><p class="o">去皮、尖，蜜浸研。</p><div class="tr"><p class="t">去掉皮、尖，用蜜浸過後研末。</p></div></div>
+<p class="care"><b>用藥安全</b>郁李仁能通便下行，又能破血，孕婦慎用。</p>
+</article>
+<article id="金櫻子">
+<h2>金櫻子 <span>木部 第 32 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#金櫻子">看卡片：金櫻子</a></p>
+<div class="seg gang new"><p class="o">澀精，固腸</p><div class="tr"><p class="t">收澀精氣，固攝腸道。</p></div></div>
+<div class="seg new"><p class="o">酸澀。入脾、肺、腎三經。固精秘氣。</p><div class="tr"><p class="t">味酸澀。入脾、肺、腎三經。能固精、祕藏精氣。</p></div></div>
+<div class="seg new"><p class="o">治夢泄遺精<small>（和芡實為丸，名水陸丹）</small>，泄痢便數<small>（丹溪曰：經絡隧道，以通暢為平和，而昧者以澀性為快，熬膏食之，自作不靖，咎將誰執李時珍曰：無故而食，以恣欲則不可。若精氣不固者，服之何害）</small>。</p><div class="tr"><p class="t">治夢遺、遺精<small>（和芡實做成丸，叫水陸丹）</small>，泄瀉、痢疾、小便頻數<small>（朱丹溪說：經絡隧道，以通暢為平和，但愚昧的人貪圖收澀以求快意，把它熬成膏來吃，自找不安，這過錯又該歸給誰呢？李時珍說：沒有原因就吃它來縱情恣慾，當然不可以。如果是精氣不固的人，服它有什麼害處）</small>。</p></div></div>
+<div class="seg new"><p class="o">似榴而小，黃赤有刺。取半黃，<small>（熟則純甘）</small>去刺核用。熬膏亦良<small>（《筆談》云：熬膏則甘，全失澀味）</small>。</p><div class="tr"><p class="t">果實像石榴而較小，顏色黃赤，有刺。取半黃的<small>（熟透就純是甘味）</small>，去掉刺和核使用。熬成膏也很好<small>（《筆談》說：熬成膏就變甜，完全失去澀味）</small>。</p></div></div>
+</article>
+<article id="訶子">
+<h2>訶子 <span>木部 第 33 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#訶子">看卡片：訶子</a></p>
+<div class="seg gang new"><p class="o">澀腸，斂肺，瀉氣</p><div class="tr"><p class="t">澀腸，斂肺，瀉氣。</p></div></div>
+<div class="seg new"><p class="o">苦以泄氣消痰，酸以斂肺降火<small>（東垣曰：肺苦氣上逆，急食苦以泄之，以酸補之。訶子苦重泄氣，酸輕不能補肺，故嗽藥中不用）</small>，澀以收脫止瀉，溫以開胃調中。</p><div class="tr"><p class="t">苦味能洩氣消痰，酸味能斂肺降火<small>（李東垣說：肺苦於氣上逆，要趕緊吃苦味來疏泄，用酸味來補它。訶子苦味重而能洩氣，酸味輕而不能補肺，所以治咳嗽的藥中不用它）</small>，澀味能收攝滑脫、止瀉，溫性能開胃、調和中焦。</p></div></div>
+<div class="seg new"><p class="o">治冷氣腹脹，膈氣嘔逆，痰嗽喘急<small>（肺挾痰水，或被火傷，故宜苦酸以斂之）</small>，瀉痢脫肛，腸風崩帶<small>（皆取其酸澀）</small>，開音止渴<small>（肺斂則音開，火降則渴止。古方有訶子清音湯）</small>。</p><div class="tr"><p class="t">治冷氣腹脹，胸膈氣逆、嘔吐，痰嗽喘急<small>（肺夾有痰水，或被火所傷，所以適合用苦酸來收斂）</small>，瀉痢脫肛，腸風崩漏帶下<small>（都是取它的酸澀）</small>，能開聲音、止口渴<small>（肺氣收斂則聲音能開，火氣下降則口渴停止。古方有訶子清音湯）</small>。</p></div></div>
+<div class="seg"><p class="o">然苦多酸少，雖澀腸而泄氣，氣虛及嗽痢初起者，忌服<small>（同烏梅、倍子，則收斂；同陳皮、厚朴，則下氣。得人參，治肺虛寒嗽；得陳皮、砂仁，治冷氣腹脹。</small></p><div class="tr"><p class="t">但它苦味多、酸味少，雖然能澀腸，卻也會洩氣，氣虛的人以及咳嗽、痢疾初起的人，忌服<small>（與烏梅、五倍子同用，就收斂；與陳皮、厚朴同用，就降氣。配人參，治肺虛寒咳；配陳皮、砂仁，治冷氣腹脹。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>佐白朮、蓮子，治虛寒久瀉；佐樗皮，治腸癖便血。同蛇床、五味、山茱、續斷、杜仲，治虛寒帶下）</small>。</p><div class="tr"><p class="t"><small>佐以白朮、蓮子，治虛寒久瀉；佐以樗皮，治腸澼便血。與蛇床子、五味子、山茱萸、續斷、杜仲同用，治虛寒帶下）</small>。</p><p class="ed">〔註〕原文「腸癖」為「腸澼」之誤，指大便帶膿血一類的病。</p></div></div>
+<div class="seg new"><p class="o">從番舶來，番名訶黎勒。嶺南亦有。六稜黑色，肉厚者良。酒蒸一伏時，去核取肉用，用肉則去核。生用清金行氣，煨熟溫胃固腸<small>（海魚放涎凝滑，船不能行，投訶子湯，尋化為水，其化痰可知）</small>。</p><div class="tr"><p class="t">由外國商船運來，外國名叫訶黎勒。嶺南也有。有六稜、色黑、肉厚的品質好。用酒蒸一晝夜，去核取肉使用；若用核就去掉肉。生用能清肺金、行氣，煨熟能溫胃、固腸<small>（海魚吐出的涎液凝結黏滑，船不能前進，投入訶子湯，不久就化成水，由此可知它化痰的力量）</small>。</p><p class="ed">〔註〕原文「用肉則去核」與上句重複，疑為「用核則去肉」之誤，譯文依後者。</p></div></div>
+</article>
+<article id="烏藥">
+<h2>烏藥 <span>木部 第 34 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#烏藥">看卡片：烏藥</a></p>
+<div class="seg gang new"><p class="o">宣，順氣</p><div class="tr"><p class="t">宣散，順氣。</p></div></div>
+<div class="seg new"><p class="o">辛溫香竄，上入脾、肺，下通腎經。能疏胸腹邪逆之氣。</p><div class="tr"><p class="t">味辛性溫，芳香走竄，上入脾、肺，下通腎經。能疏通胸腹間的邪逆之氣。</p></div></div>
+<div class="seg new"><p class="o">一切病之屬氣者皆可治。氣順則風散，故用以治中氣、中風<small>（厥逆、痰壅、口噤、脈伏，身溫為中風，身冷為中氣。又有痰為中風，無痰為中氣。《局方》治此，亦用烏藥順氣散。</small></p><div class="tr"><p class="t">一切屬於氣的病都可以治。氣順則風散，所以用來治中氣、中風<small>（兩者都有昏厥肢冷、痰涎壅塞、牙關緊閉、脈伏不見，身體溫熱的是中風，身體寒冷的是中氣。又有一說：有痰的是中風，無痰的是中氣。《局方》治這種病，也用烏藥順氣散。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>許學士云：暴怒傷陰，暴喜傷陽，憂愁不已，氣多厥逆。往往得中氣之證，不可作中風治）</small>，</p><div class="tr"><p class="t"><small>許叔微說：暴怒傷陰，暴喜傷陽，憂愁不止，氣就多厥逆，往往得的是中氣的病證，不可當作中風來治）</small>，</p><p class="ed">〔註〕「許學士」即宋代許叔微，著有《普濟本事方》。</p></div></div>
+<div class="seg"><p class="o">及膀胱冷氣，小便頻數，反胃吐食，宿食不消，瀉痢霍亂，女人血凝氣滯。小兒蛔蛔，外如瘡癤疥癘，皆成於血逆，理氣亦可治之。療貓、犬百病。</p><div class="tr"><p class="t">以及膀胱有冷氣、小便頻數，反胃吐食，宿食不消，瀉痢、霍亂，婦女血凝氣滯。小兒的蛔蟲病，體外如瘡癤、疥癘，都是由血逆形成的，調理氣機也可以治療。也能治貓、狗的各種病。</p></div></div>
+<div class="seg"><p class="o">氣虛、氣熱者忌用<small>（時珍曰：四磨湯治七情鬱結上氣喘急者，降中兼收，瀉中兼補也。方用人參、烏藥、沉香、檳榔，各濃磨汁七分合煎。縮泉丸，用同益智、等分為丸，治虛寒便數者，取其通陽明、少陰也）</small>。</p><div class="tr"><p class="t">氣虛、氣熱的人忌用<small>（李時珍說：四磨湯治七情鬱結、氣逆喘急，是降中兼收、瀉中兼補。方中用人參、烏藥、沉香、檳榔，各磨成濃汁七分，合在一起煎。縮泉丸，用烏藥與益智仁等分做成丸，治虛寒小便頻數，是取它能通陽明經、少陰經）</small>。</p></div></div>
+<div class="seg new"><p class="o">根有車轂紋、形如連珠者良。酒浸一宿用<small>（亦有煅研用者）</small>。</p><div class="tr"><p class="t">根有像車輪輻條的紋路、形狀如連珠的品質好。用酒浸一夜使用<small>（也有煅過研末使用的）</small>。</p></div></div>
+</article>
+<article id="五加皮">
+<h2>五加皮 <span>木部 第 35 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#五加皮">看卡片：五加皮</a></p>
+<div class="seg gang new"><p class="o">宣，去風濕，補，壯筋骨</p><div class="tr"><p class="t">宣散，祛除風濕；補，強壯筋骨。</p></div></div>
+<div class="seg new"><p class="o">辛順氣而化痰，苦堅骨而益精，溫祛風而勝濕。逐肌膚之瘀血，療筋骨之拘攣<small>（腎得其養，則妄水去而骨壯；肝得其養，則邪風去而筋強）</small>。</p><div class="tr"><p class="t">辛味能順氣化痰，苦味能堅骨益精，溫性能祛風勝濕。能驅逐肌膚的瘀血，治療筋骨的拘攣<small>（腎得到滋養，妄行的水就退去而骨骼強壯；肝得到滋養，風邪就退去而筋脈強健）</small>。</p></div></div>
+<div class="seg new"><p class="o">治五緩虛羸<small>（五臟筋脈緩縱。《千金方》補云：五月五日採莖，七月七日採葉，九月九日採根，合為末，治五勞）</small>陰痿囊濕，女子陰癢<small>（濕生蟲）</small>，小兒腳弱，明目愈瘡。釀酒尤良<small>（王綸曰：風病飲酒，能生痰火，惟五加浸酒益人）</small>。</p><div class="tr"><p class="t">治五緩、虛弱瘦損<small>（五臟筋脈鬆弛無力。《千金方》補充說：五月五日採莖，七月七日採葉，九月九日採根，合在一起研末，治五勞）</small>，陽痿、陰囊潮濕，女子陰癢<small>（因濕生蟲）</small>，小兒腳軟弱，能明目，使瘡癒合。釀酒尤其好<small>（王綸說：患風病的人喝酒，會生痰火，只有五加皮浸的酒對人有益）</small>。</p></div></div>
+<div class="seg new"><p class="o">莖青，節白，花赤，皮黃，根黑，上應五車之精。芬香、五葉者佳。遠志為使。惡玄參。</p><div class="tr"><p class="t">莖青、節白、花赤、皮黃、根黑，與天上五車星的精氣相應。氣味芳香、五片葉子的品質好。以遠志為使藥。惡玄參。</p></div></div>
+</article>
+<article id="椿樗白皮">
+<h2>椿樗白皮 <span>木部 第 36 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#樗白皮">看卡片：樗白皮</a></p>
+<div class="seg gang new"><p class="o">澀腸，燥濕</p><div class="tr"><p class="t">澀腸，燥濕。</p></div></div>
+<div class="seg new"><p class="o">苦燥濕，寒勝熱，澀收斂。入血分而澀血。去肺、胃之陳痰。治濕熱為病，泄瀉久痢，崩帶腸風，夢遺便數，有斷下之功<small>（痢疾滯氣未盡者勿遽用，勉強固澀，必變他證）</small>，</p><div class="tr"><p class="t">苦味能燥濕，寒性能勝熱，澀味能收斂。入血分而能澀血。能去除肺、胃的陳年積痰。治濕熱所致的病，泄瀉、久痢，崩漏帶下、腸風，夢遺、小便頻數，有止瀉固下的功效<small>（痢疾積滯之氣還沒除盡的，不要急著使用，勉強固澀，必定會變成其他病證）</small>，</p></div></div>
+<div class="seg"><p class="o">去疳䘌、樗皮尤良<small>（時珍曰：椿皮入血氣而性澀；樗皮入氣分而勝利。凡血分受病不足者宜椿皮；氣分受病有郁者宜樗皮。《乾坤生意》治瘡腫下藥，用樗皮水研，服汁取利，是其驗矣。</small></p><div class="tr"><p class="t">去除疳䘌，樗皮尤其好<small>（李時珍說：椿皮入血分而性收澀，樗皮入氣分而性通利。凡是血分受病、屬於不足的，宜用椿皮；氣分受病、有鬱滯的，宜用樗皮。《乾坤生意》治瘡腫的攻下藥，用樗皮加水研磨，服汁以求通利，就是明證。</small></p><p class="ed">〔註〕原文「入血氣而性澀」「入氣分而勝利」，「血氣」疑為「血分」、「勝利」疑為「性利」之誤，譯文依後者。「疳䘌」指蟲蝕所致的潰爛。</p></div></div>
+<div class="seg allnote"><p class="o"><small>昂按：樗皮止瀉痢，終是澀劑。寇氏曰：一婦年四十餘，耽飲無度，多食魚蟹，積毒在臟，日夜二三十瀉，便與膿血雜下，大腸連肛門甚痛。用止血痢藥不效，用腸風藥益甚，蓋腸風有血無膿也。</small></p><div class="tr"><p class="t"><small>汪昂按：樗皮止瀉痢，終究是收澀的藥。寇宗奭說：有一婦人四十多歲，沉溺於喝酒而沒有節制，又多吃魚蟹，毒積在臟腑，一日一夜瀉二、三十次，大便與膿血混雜而下，大腸連著肛門非常疼痛。用止血痢的藥沒有效，用治腸風的藥更加嚴重，因為腸風是有血而無膿的。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>服熱藥，腹愈痛，血愈下。服冷藥，注瀉食減。服溫平藥，則若不知，年餘待斃。或教服人參散，樗皮、人參各一兩為末，空心溫酒或米飲下二錢，遂愈。昂按：此方仍是作痢疾治）</small></p><div class="tr"><p class="t"><small>服熱藥，腹更痛，血下得更多；服寒涼藥，就水瀉不止、食量減少；服溫平的藥，則好像毫無感覺，拖了一年多，只能等死。有人教她服人參散，樗皮、人參各一兩，研成末，空腹用溫酒或米湯送服二錢，於是痊癒。汪昂按：這個方子仍是當作痢疾來治）</small>。</p></div></div>
+<div class="seg"><p class="o">香者為椿，肌實而赤嫩，其苗可茹；臭者為樗，肌虛而白，主治略同。根東引者良。去粗皮，或醋炙、蜜炙用。忌肉面。</p><div class="tr"><p class="t">氣味香的是椿，木質堅實而呈紅色、細嫩，它的嫩芽可以食用；氣味臭的是樗，木質疏鬆而呈白色，主治大略相同。向東伸展的根品質好。去掉粗皮，或用醋炙、蜜炙使用。忌肉類、麵食。</p></div></div>
+</article>
+<article id="榆白皮">
+<h2>榆白皮 <span>木部 第 37 條</span></h2>
+<div class="seg gang new"><p class="o">滑，利竅</p><div class="tr"><p class="t">滑，通利孔竅。</p></div></div>
+<div class="seg new"><p class="o">甘滑下降。入大、小腸、膀胱經。行經脈、利諸竅，通二便，滲濕熱，滑胎產<small>（或胎死腹中，服汁可下）</small>，下有形留著之物。</p><div class="tr"><p class="t">味甘性滑，能下降。入大腸、小腸、膀胱經。能通行經脈，疏利各個孔竅，通大小便，滲利濕熱，使胎產滑利<small>（如果胎死腹中，服它的汁可使死胎排出）</small>，排下有形而滯留附著的東西。</p></div></div>
+<div class="seg"><p class="o">治五淋腫滿<small>（《備急方》：搗屑作粥食，小便利差）</small>喘咳不眠<small>（嵇康《養生論》：榆令人瞑）</small>，療疥癬禿瘡，消赤腫妒乳<small>（乳癰汁不出，內結成腫，名妒乳。和陳醋滓調，日六七易效。《十劑》曰：滑可去著，冬葵子、榆白皮之屬是也）</small>。</p><div class="tr"><p class="t">治五淋、腫滿<small>（《備急方》說：搗成屑煮粥吃，小便通利就痊癒）</small>，喘咳、不能入睡<small>（嵇康《養生論》說：榆使人想睡）</small>，治疥癬、禿瘡，消赤腫、妒乳<small>（乳房生癰而乳汁排不出，在內結成腫塊，叫妒乳。和陳醋渣調敷，每天換六、七次，有效。《十劑》說「滑可以去除附著」，冬葵子、榆白皮之類就是）</small>。</p></div></div>
+<div class="seg"><p class="o">有赤白二種，去粗皮，取白用<small>（採皮為面，荒年當糧可食。香劑以之調和，黏滑勝於膠漆）</small>。</p><div class="tr"><p class="t">有紅、白兩種，去掉粗皮，取白色的使用<small>（採它的皮磨成粉，荒年可以當糧食吃。製香時用它來調和，黏滑勝過膠漆）</small>。</p></div></div>
+</article>
+<article id="秦皮">
+<h2>秦皮 <span>木部 第 38 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#秦皮">看卡片：秦皮</a></p>
+<div class="seg gang new"><p class="o">澀而補，明目</p><div class="tr"><p class="t">收澀而能補，明目。</p></div></div>
+<div class="seg new"><p class="o">苦寒，色青，性澀。補肝膽而益腎。以能平木<small>（能除肝熱）</small>故治目疾<small>（洗目赤，退翳膜）</small>驚癇。以其收澀而寒，故治崩帶下痢<small>（仲景白頭翁湯用之）</small>。</p><div class="tr"><p class="t">味苦性寒，顏色青，性收澀。能補肝膽而益腎。因為它能平抑肝木<small>（能除肝熱）</small>，所以治眼病<small>（洗目赤，退翳膜）</small>、驚癇。因為它收澀而性寒，所以治崩漏帶下、痢疾<small>（張仲景的白頭翁湯用它）</small>。</p></div></div>
+<div class="seg"><p class="o">以其澀而補下焦，故能益精有子<small>（時珍曰：天道貴嗇，惟收澀故能補。今人只知治目一節，幾於廢棄，良為可婉）</small>。</p><div class="tr"><p class="t">因為它收澀而能補下焦，所以能益精，使人有子<small>（李時珍說：天道以節儉收藏為貴，正因收澀，所以能補。現在的人只知道它能治眼睛這一項，幾乎把它廢棄了，實在可惜）</small>。</p><p class="ed">〔註〕原文「可婉」為「可惋」之誤。</p></div></div>
+<div class="seg"><p class="o">出西土。皮有白點、漬水碧色、書紙不脫者真。大戟為使。惡吳茱萸。</p><div class="tr"><p class="t">出產於西部。皮上有白點、浸水後水呈碧色、用來在紙上寫字不褪色的是真品。以大戟為使藥。惡吳茱萸。</p></div></div>
+</article>
+<article id="海桐皮">
+<h2>海桐皮 <span>木部 第 39 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#海桐皮">看卡片：海桐皮</a></p>
+<div class="seg gang new"><p class="o">宣，祛風濕</p><div class="tr"><p class="t">宣散，祛除風濕。</p></div></div>
+<div class="seg new"><p class="o">苦溫<small>（《經疏》云：應兼辛）</small>。入血分。祛風、去濕、殺蟲，能行經絡達病所。</p><div class="tr"><p class="t">味苦性溫<small>（《本草經疏》說：應該兼有辛味）</small>。入血分。能祛風、去濕、殺蟲，能通行經絡、直達病處。</p></div></div>
+<div class="seg"><p class="o">治風蹶頑痹，腰膝疼痛<small>（《傳信方》：海桐、薏苡各二兩，芎藭、羌活、地骨皮、五加皮各二兩，甘草五錢，生地七兩，酒二斗浸，此方不得增減。早、中、晚飲，常令醺醺）</small>，</p><div class="tr"><p class="t">治風蹶、頑痹，腰膝疼痛<small>（《傳信方》：海桐皮、薏苡仁各二兩，川芎、羌活、地骨皮、五加皮各二兩，甘草五錢，生地七兩，用酒二斗浸泡，這個方子不得增減。早、中、晚飲用，經常保持微醉）</small>，</p></div></div>
+<div class="seg"><p class="o">疳䘌疥癬，目赤<small>（煎洗）</small>牙蟲<small>（煎服，或含漱）</small>。出廣南。皮白堅韌，作索不爛。</p><div class="tr"><p class="t">治疳䘌、疥癬，目赤<small>（煎水洗）</small>，牙蟲<small>（煎服，或含漱）</small>。出產於廣南。皮白而堅韌，做成繩索不會腐爛。</p></div></div>
+</article>
+<article id="蕤仁">
+<h2>蕤仁 <span>木部 第 40 條</span></h2>
+<div class="seg alias new"><p class="o">亦名白桵</p><div class="tr"><p class="t">又名白桵。</p></div></div>
+<div class="seg gang new"><p class="o">補，明目</p><div class="tr"><p class="t">補，明目。</p></div></div>
+<div class="seg new"><p class="o">甘溫<small>（《別錄》微寒）</small>。入心、肝、脾三經。消風散熱，益水生光<small>（三經皆血臟也。血得其養，則目疾平。凡目病在表，當疏風清熱。在裡屬腎虛、血少、神勞，宜補腎養血安神。遠視為腎水虧，近視為火不足）</small>。</p><div class="tr"><p class="t">味甘性溫<small>（《名醫別錄》說微寒）</small>。入心、肝、脾三經。能消風散熱，滋益腎水、使眼睛有光<small>（這三經都是藏血的臟。血得到滋養，眼病就平復。凡是眼病在表的，應當疏風清熱；在裡的屬於腎虛、血少、神勞，宜補腎、養血、安神。遠視是腎水虧損，近視是火不足）</small>。</p></div></div>
+<div class="seg new"><p class="o">治目赤腫痛，眥爛淚出，亦治心腹邪熱，結氣痰痞<small>（今人惟用療眼。陳藏器曰：生治足睡，熟治不眠）</small>。</p><div class="tr"><p class="t">治目赤腫痛，眼角潰爛流淚，也治心腹邪熱、結氣、痰痞<small>（現在的人只用來治眼睛。陳藏器說：生用治嗜睡，熟用治失眠）</small>。</p><p class="ed">〔註〕原文「生治足睡」，「足睡」即多睡。</p></div></div>
+<div class="seg"><p class="o">叢生有刺，實如五味，圓扁有紋，紫赤可食。取仁浸，去皮、尖，研用。</p><div class="tr"><p class="t">植物叢生，有刺，果實像五味子，圓而扁，有紋，紫紅色，可以吃。取它的仁浸泡，去掉皮、尖，研末使用。</p></div></div>
+</article>
+<article id="密蒙花">
+<h2>密蒙花 <span>木部 第 41 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#密蒙花">看卡片：密蒙花</a></p>
+<div class="seg new"><p class="o">潤肝，明目甘而微寒。入肝經氣血分。潤肝燥。治目中赤脈、青盲膚翳，赤腫眵<small>（音鴟。眼脂）</small>淚，小兒疳氣攻眼。</p><div class="tr"><p class="t">潤肝，明目。味甘而性微寒。入肝經氣分、血分。能滋潤肝燥。治眼中有紅絲、青盲、眼生翳膜，目赤腫、多眵<small>（音鴟，就是眼屎）</small>、流淚，小兒疳積之氣攻眼。</p></div></div>
+<div class="seg"><p class="o">產蜀中。葉冬不雕，其花繁密蒙茸，故名。揀淨，酒浸一縮，候乾，蜜拌蒸，曬三次。</p><div class="tr"><p class="t">產於四川。葉子冬天不凋落，花繁密蓬鬆，所以得名。揀淨後，用酒浸一夜，等乾了，拌蜜蒸過，曬三次。</p><p class="ed">〔註〕原文「一縮」為「一宿」之誤；「不雕」即「不凋」。</p></div></div>
+</article>
+<article id="芙蓉花">
+<h2>芙蓉花 <span>木部 第 42 條</span></h2>
+<div class="seg gang new"><p class="o">瀉，涼血，解毒</p><div class="tr"><p class="t">瀉，涼血，解毒。</p></div></div>
+<div class="seg new"><p class="o">辛平、性滑涎黏。清肺涼血，散熱止痛，消腫排膿。治一切癰疽腫毒有殊功<small>（用芙蓉花，或葉、或皮、或根，生搗或乾研末，蜜調塗四圍，中間留頭，干則頻換。</small></p><div class="tr"><p class="t">味辛性平，質滑而汁液黏。能清肺涼血，散熱止痛，消腫排膿。治一切癰疽腫毒有特殊功效<small>（用芙蓉花，或葉，或皮，或根，生的搗爛，或乾的研末，用蜜調和塗在四周，中間留出頂端，乾了就時常更換。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>初起者即覺清涼，痛止腫消。已成者即膿出，已潰者則易斂。瘍科秘其名為清涼膏、清露散、鐵箍散，皆此物也。或加赤小豆末，或蒼耳燒存性為末，加入亦妙）</small>。</p><div class="tr"><p class="t"><small>剛發的，立即覺得清涼，疼痛停止、腫脹消退；已經成膿的，膿就排出；已經潰破的，就容易收斂。外科醫生隱祕它的名稱，叫作清涼膏、清露散、鐵箍散，其實都是這個東西。或加赤小豆末，或把蒼耳燒存性研末加入，也很妙）</small>。</p></div></div>
+</article>
+<article id="山茶花">
+<h2>山茶花 <span>木部 第 43 條</span></h2>
+<div class="seg gang new"><p class="o">瀉，涼血</p><div class="tr"><p class="t">瀉，涼血。</p></div></div>
+<div class="seg new"><p class="o">甘微辛寒。色赤，入血分。治吐衄腸風。麻油調末，塗湯火傷。用紅者為末，入童便、薑汁、酒調服，可代鬱金。</p><div class="tr"><p class="t">味甘、微辛，性寒。顏色紅，入血分。治吐血、衄血、腸風下血。用麻油調末，塗湯火燙傷。用紅色的研成末，加童便、薑汁、酒調服，可以代替鬱金。</p></div></div>
+</article>
+<article id="木槿">
+<h2>木槿 <span>木部 第 44 條</span></h2>
+<div class="seg gang new"><p class="o">瀉熱</p><div class="tr"><p class="t">瀉熱。</p></div></div>
+<div class="seg new"><p class="o">苦涼。活血潤燥。治腸風瀉血，痢後熱渴。作飲服，令人得睡。川產者治癬瘡<small>（癬瘡有蟲，用川槿皮肥皂水浸，時時搽之，或浸汁磨雄黃尤妙）</small>。用根、皮。</p><div class="tr"><p class="t">味苦性涼。能活血潤燥。治腸風瀉血，痢疾後的發熱口渴。煎成飲料服用，使人能入睡。四川出產的治癬瘡<small>（癬瘡有蟲，用川槿皮、肥皂莢加水浸泡，時常擦抹；或用浸出的汁磨雄黃，尤其妙）</small>。使用根、皮。</p></div></div>
+</article>
+<article id="杉木">
+<h2>杉木 <span>木部 第 45 條</span></h2>
+<div class="seg gang new"><p class="o">宣，散腫脹</p><div class="tr"><p class="t">宣散，消散腫脹。</p></div></div>
+<div class="seg new"><p class="o">辛溫。去惡氣，散風毒。治腳氣腫痛，心腹脹滿，洗毒瘡<small>（柳子厚纂《救死方》云：得腳氣夜半痞絕，脅塊如石，昏困且死。鄭洵美傳杉木湯，食頃大下，塊散氣通。</small></p><div class="tr"><p class="t">味辛性溫。能去除惡氣，消散風毒。治腳氣腫痛，心腹脹滿，也可用來洗毒瘡<small>（柳宗元編寫的《救死方》說：我得了腳氣，半夜痞塞昏絕，脅下有硬塊像石頭，昏沉困頓將要死去。鄭洵美傳給我杉木湯，一頓飯的時間便大瀉，硬塊消散，氣機通暢。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>用杉木節一升，橘葉一升，無葉以皮代，大腹檳榔七枚，連子槌碎，童便三升煮，分二服。若一服得快利，即停後服）</small>。</p><div class="tr"><p class="t"><small>方用杉木節一升，橘葉一升，沒有葉就用皮代替，大腹檳榔七枚，連子敲碎，用童便三升煎煮，分兩次服。如果服一次就暢快瀉下，立即停止後面的藥）</small>。</p></div></div>
+<div class="seg"><p class="o">有赤、白二種，赤、油斑如野雞者，作棺尤貴。性直，燒炭最發火藥。</p><div class="tr"><p class="t">有紅、白兩種，紅色、有油斑像野雞花紋的，做棺木尤其貴重。木性直，燒成的炭最能引發火藥。</p></div></div>
+</article>
+<article id="烏臼木">
+<h2>烏臼木 <span>木部 第 46 條</span></h2>
+<div class="seg gang new"><p class="o">瀉熱毒</p><div class="tr"><p class="t">瀉熱毒。</p></div></div>
+<div class="seg new"><p class="o">苦涼、性沉而降。利水通腸，功勝大戟。療疔腫，解砒毒<small>（極能瀉下。凡患腫毒，中砒毒者，不拘根、皮、枝、葉，搗汁多飲，得大利即愈。虛人忌用）</small>。</p><div class="tr"><p class="t">味苦性涼，性質沉降。能利水、通腸，功效勝過大戟。治疔腫，解砒毒<small>（極能瀉下。凡是患腫毒、中砒毒的，不拘根、皮、枝、葉，搗汁多喝，得到大瀉就痊癒。體虛的人忌用）</small>。</p></div></div>
+<div class="seg new"><p class="o">子，可作燭。</p><div class="tr"><p class="t">它的子，可以製成蠟燭。</p></div></div>
+<p class="care"><b>用藥安全</b>烏臼的根皮、葉與種子都有毒，可致劇烈嘔吐、腹瀉，孕婦忌用。砒毒為致命急症，原文搗汁多飲解毒的說法不可依循。</p>
+</article>
+<article id="水楊柳">
+<h2>水楊柳 <span>木部 第 47 條</span></h2>
+<div class="seg gang new"><p class="o">宣，行氣血</p><div class="tr"><p class="t">宣通，運行氣血。</p></div></div>
+<div class="seg new"><p class="o">苦平。痘瘡頂陷，漿滯不起者，用枝煎湯浴之<small>（此因氣凝血滯，或風寒外束而熱，得此暖氣透達，漿隨暖而行，再用助氣血藥更效）</small>。</p><div class="tr"><p class="t">味苦性平。痘瘡頂部凹陷、漿液停滯不能充起的，用枝煎湯洗浴<small>（這是因為氣血凝滯，或風寒從外束縛所致，得到這股暖氣透達，漿液隨著暖氣而運行，再用助氣血的藥，更有效）</small>。</p><p class="ed">〔註〕原文「外束而熱」，「熱」疑為「然」之誤，譯文依「然」。</p></div></div>
+<div class="seg new"><p class="o">枝，煎汁，治黃疸。</p><div class="tr"><p class="t">枝，煎汁服，治黃疸。</p></div></div>
+</article>
+<article id="皂角">
+<h2>皂角 <span>木部 第 48 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#牙皂">看卡片：牙皂</a></p>
+<div class="seg gang new"><p class="o">通關竅，搜風</p><div class="tr"><p class="t">通利關竅，搜除風邪。</p></div></div>
+<div class="seg new"><p class="o">辛鹹性燥，氣浮而散。入肺、大腸經。金勝木，燥勝風，故兼入肝。搜風泄熱，吹之導之，則通上、下關竅，而湧吐痰涎，搐鼻立作噴嚏。</p><div class="tr"><p class="t">味辛鹹，性燥，氣輕浮而發散。入肺、大腸經。金能勝木，燥能勝風，所以兼入肝經。能搜風、洩熱。用它吹鼻或導便，就能通利上、下關竅，並湧吐痰涎；吹入鼻中，立刻打噴嚏。</p></div></div>
+<div class="seg new"><p class="o">治中風口噤，胸痹喉痹<small>（凡中風不省人事，口噤不能進藥。急提頭髮，手掐人中，用皂角末或半夏末吹入鼻中，有嚏者生，無嚏者肺氣已絕，死。</small></p><div class="tr"><p class="t">治中風牙關緊閉，胸痹、喉痹<small>（凡是中風不省人事，牙關緊閉不能進藥，趕緊提起頭髮，用手掐人中，把皂角末或半夏末吹入鼻中，有噴嚏的能活，沒有噴嚏的，是肺氣已絕，會死。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>或用稀涎散吐之，皂角末一兩，白礬五錢，每用一錢，溫水調灌。或加藜蘆、少麝，鵝翎探喉，令微吐稀涎，再用藥治。年老、氣虛人忌用）</small>。</p><div class="tr"><p class="t"><small>或用稀涎散使他吐，皂角末一兩，白礬五錢，每次用一錢，溫水調和灌服。或加藜蘆、少許麝香，用鵝毛探喉，使他稍微吐出稀涎，再用藥治療。年老、氣虛的人忌用）</small>。</p></div></div>
+<div class="seg"><p class="o">服之則除濕去垢<small>（最去油膩，刮人腸胃）</small>，消痰破堅<small>（取中段，湯泡服，治老人風秘）</small>，殺蟲下胎。治風濕風癩，痰喘腫滿，堅症囊結<small>（厥陰肝脈絡陰器。寒客肝經，則為囊結）</small>。</p><div class="tr"><p class="t">內服則能除濕、去汙垢<small>（最能去除油膩，會刮人的腸胃）</small>，消痰、破除堅積<small>（取中段，用熱水泡服，治老人因風而便祕）</small>，殺蟲、下胎。治風濕、風癩，痰喘、腫滿，堅硬的癥積、陰囊結腫<small>（厥陰肝經的脈絡繞陰器。寒邪侵入肝經，就成為囊結）</small>。</p><p class="ed">〔註〕原文「堅症」的「症」是「癥」的簡寫，指腹中硬塊，本書其他條目的「症結」「破症」等多同此。</p></div></div>
+<div class="seg"><p class="o">塗之則散腫消毒，煎膏貼一切痹痛。合蒼朮焚之，闢瘟疫濕氣。一種小如豬牙，一種長而枯燥，一種肥厚多脂。多脂者良。去粗皮、子弦。或蜜炙、酥炙，絞汁燒灰用。</p><div class="tr"><p class="t">外塗則能散腫消毒，煎成膏可貼一切痹痛。與蒼朮合在一起焚燒，能辟除瘟疫濕氣。一種小得像豬牙，一種長而枯燥，一種肥厚多脂。多脂的品質好。去掉粗皮、子和邊筋。或用蜜炙、酥油炙，或絞汁，或燒成灰使用。</p></div></div>
+<div class="seg"><p class="o">柏實為使，惡麥冬。畏人參、苦參<small>（性能消鐵，不結莢者，鑿樹一孔，八鐵封之，則結莢矣。錘碾見之，久則成孔，故此木不能燒爨）</small>。</p><div class="tr"><p class="t">以柏子仁為使藥，惡麥冬。畏人參、苦參<small>（它的性質能消蝕鐵，不結莢的樹，在樹上鑿一個孔，放進鐵再封起來，就會結莢。鐵錘、鐵碾碰到它，久了就會蝕成孔，所以這種木頭不能用來燒火煮飯）</small>。</p><p class="ed">〔註〕原文「八鐵封之」，「八」為「入」之誤。</p></div></div>
+<div class="seg new"><p class="o">皂角刺辛溫。搜風殺蟲，功同皂莢。但其鋒銳，能直達患處，潰散癰疽。治癰毒妒乳，風厲惡瘡<small>（癰，同癩。癘乃營氣熱附，風寒客於脈而不去。經曰：脈風成為癘。脈與營皆血也。蒸曬為末，大黃湯調下）</small>胎衣不下。癰疽已潰者禁用，孕婦忌之。</p><div class="tr"><p class="t">皂角刺味辛性溫。能搜風殺蟲，功效與皂莢相同。但它尖銳鋒利，能直達患處，使癰疽潰破消散。治癰毒、妒乳，癘風惡瘡<small>（癘，與「癩」相同。癘是營氣有熱而腐敗，風寒侵入脈中而不離去所致。《內經》說：脈受風邪就成為癘。脈與營都屬血。把皂角刺蒸過、曬乾、研末，用大黃湯調服）</small>，胎衣不下。癰疽已經潰破的禁用，孕婦忌用。</p><p class="ed">〔註〕原文小註「癰，同癩」，「癰」疑為「癘」之誤；「營氣熱附」，「附」疑為「胕」之誤，胕即腐，譯文依此。</p></div></div>
+<div class="seg new"><p class="o">皂角子通大便燥結。煅存性用<small>（汪機曰：其性得濕則滑。李時珍曰：亦辛以潤之之義，非得濕則滑也）</small>。</p><div class="tr"><p class="t">皂角子能通大便燥結。煅燒存性使用<small>（汪機說：它的性質遇到濕就變滑。李時珍說：這也是「用辛味來潤燥」的意思，並不是遇到濕才變滑）</small>。</p></div></div>
+<p class="care"><b>用藥安全</b>皂角有毒，刺激性強，內服過量可致劇烈嘔吐、腹瀉與溶血，孕婦忌用。對昏迷或牙關緊閉者灌藥、催吐，容易嗆入氣管而窒息，原文的急救法不可依循。</p>
+</article>
+<article id="肥皂莢">
+<h2>肥皂莢 <span>木部 第 49 條</span></h2>
+<div class="seg gang new"><p class="o">瀉熱毒</p><div class="tr"><p class="t">瀉熱毒。</p></div></div>
+<div class="seg new"><p class="o">辛溫。除風濕，去垢膩<small>（故澡身，盥面用之）</small>，療無名腫毒有奇功<small>（不拘奇瘍惡毒，用生肥皂去子、弦及筋搗爛，釅醋和敷立愈，不愈再敷奇驗。</small></p><div class="tr"><p class="t">味辛性溫。能除風濕，去汙垢油膩<small>（所以洗澡、洗臉時用它）</small>，治無名腫毒有奇特功效<small>（不拘哪種怪瘡惡毒，用新鮮肥皂莢去掉子、弦和筋，搗爛，用濃醋調和敷上，立刻痊癒，沒好就再敷，有奇效。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>此方方書未載，若貧人，僻地倉卒無藥者，用之甚便，故特著之。《集成》曰：生肥皂火煅存性，生油，膩粉調敷諸惡瘡）</small>。</p><div class="tr"><p class="t"><small>這個方子醫書沒有記載，至於窮人或在偏僻地方匆促間沒有藥的人，用它十分方便，所以特地寫出來。《集成》說：新鮮肥皂莢用火煅燒存性，加生油、膩粉調和，敷各種惡瘡）</small>。</p></div></div>
+<p class="care"><b>用藥安全</b>文中的「膩粉」即輕粉，含汞，有毒，不可敷用於破損的皮膚。</p>
+</article>
+<article id="棕櫚">
+<h2>棕櫚 <span>木部 第 50 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#棕櫚">看卡片：棕櫚</a></p>
+<div class="seg gang new"><p class="o">澀，止血</p><div class="tr"><p class="t">收澀，止血。</p></div></div>
+<div class="seg new"><p class="o">苦能泄熱，澀可收脫，燒黑能止血<small>（紅見黑則止，不可燒過。棕櫚、側柏、卷柏燒存性，飯丸，止遠年下血。亦可煎服）</small>。</p><div class="tr"><p class="t">苦味能洩熱，澀味可收攝滑脫，燒黑能止血<small>（紅色遇到黑色就停止，但不可燒過頭。棕櫚、側柏、卷柏燒存性，用飯做成丸，能止多年的便血。也可以煎服）</small>。</p></div></div>
+<div class="seg"><p class="o">治吐衄下痢，崩帶腸風，失血過多者，初起未可遽用。年久敗棕尤良。<small>（與發灰同用更良）</small>。</p><div class="tr"><p class="t">治吐血、衄血、下痢，崩漏帶下、腸風，屬於失血過多的；剛起病的不可急著使用。年久的破舊棕片尤其好。<small>（與血餘炭〔髮灰〕同用更好）</small>。</p><p class="ed">〔註〕原文「發灰」即「髮灰」，頭髮燒成的灰。</p></div></div>
+</article>
+<article id="茶">
+<h2>茶 <span>木部 第 51 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#茶">看卡片：茶</a></p>
+<div class="seg gang new"><p class="o">瀉熱，清神，消食</p><div class="tr"><p class="t">瀉熱，清神，消食。</p></div></div>
+<div class="seg new"><p class="o">苦甘微寒。下氣消食，去痰熱，除煩渴，清頭目<small>（得春初生髮之氣，故多肅清上膈之功。《湯液》云：茶苦寒下行，如何是清頭目？《蒙鑑》曰：熱下降，則上自清矣）</small>，</p><div class="tr"><p class="t">味苦甘，性微寒。能下氣消食，去痰熱，除煩渴，使頭目清爽<small>（得到初春生發之氣，所以多有清肅上膈的功效。《湯液本草》說：茶苦寒下行，為什麼能清頭目？《蒙鑑》說：熱下降，上部自然就清爽了）</small>，</p><p class="ed">〔註〕《蒙鑑》為何書未能確認，或為「《蒙筌》」之誤，存疑。</p></div></div>
+<div class="seg"><p class="o">醒昏睡<small>（清神）</small>，解酒食、油膩、燒炙之毒，利大、小便。多飲消脂<small>（最能去油）</small>、寒胃<small>（故濃茶能引吐。</small></p><div class="tr"><p class="t">使昏沉想睡的人清醒<small>（清神）</small>，解酒食、油膩、燒烤食物的毒，通利大、小便。多喝會消脂<small>（最能去油）</small>、使胃寒<small>（所以濃茶能引起嘔吐。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>《千金》療卒頭痛如破，非中冷、中風。由痰、厥氣上衝所致，名厥頭痛，單煮茶恣飲取吐，直吐出膽汁乃已，渴而即瘥）</small>。</p><div class="tr"><p class="t"><small>《千金方》治突然頭痛如裂，不是中寒、中風，而是由痰與厥逆之氣上衝所致，叫厥頭痛，單獨煮茶盡量喝，使他吐，直到吐出膽汁才停，等到口渴就痊癒了）</small>。</p></div></div>
+<div class="seg"><p class="o">酒後飲茶，引入膀胱、腎經，患瘕疝水腫，空心亦忌之<small>（與姜等分濃煎，名薑茶飲，治赤白痢。茶助陰，姜助陽，使寒熱平調。並能消暑、解酒、食毒）</small>。陳、細者良，粗者損人。</p><div class="tr"><p class="t">酒後喝茶，會把酒引入膀胱、腎經，使人患瘕疝、水腫，空腹也忌喝<small>（與薑等分濃煎，叫薑茶飲，治赤白痢。茶助陰，薑助陽，使寒熱調和平衡。又能消暑，解酒毒、食毒）</small>。陳年、細嫩的品質好，粗的對人有損。</p></div></div>
+</article>
+<article id="吳茱萸">
+<h2>吳茱萸 <span>木部 第 52 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#吳茱萸">看卡片：吳茱萸</a></p>
+<div class="seg gang new"><p class="o">燥，去風寒濕，宣，下氣開鬱</p><div class="tr"><p class="t">燥，祛除風寒濕；宣，降氣開鬱。</p></div></div>
+<div class="seg new"><p class="o">辛苦大熱，有小毒。入足太陰<small>（脾）</small>血分，少陰、厥陰<small>（腎、肝）</small>氣分<small>（其氣燥，故專入肝而旁及脾、腎）</small>。潤肝燥脾，溫中下氣，除濕解鬱，去痰殺蟲，開腠理，逐風寒。</p><div class="tr"><p class="t">味辛苦，性大熱，有小毒。入足太陰經<small>（脾）</small>血分，足少陰、足厥陰經<small>（腎、肝）</small>氣分<small>（它的氣燥，所以專入肝經而旁及脾、腎）</small>。能潤肝燥脾，溫中降氣，除濕解鬱，去痰殺蟲，打開腠理，驅逐風寒。</p></div></div>
+<div class="seg new"><p class="o">治厥陰頭痛<small>（仲景用吳茱萸湯）</small>，陰毒腹痛<small>（痛在小腹）</small>，嘔逆吞酸<small>（俗名醋心。亦有吐酸者，宜降火清痰，用吳萸作響導。</small></p><div class="tr"><p class="t">治厥陰頭痛<small>（張仲景用吳茱萸湯）</small>，陰毒腹痛<small>（痛在小腹）</small>，嘔逆吞酸<small>（俗稱醋心。也有吐酸的，宜降火清痰，用吳茱萸作嚮導。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>蔡中丞苦痰飲，率十日一發，頭痛背寒，嘔酸不食。得一方，茯苓、吳萸湯泡七次，等分，蜜丸，名吳仙丹。前、後痰方無此者）</small>，</p><div class="tr"><p class="t"><small>蔡中丞為痰飲所苦，大約每十天發作一次，頭痛、背冷，嘔吐酸水，不能進食。後來得到一個方子，茯苓、用熱水泡過七次的吳茱萸，等分，用蜜做成丸，叫吳仙丹。前後所用的治痰方子，沒有比得上它的）</small>，</p></div></div>
+<div class="seg"><p class="o">痞滿噎膈<small>（胃冷）</small>。食積瀉痢，血痹陰疝，痔疾腸風，腳氣水腫，口舌生瘡<small>（為末，醋調貼足心，過夜便愈，能引熱下行）</small>，衝脈為病，氣逆裡急<small>（宜此主之）</small>。</p><div class="tr"><p class="t">痞滿、噎膈<small>（因胃冷）</small>，食積瀉痢，血痹、陰疝，痔瘡、腸風，腳氣、水腫，口舌生瘡<small>（研末，用醋調和貼在足心，過一夜就痊癒，因為能引熱下行）</small>，衝脈的病變、氣逆裡急<small>（宜用它主治）</small>。</p></div></div>
+<div class="seg"><p class="o">性雖熱，而能引熱下行<small>（段成式言：椒性善下，吳萸性上，似不盡然。寇宗奭曰：此物下氣甚速。東垣曰：濁陰不降，厥氣上逆，膈塞脹滿，非吳萸不可治也。昂按：吳萸辛熱，故性上。氣味俱厚，故善降）</small>，</p><div class="tr"><p class="t">它性質雖熱，卻能引熱下行<small>（段成式說：花椒性善於下行，吳茱萸性向上，似乎不完全如此。寇宗奭說：這東西降氣很快。李東垣說：濁陰不降，厥氣上逆，胸膈阻塞脹滿，非吳茱萸不能治。汪昂按：吳茱萸辛熱，所以性質向上；氣味都濃厚，所以善於下降）</small>，</p></div></div>
+<div class="seg"><p class="o">利大腸壅氣<small>（故治腸風痔痢）</small>，下產後余血<small>（故產後必用之）</small>。然走氣動火，昏目發瘡，血虛有火者禁用。</p><div class="tr"><p class="t">能通利大腸壅滯之氣<small>（所以治腸風、痔瘡、痢疾）</small>，排下產後的餘血<small>（所以產後必定用它）</small>。但它會走散氣、引動火，使眼睛昏花、發生瘡瘍，血虛有火的人禁用。</p></div></div>
+<div class="seg"><p class="o">陳者良。泡去苦烈汁用<small>（須泡數次）</small>。止嘔，黃連水炒。治疝，鹽水炒。治血，醋炒。惡丹參、硝石。</p><div class="tr"><p class="t">存放久的品質好。用水泡去苦烈的汁液後使用<small>（必須泡幾次）</small>。止嘔，用黃連水炒；治疝，用鹽水炒；治血病，用醋炒。惡丹參、硝石。</p></div></div>
+<p class="care"><b>用藥安全</b>吳茱萸有小毒，過量可致劇烈腹痛、嘔吐、腹瀉與視力障礙，孕婦慎用。</p>
+</article>
+<article id="川椒">
+<h2>川椒 <span>木部 第 53 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#川椒">看卡片：川椒</a></p>
+<div class="seg gang new"><p class="o">宣，散寒濕，燥，補火</p><div class="tr"><p class="t">宣，散寒濕；燥，補火。</p></div></div>
+<div class="seg new"><p class="o">辛熱純陽。入肺，發汗散寒，治風寒咳嗽。入脾，暖胃燥濕，消食除脹，治心腹冷痛、吐瀉澼痢、痰飲水腫<small>（《千金方》有人冷氣入陰囊腫滿，生椒擇淨，帛裹著丸囊，厚半寸，須臾熱氣大通，日再易，取消瘥。梅師用桂末塗亦良）</small>；</p><div class="tr"><p class="t">味辛性熱，純陽。入肺經，能發汗散寒，治風寒咳嗽。入脾經，能暖胃燥濕，消食除脹，治心腹冷痛、吐瀉、澼痢、痰飲、水腫<small>（《千金方》載，有人冷氣侵入陰囊而腫脹，用生椒揀淨，以布帛裹著包敷陰囊，厚半寸，不久熱氣便大通，每天換兩次，直到腫消痊癒。梅師方用桂末塗敷，也很好）</small>；</p></div></div>
+<div class="seg"><p class="o">入右腎命門，補火，治腎氣上逆<small>（能下行導火歸元。每日吞三十粒，大能溫補下焦）</small>，陽衰溲數、陰汗泄精<small>（下焦虛寒）</small>。</p><div class="tr"><p class="t">入右腎命門，能補火，治腎氣上逆<small>（能使火下行、歸回本元。每天吞三十粒，大能溫補下焦）</small>，陽氣衰弱而小便頻數、陰部出汗、泄精<small>（下焦虛寒）</small>。</p></div></div>
+<div class="seg"><p class="o">堅齒明目，破血通經，除症安蛔<small>（蟲見椒則伏。仲景蛔厥烏梅丸用之。凡蟲嚼腹痛者，面白唇紅，時發時止）</small>。</p><div class="tr"><p class="t">能使牙齒堅固、眼睛明亮，破血通經，消除癥積，安定蛔蟲<small>（蟲遇到椒就伏下。張仲景治蛔厥的烏梅丸用它。凡是蟲咬而腹痛的，臉色白、嘴唇紅，時發時止）</small>。</p></div></div>
+<div class="seg"><p class="o">殺鬼疰、蟲、魚毒<small>（最殺勞蟲。危氏神授丸。川椒炒出汗，為末，米飲下三錢。有人病傳屍勞，遇異人傳此方，服至二斤，吐出蟲如蛇而安）</small>。</p><div class="tr"><p class="t">能殺鬼疰，解蟲毒、魚毒<small>（最能殺勞蟲。危氏神授丸，用川椒炒到出汗，研末，米湯送服三錢。有人得了傳屍勞，遇到異人傳授這個方子，服到二斤，吐出像蛇的蟲而平安了）</small>。</p><p class="ed">〔註〕「傳屍勞」「勞蟲」指會互相傳染的慢性消耗病，古人認為由蟲所致。</p></div></div>
+<div class="seg"><p class="o">肺、胃素熱者忌服<small>（丹溪曰：食椒既久，則火自水中生，多被其毒也）</small>。</p><div class="tr"><p class="t">肺、胃平素有熱的人忌服<small>（朱丹溪說：吃椒久了，火就從水中生出，許多人受到它的毒害）</small>。</p></div></div>
+<div class="seg"><p class="o">秦產名秦椒，俗名花椒，實稍大；蜀產肉厚皮皺為川椒。閉口者殺人，微炒去汗，搗，去裡面黃殼，取紅用<small>（名椒紅）</small>。得鹽良<small>（入腎）</small>。使杏仁。畏款冬、防風、附子、雄黃、麻仁、涼水<small>（椒乃玉衡星之精，闢疫伏邪，故歲旦飲椒柏酒）</small>。</p><div class="tr"><p class="t">陝西一帶出產的叫秦椒，俗名花椒，果實稍大；四川出產、肉厚皮皺的是川椒。閉口的會毒死人。微炒去汗，搗開，去掉裡面的黃殼，取紅色部分使用<small>（名叫椒紅）</small>。配鹽效果好<small>（能入腎）</small>。以杏仁為使藥。畏款冬花、防風、附子、雄黃、麻仁、涼水<small>（椒是玉衡星的精氣，能辟除疫病、制伏邪氣，所以元旦喝椒柏酒）</small>。</p></div></div>
+<div class="seg new"><p class="o">子，名椒目，苦辛。專行水道，不行穀道。能治水臌，除脹定喘，及腎虛耳鳴。</p><div class="tr"><p class="t">它的種子，叫椒目，味苦辛。專門通行水道，不走腸道。能治水臌，除脹、定喘，以及腎虛耳鳴。</p></div></div>
+</article>
+<article id="胡椒">
+<h2>胡椒 <span>木部 第 54 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#胡椒">看卡片：胡椒</a></p>
+<div class="seg gang new"><p class="o">燥，快膈，消痰</p><div class="tr"><p class="t">燥，使胸膈暢快，消痰。</p></div></div>
+<div class="seg new"><p class="o">辛熱純陽。暖胃快膈，下氣消痰。治寒痰食積，腸滑冷痢，陰毒腹痛，胃寒吐水，牙齒浮熱作痛<small>（合蓽茇散之）</small>。殺一切魚、肉、鱉、蕈<small>（音尋，上聲）</small>毒。</p><div class="tr"><p class="t">味辛性熱，純陽。能溫暖胃、使胸膈暢快，降氣消痰。治寒痰、食積，腸滑冷痢，陰毒腹痛，胃寒吐清水，牙齒浮起發熱作痛<small>（配蓽茇來發散）</small>。解一切魚、肉、鱉、蕈<small>（音尋，讀上聲）</small>的毒。</p></div></div>
+<div class="seg"><p class="o">食料宜之，嗜之者眾。多食損肺，走氣動火，發瘡、痔、臟毒，齒痛目昏。</p><div class="tr"><p class="t">適合作為食物調味，愛吃的人很多。多吃會損傷肺，走散氣、引動火，發生瘡瘍、痔瘡、臟毒，使人牙齒痛、眼睛昏花。</p></div></div>
+<div class="seg new"><p class="o">畢澄茄一類二種，主治略同。</p><div class="tr"><p class="t">蓽澄茄與它同一類而是兩種東西，主治大略相同。</p></div></div>
+</article>
+<article id="蘇木">
+<h2>蘇木 <span>木部 第 55 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#蘇木">看卡片：蘇木</a></p>
+<div class="seg gang new"><p class="o">瀉，行血，解表</p><div class="tr"><p class="t">瀉，行血，解表。</p></div></div>
+<div class="seg new"><p class="o">甘鹹辛涼。入三陰血分。行血去瘀，發散表裡風氣<small>（宜與防風同用）</small>。治產後血暈<small>（《肘後方》：煮汁服。《海藏方》：加乳香，酒服）</small>，脹滿欲死，血痛血瘕，經閉氣壅，癰腫樸傷，排膿止痛。</p><div class="tr"><p class="t">味甘、鹹、辛，性涼。入三陰經血分。能行血去瘀，發散表裡的風氣<small>（宜與防風同用）</small>。治產後血暈<small>（《肘後方》：煮汁服。《海藏方》：加乳香，用酒服）</small>，脹滿得快要死去，瘀血作痛、血瘕，經閉、氣機壅塞，癰腫、撲打損傷，能排膿止痛。</p><p class="ed">〔註〕原文「樸傷」為「撲傷」之誤。</p></div></div>
+<div class="seg"><p class="o">多破血，少和血。出蘇方國，交、愛亦有。忌鐵。</p><div class="tr"><p class="t">用量多則破血，用量少則和血。出產於蘇方國，交州、愛州也有。忌鐵器。</p></div></div>
+<p class="care"><b>用藥安全</b>蘇木能破血，孕婦忌用。</p>
+</article>
+<article id="沉香">
+<h2>沉香 <span>木部 第 56 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#沉香">看卡片：沉香</a></p>
+<div class="seg gang new"><p class="o">重，宣，調氣，補陽</p><div class="tr"><p class="t">重，宣通，調氣，補陽。</p></div></div>
+<div class="seg new"><p class="o">辛苦性溫。諸木皆浮，而沉香獨沉，故能下氣而墜痰涎<small>（怒則氣上，能平則下氣）</small>。能降亦能升，氣香入脾，故能理諸氣而調中<small>（東垣曰：上至天，下至泉，用為使，最相宜）</small>。</p><div class="tr"><p class="t">味辛苦，性溫。各種木頭都會浮起，唯獨沉香會沉，所以能降氣而墜下痰涎<small>（發怒則氣上逆，能平復，氣就下降）</small>。能降也能升，氣味芳香入脾，所以能調理各種氣、調和中焦<small>（李東垣說：上達天，下至泉，用作使藥最為合適）</small>。</p><p class="ed">〔註〕原文「能平則下氣」語意不全，或指能平肝，存疑。</p></div></div>
+<div class="seg"><p class="o">其色黑、體陽，故入右腎命門，暖精助陽。行氣不傷氣，溫中不助火。</p><div class="tr"><p class="t">它顏色黑、本質屬陽，所以入右腎命門，能溫暖精氣、助長陽氣。行氣而不傷氣，溫中而不助火。</p></div></div>
+<div class="seg new"><p class="o">治心腹疼痛，噤口毒痢，症癖邪惡，冷風麻痹，氣痢氣淋。色黑、沉水者良。香甜者性平，辛辣者熱。入湯劑，磨汁用；入丸散，紙裹置懷中，待燥碾之。</p><div class="tr"><p class="t">治心腹疼痛，噤口毒痢，癥癖、邪惡之氣，冷風麻痹，氣痢、氣淋。色黑、能沉水的品質好。香甜的性平，辛辣的性熱。入湯劑，磨汁使用；入丸散，用紙包好放在懷中，等乾燥了再碾碎。</p></div></div>
+<div class="seg"><p class="o">忌火<small>（鷓鴣斑者，名黃沉；如牛角黑者，名黑沉；咀之軟、削之卷者，名黃臘沉，甚難得；浮者，名棧香；半沉者，名煎香；雞骨香雖沉而心空，並不堪用）</small>。</p><div class="tr"><p class="t">忌火<small>（有鷓鴣斑紋的，叫黃沉；像牛角那樣黑的，叫黑沉；咬起來軟、削下來會捲曲的，叫黃臘沉，很難得到；浮在水上的，叫棧香；半沉的，叫煎香；雞骨香雖然下沉但中心是空的；這些都不能用）</small>。</p><p class="ed">〔註〕「並不堪用」是只指雞骨香，或兼指棧香、煎香，原文不明，存疑。</p></div></div>
+</article>
+<article id="檀香">
+<h2>檀香 <span>木部 第 57 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#檀香">看卡片：檀香</a></p>
+<div class="seg gang new"><p class="o">宣，理氣</p><div class="tr"><p class="t">宣通，理氣。</p></div></div>
+<div class="seg new"><p class="o">辛溫。調脾肺，利胸膈，去邪惡，能引胃氣上升，進飲食，為理氣要藥<small>（《內典》云：旃檀塗身，能除熱惱。昂按：內興欲念，亦稱熱惱。蓋諸香多助淫火，惟檀香不然，故釋氏焚之。道書又以檀為俗香，不可以供上真）</small>。</p><div class="tr"><p class="t">味辛性溫。能調和脾肺，通利胸膈，去除邪惡之氣，能引胃氣上升，增進飲食，是理氣的要藥<small>（《內典》〔佛經〕說：用旃檀塗身，能除熱惱。汪昂按：內心興起慾念，也稱為熱惱。大概各種香多助長淫火，只有檀香不會，所以佛家焚燒它。道書卻又認為檀是俗香，不可用來供奉上真）</small>。</p></div></div>
+</article>
+<article id="紫檀">
+<h2>紫檀 <span>木部 第 58 條</span></h2>
+<div class="seg gang new"><p class="o">重，和血</p><div class="tr"><p class="t">重，和血。</p></div></div>
+<div class="seg new"><p class="o">鹹寒。血分之藥。和榮氣，消腫毒，敷金瘡，止血定痛。</p><div class="tr"><p class="t">味鹹性寒。是血分的藥。能調和營氣，消腫毒，敷刀劍創傷，止血定痛。</p></div></div>
+</article>
+<article id="降真香">
+<h2>降真香 <span>木部 第 59 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#降真香">看卡片：降真香</a></p>
+<div class="seg alias new"><p class="o">焚之能降諸真，故名</p><div class="tr"><p class="t">焚燒它能使諸位真仙降臨，所以得名。</p></div></div>
+<div class="seg gang new"><p class="o">宣，辟惡、止血、生肌</p><div class="tr"><p class="t">宣，辟除穢惡，止血，生肌。</p></div></div>
+<div class="seg new"><p class="o">辛溫。辟惡氣怪異，療傷折金瘡，止血定痛，消腫生肌<small>（周崇逐寇被傷，血出不止，敷花芯石散，不效。軍士李高，用紫金藤散敷之，血止痛定，明日結痂無瘢，曾救萬人。紫金藤，即降真香之最佳者也）</small>。</p><div class="tr"><p class="t">味辛性溫。能辟除惡氣怪異，治跌打折傷、刀劍創傷，止血定痛，消腫生肌<small>（周崇追擊賊寇受傷，血流不止，敷花蕊石散沒有效。軍士李高用紫金藤散敷上，血止痛定，第二天就結痂，沒有疤痕，曾救過上萬人。紫金藤，就是降真香中最好的）</small>。</p></div></div>
+</article>
+<article id="丁香">
+<h2>丁香 <span>木部 第 60 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#丁香">看卡片：丁香</a></p>
+<div class="seg gang new"><p class="o">燥，暖胃，補腎</p><div class="tr"><p class="t">燥，暖胃，補腎。</p></div></div>
+<div class="seg new"><p class="o">辛溫純陽。泄肺溫胃，大能療腎，壯陽事，暖陰戶。</p><div class="tr"><p class="t">味辛性溫，純陽。能洩肺、溫胃，大能治療腎病，強壯陽事，溫暖陰戶。</p></div></div>
+<div class="seg"><p class="o">治胃冷壅脹，嘔噦呃逆<small>（丹溪曰：人之陰氣，以胃為養。土傷則木挾相火，直衝清道而上作咳逆。古人以為胃寒，用丁香、柿蒂，不能清痰利氣，惟助火而已。</small></p><div class="tr"><p class="t">治胃寒壅滯作脹，嘔吐、呃逆<small>（朱丹溪說：人的陰氣，依賴胃來滋養。脾胃土受傷，則肝木夾帶相火，直衝清道而上，發作為呃逆。古人以為是胃寒，用丁香、柿蒂，不能清痰利氣，只是助長火而已。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>按：呃逆有痰阻、氣滯、食塞，不得升降者；有火鬱下焦者；有傷寒汗、吐，下後，中氣大虛者；有陽明內熱失下者；有痢疾大下，胃虛而陰火上衝者。</small></p><div class="tr"><p class="t"><small>按：呃逆有因痰阻、氣滯、食塞，氣不能升降的；有火鬱在下焦的；有傷寒經過汗、吐、下以後，中氣大虛的；有陽明內熱而該攻下卻沒有攻下的；有痢疾大瀉，胃虛而陰火上衝的。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>時珍曰：當視虛實陰陽，或泄熱，或降氣，或溫，或補，或吐，或下，可也。古方單用柿蒂，取其苦溫降氣。《濟生》加丁香、生薑，取其開鬱散痰。蓋從治之法，亦嘗有收效者矣。朱氏但執以寒治熱，矯枉之過矣）</small></p><div class="tr"><p class="t"><small>李時珍說：應當看虛實陰陽，或洩熱，或降氣，或溫，或補，或吐，或下，才可以。古方單用柿蒂，是取它苦溫降氣。《濟生方》加丁香、生薑，是取它們開鬱散痰。這是從治的方法，也曾有收到效果的。朱氏只固執於以寒治熱，是矯枉過正了）</small>，</p></div></div>
+<div class="seg"><p class="o">痃癖奔豚，腹痛口臭<small>（丹溪曰：脾有鬱火，溢入肺中，濁氣上行，發為口氣，治以丁香，是揚湯止沸耳，唯香薷甚捷）</small>，腦疳齒䘌，痘瘡胃虛灰白不發。熱證忌用。</p><div class="tr"><p class="t">治痃癖、奔豚，腹痛、口臭<small>（朱丹溪說：脾有鬱火，溢入肺中，濁氣上行，發為口臭，用丁香來治，是揚湯止沸罷了，只有香薷見效很快）</small>，腦疳、齒䘌，痘瘡因胃虛而色灰白、不能透發。熱證忌用。</p></div></div>
+<div class="seg"><p class="o">有雌、雄二種<small>（雌即雞舌香，力大。若用雄，去丁蓋乳子）</small>。畏鬱金火。</p><div class="tr"><p class="t">有雌、雄兩種<small>（雌的就是雞舌香，藥力大。若用雄的，要去掉丁蓋乳子）</small>。畏鬱金、火。</p><p class="ed">〔註〕「丁蓋乳子」指丁香頂端的圓形部分；原文「畏鬱金火」，譯文斷作「畏鬱金、火」。</p></div></div>
+</article>
+<article id="乳香">
+<h2>乳香 <span>木部 第 61 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#乳香">看卡片：乳香</a></p>
+<div class="seg alias new"><p class="o">一名熏陸香</p><div class="tr"><p class="t">又名熏陸香。</p></div></div>
+<div class="seg gang new"><p class="o">宣，活血，伸筋</p><div class="tr"><p class="t">宣通，活血，舒展筋脈。</p></div></div>
+<div class="seg new"><p class="o">香竄入心，苦溫補腎，辛溫通十二經。能去風伸筋<small>（筋不伸者，敷藥加用）</small>，活血調氣，托裡護心<small>（香徹瘡孔，能使毒氣外出，不致內攻）</small>，生肌止痛。</p><div class="tr"><p class="t">芳香走竄入心，苦溫補腎，辛溫能通十二經。能祛風、舒筋<small>（筋不能伸展的，敷藥中加用它）</small>，活血調氣，托裡護心<small>（香氣透徹瘡孔，能使毒氣外出，不致向內攻）</small>，生肌止痛。</p></div></div>
+<div class="seg"><p class="o">治心腹諸痛，口噤耳聾，癰疽瘡腫，產難折傷<small>（皆取其活血止痛）</small>。</p><div class="tr"><p class="t">治心腹各種疼痛，牙關緊閉、耳聾，癰疽瘡腫，難產、跌打折傷<small>（都是取它活血止痛）</small>。</p></div></div>
+<div class="seg"><p class="o">亦治癲狂<small>（以能去風散瘀。靈苑辰砂散，辰砂一兩，乳香、棗仁各五錢，酒下。恣飲沉醉，聽睡一二日勿動，驚醒則不可治。《本事》加人參一兩，名寧志膏）</small>。</p><div class="tr"><p class="t">也治癲狂<small>（因為它能祛風散瘀。《靈苑方》的辰砂散，辰砂一兩，乳香、酸棗仁各五錢，用酒送下。盡量喝到大醉，任他睡一、兩天，不要驚動，若驚醒就不能治了。《本事方》加人參一兩，叫寧志膏）</small>。</p></div></div>
+<div class="seg"><p class="o">出諸番。如乳頭、明透者良<small>（市人多以楓香偽之）</small>。性黏難研，水飛過，用缽坐熱水中研之，或用燈心同研則易細。</p><div class="tr"><p class="t">出產於外國各地。形如乳頭、明亮透澈的品質好<small>（市面上的人多用楓香假冒）</small>。性黏，難以研細，要用水飛過，用研缽放在熱水中研磨，或與燈心草同研，就容易研細。</p></div></div>
+<p class="care"><b>用藥安全</b>乳香活血，孕婦忌用。文中辰砂散的辰砂〔硃砂〕含汞，有毒，且以酒灌醉送服，不可仿用。</p>
+</article>
+<article id="沒藥">
+<h2>沒藥 <span>木部 第 62 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#沒藥">看卡片：沒藥</a></p>
+<div class="seg gang new"><p class="o">宣，散瘀，定痛</p><div class="tr"><p class="t">宣通，散瘀，定痛。</p></div></div>
+<div class="seg new"><p class="o">苦平<small>（《經疏》云：應兼辛）</small>。入十二經。散結氣，通滯血，消腫定痛生肌<small>（寇宗奭曰：血滯則氣壅，氣壅則經絡滿急，故腫且痛）</small>，補心膽虛，肝血不足<small>（推陳致新，能生好血）</small>。</p><div class="tr"><p class="t">味苦性平<small>（《本草經疏》說：應該兼有辛味）</small>。入十二經。能散結氣，通滯血，消腫、定痛、生肌<small>（寇宗奭說：血滯則氣壅塞，氣壅塞則經絡滿脹急迫，所以又腫又痛）</small>，補心膽虛、肝血不足<small>（去除陳舊、促成新生，能生好血）</small>。</p></div></div>
+<div class="seg new"><p class="o">治金瘡杖瘡<small>（血肉受傷，故瘀而發熱作痛）</small>，惡瘡痔漏，翳暈目赤<small>（肝經血熱）</small>，產後血氣痛，破症墮胎<small>（乳香活血，沒藥散血，皆能消腫止痛生肌，故每兼用。瘡疽已潰者忌用，膿多者勿敷）</small>。</p><div class="tr"><p class="t">治刀劍創傷、杖打創傷<small>（血肉受傷，所以瘀滯而發熱作痛）</small>，惡瘡、痔瘡、瘻管，眼生翳膜、目昏目赤<small>（肝經血熱）</small>，產後血氣痛，能破癥、墮胎<small>（乳香活血，沒藥散血，都能消腫、止痛、生肌，所以常常一起使用。瘡疽已潰破的忌用，膿多的不要敷）</small>。</p></div></div>
+<div class="seg"><p class="o">出諸南番。赤色、類於琥珀者良。主治與乳香同。</p><div class="tr"><p class="t">出產於南方各國。色紅、像琥珀的品質好。主治與乳香相同。</p></div></div>
+<p class="care"><b>用藥安全</b>沒藥能破血、墮胎，孕婦忌用。</p>
+</article>
+<article id="楓脂香">
+<h2>楓脂香 <span>木部 第 63 條</span></h2>
+<div class="seg alias new"><p class="o">即白膠香</p><div class="tr"><p class="t">就是白膠香。</p></div></div>
+<div class="seg gang new"><p class="o">宣，調氣血</p><div class="tr"><p class="t">宣通，調和氣血。</p></div></div>
+<div class="seg new"><p class="o">苦平。活血解毒，止痛生肌。治血衄咯血，齒痛風疹，癰疽金瘡。外科要藥。色白微黃，能亂乳香，功頗相近。</p><div class="tr"><p class="t">味苦性平。能活血解毒，止痛生肌。治衄血、咯血，齒痛、風疹，癰疽、刀劍創傷。是外科的要藥。顏色白而微黃，能混充乳香，功效也頗相近。</p></div></div>
+</article>
+<article id="冰片">
+<h2>冰片 <span>木部 第 64 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#冰片">看卡片：冰片</a></p>
+<div class="seg alias new"><p class="o">一名龍腦香</p><div class="tr"><p class="t">又名龍腦香。</p></div></div>
+<div class="seg gang new"><p class="o">宣，通竊，散火</p><div class="tr"><p class="t">宣，通竅，散火。</p><p class="ed">〔註〕原文「通竊」為「通竅」之誤。</p></div></div>
+<div class="seg new"><p class="o">辛溫。香竄善走能散，先入肺，傳於心脾而透骨，通諸竅，散鬱火。治驚癇痰迷<small>（東垣曰：風病在骨髓者宜之。若在血脈肌肉，反能引風入骨，如油入面）</small>，</p><div class="tr"><p class="t">味辛性溫。芳香走竄，善於走動，能發散，先入肺，再傳到心、脾而透入骨，通利各個孔竅，散鬱火。治驚癇、痰迷<small>（李東垣說：風病在骨髓的適合使用。若病在血脈、肌肉，反而能把風引入骨中，像油滲進麵裡一樣）</small>，</p></div></div>
+<div class="seg"><p class="o">目赤膚翳<small>（乳調日點數次。王節齋曰：冰片大辛熱，用之點眼，取其拔出火邪。蓋火鬱發之，從治法也。世人誤以為寒，而常用之。遂致積熱害目，故云眼不點不瞎者，此也）</small>，</p><div class="tr"><p class="t">目赤、翳膜<small>（用乳汁調和，每天點幾次。王節齋說：冰片大辛大熱，用來點眼，是取它拔出火邪。這是火鬱就要發散它，屬於從治的方法。世人誤以為它性寒而經常使用，結果造成積熱傷害眼睛，所以說「眼不點不瞎」，就是這個道理）</small>，</p></div></div>
+<div class="seg"><p class="o">耳聾鼻息<small>（鼻中息肉，點之自入，皆通竅之功）</small>，喉痹舌出<small>（散火）</small>，骨痛齒痛<small>（治骨）</small>，痘陷<small>（豬心血作引，酒服或紫草湯服，引入心經能發之）</small>產難，三蟲五痔<small>（王綸曰：世人誤以為寒，不知辛散性甚，似乎涼耳。諸香皆屬陽，豈有香之至者，而反寒乎？</small></p><div class="tr"><p class="t">耳聾、鼻息肉<small>（鼻中的息肉，點上它自然縮入，都是通竅的功效）</small>，喉痹、舌頭伸出<small>（散火）</small>，骨痛、齒痛<small>（治骨）</small>，痘瘡內陷<small>（用豬心血作引，酒送服，或用紫草湯送服，引入心經能使痘發出）</small>，難產，三蟲、五痔<small>（王綸說：世人誤以為它性寒，不知道它辛散的性質很強，才好像是涼的。各種香都屬陽，哪有香到極點的東西，反而是寒的呢？</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>昂幼時曾問家叔建侯公云：姜性何如？叔曰：體熱而用涼。蓋味辛者多熱，然辛熱必借辛以散之，風熱散則涼矣。此即本草所云冰片性寒之義，向未有發明之者，附記於此）</small>。</p><div class="tr"><p class="t"><small>汪昂我幼年時曾問家叔建侯公：薑的藥性如何？叔父說：本體是熱的，而作用是涼的。因為味辛的東西多屬熱，但辛熱的病必須借助辛味來發散，風熱散了，就涼了。這就是本草所說冰片性寒的意思，一向沒有人闡發明白，附記在這裡）</small>。</p></div></div>
+<div class="seg"><p class="o">出南番，云是老杉脂。以白如冰、作梅花片者良<small>（以杉木炭養之則不耗，今人多以樟腦升打亂之）</small>。</p><div class="tr"><p class="t">出產於南方外國，據說是老杉樹的樹脂。以白如冰、呈梅花片狀的品質好<small>（用杉木炭養護，就不會耗損，現在的人多用樟腦升煉來混充）</small>。</p></div></div>
+<p class="care"><b>用藥安全</b>冰片不可大量內服，孕婦慎用。</p>
+</article>
+<article id="樟腦">
+<h2>樟腦 <span>木部 第 65 條</span></h2>
+<div class="seg gang new"><p class="o">宣，通竅，除濕</p><div class="tr"><p class="t">宣，通竅，除濕。</p></div></div>
+<div class="seg new"><p class="o">辛熱香竄，能於水中發火<small>（置水中焰益熾）</small>。通關利滯，除濕殺蟲。置鞋中去腳氣<small>（《集要》曰：和烏頭為末，醋丸彈子大，置足心，微火烘之，汗出為效）</small></p><div class="tr"><p class="t">味辛性熱，芳香走竄，能在水中發火<small>（放在水中，火焰更熾盛）</small>。能通利關竅、消除壅滯，除濕殺蟲。放在鞋中能去腳氣<small>（《集要》說：和烏頭研末，用醋做成彈子大的丸，放在足心，用微火烘烤，汗出就有效）</small>，</p></div></div>
+<div class="seg"><p class="o">薰衣篋，闢疰蟲。以樟木切片，浸水煎成。升打得法，能亂冰片。</p><div class="tr"><p class="t">薰衣箱，能驅除蛀蟲。把樟木切片，浸水煎煮而成。升煉得法，能混充冰片。</p><p class="ed">〔註〕原文「疰蟲」疑為「蛀蟲」之誤，譯文依「蛀蟲」。</p></div></div>
+<p class="care"><b>用藥安全</b>樟腦有毒，誤服可致噁心嘔吐、抽搐，甚至死亡，不可內服；孕婦、嬰幼兒與蠶豆症患者忌用。文中的烏頭也有劇毒。</p>
+</article>
+<article id="蘇合香">
+<h2>蘇合香 <span>木部 第 66 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#蘇合香">看卡片：蘇合香</a></p>
+<div class="seg gang new"><p class="o">宣，通竅，辟惡</p><div class="tr"><p class="t">宣，通竅，辟除穢惡。</p></div></div>
+<div class="seg new"><p class="o">甘溫走竄。通竅開鬱，闢一切不正之氣，殺精鬼。出諸番。合眾香之汁煎成。以筋挑起，懸絲不斷者真。</p><div class="tr"><p class="t">味甘性溫，走竄。能通竅開鬱，辟除一切不正之氣，驅除精怪鬼魅。出產於外國各地。是會合多種香的汁液煎煮而成。用筷子挑起，懸成細絲而不斷的是真品。</p><p class="ed">〔註〕原文「筋」疑為「箸」之誤，箸即筷子。</p></div></div>
+</article>
+<article id="血竭">
+<h2>血竭 <span>木部 第 67 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#血竭">看卡片：血竭</a></p>
+<div class="seg gang new"><p class="o">補，和血，斂瘡</p><div class="tr"><p class="t">補，和血，收斂瘡口。</p></div></div>
+<div class="seg new"><p class="o">甘鹹。色赤入血分。補心包、肝血不足，專除血痛，散瘀生新，為和血之聖藥。治內傷血聚，金瘡折跌，瘡口不合，止痛生肌。</p><div class="tr"><p class="t">味甘鹹。顏色紅，入血分。能補心包、肝血的不足，專除血分的疼痛，散瘀血、生新血，是和血的聖藥。治內傷瘀血積聚，刀劍創傷、跌打骨折，瘡口不合，能止痛生肌。</p></div></div>
+<div class="seg"><p class="o">性急，不可多使，引膿<small>（血竭單入血分、乳香、沒藥兼入氣分，皆木脂也）</small>。</p><div class="tr"><p class="t">性質峻急，不可多用，會引生膿液<small>（血竭單入血分，乳香、沒藥兼入氣分，都是樹木的脂液）</small>。</p></div></div>
+<div class="seg"><p class="o">出南番。色赤，以染透指甲者為真<small>（假者是海母血，味大咸，有腥氣）</small>。單碾用<small>（同眾藥搗，則作塵飛）</small>。</p><div class="tr"><p class="t">出產於南方外國。色紅，用它染色能透入指甲的是真品<small>（假的是海母血，味道很鹹，有腥氣）</small>。單獨碾磨使用<small>（與其他藥一起搗，就會化成粉塵飛散）</small>。</p></div></div>
+</article>
+<article id="阿魏">
+<h2>阿魏 <span>木部 第 68 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#阿魏">看卡片：阿魏</a></p>
+<div class="seg gang new"><p class="o">瀉，消積，殺蟲</p><div class="tr"><p class="t">瀉，消積，殺蟲。</p></div></div>
+<div class="seg new"><p class="o">辛平<small>（一日溫）</small>。入脾胃。消肉積，殺細蟲，去臭氣<small>（諺曰：黃芩無假，阿魏無真。劉純曰：阿魏無真卻有真，臭而止臭是為珍）</small>，解蕈菜，自死牛馬肉毒。</p><div class="tr"><p class="t">味辛性平<small>（一說性溫）</small>。入脾、胃經。能消肉積，殺細小的蟲，去臭氣<small>（諺語說：黃芩沒有假的，阿魏沒有真的。劉純說：阿魏說是沒有真的，卻也有真的，本身臭而能止臭的就是珍品）</small>，解蕈菜與自行死亡的牛馬肉的毒。</p><p class="ed">〔註〕原文「一日溫」為「一曰溫」之誤。</p></div></div>
+<div class="seg"><p class="o">治心腹冷痛、瘧痢<small>（瘧痢多由積滯而起）</small>，傳屍、疳勞疰蟲。出西番。木脂熬成，極臭。試取少許，安銅器一宿，沾處白如銀，汞者真<small>（人多以胡蒜白贗之）</small>。用缽研細，熱酒器上熏過入藥。</p><div class="tr"><p class="t">治心腹冷痛、瘧疾、痢疾<small>（瘧、痢多由積滯而起）</small>，傳屍、疳勞、疰蟲。出產於西方外國。由樹脂熬成，極臭。取少許試放在銅器上一夜，沾到的地方白得像銀、汞的是真品<small>（人們多用大蒜假冒）</small>。用研缽研細，在熱酒器上熏過後入藥。</p></div></div>
+<p class="care"><b>用藥安全</b>阿魏孕婦忌用。</p>
+</article>
+<article id="蘆薈">
+<h2>蘆薈 <span>木部 第 69 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#蘆薈">看卡片：蘆薈</a></p>
+<div class="seg gang new"><p class="o">瀉熱，殺蟲</p><div class="tr"><p class="t">瀉熱，殺蟲。</p></div></div>
+<div class="seg new"><p class="o">大苦大寒。功專清熱殺蟲，涼肝明目，鎮心除煩。治小兒驚癇五疳，敷䘌齒濕癬<small>（甘草末和敷）</small>，吹鼻殺腦疳，除鼻癢。小兒脾胃虛寒作瀉者勿服。</p><div class="tr"><p class="t">味大苦，性大寒。功效專在清熱殺蟲，涼肝明目，鎮心除煩。治小兒驚癇、五疳，敷治齒䘌、濕癬<small>（用甘草末調和敷上）</small>，吹鼻能殺腦疳的蟲，除鼻癢。小兒脾胃虛寒而腹瀉的不要服。</p></div></div>
+<div class="seg"><p class="o">出波斯國。木脂也，味苦、色綠者真。</p><div class="tr"><p class="t">出產於波斯國。是樹木的脂液，味苦、色綠的是真品。</p></div></div>
+<p class="care"><b>用藥安全</b>蘆薈能峻瀉，過量可致劇烈腹痛、腹瀉，孕婦忌用。</p>
+</article>
+<article id="胡桐淚">
+<h2>胡桐淚 <span>木部 第 70 條</span></h2>
+<div class="seg gang new"><p class="o">瀉熱，殺蟲</p><div class="tr"><p class="t">瀉熱，殺蟲。</p></div></div>
+<div class="seg new"><p class="o">苦能殺蟲，咸能入胃軟堅，大寒能除熱。治咽喉熱痛<small>（磨掃取涎）</small>，齒䘌風疳，瘰癧結核<small>（蘇頌曰：古方稀用，今口齒家，多用為要藥）</small>。</p><div class="tr"><p class="t">苦味能殺蟲，鹹味能入胃、軟化堅硬，大寒能除熱。治咽喉熱痛<small>（磨汁掃塗，使痰涎流出）</small>，齒䘌、風疳，瘰癧、結核<small>（蘇頌說：古方很少用，現在的口齒科多用它作要藥）</small>。</p><p class="ed">〔註〕這裡的「結核」指皮下的核狀腫塊，不等於現代的結核病。</p></div></div>
+<div class="seg"><p class="o">出涼肅。乃胡桐脂，入土得斥鹵之氣結成，如小石片，木淚狀如膏油。</p><div class="tr"><p class="t">出產於涼州、肅州。是胡桐的樹脂，流入土中，得到鹽鹼之氣凝結而成，像小石片；木上的淚液，形狀如膏油。</p></div></div>
+</article>
+<article id="蕪夷">
+<h2>蕪夷 <span>木部 第 71 條</span></h2>
+<div class="seg gang new"><p class="o">宣，散風濕，瀉，消積，殺蟲</p><div class="tr"><p class="t">宣，散風濕；瀉，消積，殺蟲。</p></div></div>
+<div class="seg new"><p class="o">辛散滿，苦殺蟲，溫燥濕化食<small>（諸蟲皆因濕而生，氣食皆因寒而滯）</small>。祛五臟、皮膚、肢節風濕，心腹積冷，症痛鱉瘕<small>（《直指方》云：嗜酒人，血入於酒為酒鱉；多氣人，血入於氣為氣鱉；虛勞人，敗血雜痰為血鱉。</small></p><div class="tr"><p class="t">辛味能散脹滿，苦味能殺蟲，溫性能燥濕化食<small>（各種蟲都因濕而生，氣與食都因寒而停滯）</small>。能祛除五臟、皮膚、肢節的風濕，治心腹冷積，癥痛、鱉瘕<small>（《直指方》說：嗜酒的人，血進入酒中，成為酒鱉；多氣的人，血進入氣中，成為氣鱉；虛勞的人，敗血夾雜痰，成為血鱉。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>如蟲之行，上侵人咽，下蝕人肛，或附脅背，或隱胸腹。惟用蕪夷炒，兼暖胃、理氣、益血之藥，乃可殺之）</small>，</p><div class="tr"><p class="t"><small>它像蟲一樣爬行，向上侵犯人的咽喉，向下侵蝕人的肛門，或附在脅、背，或隱藏在胸、腹。只有用炒蕪荑，兼用暖胃、理氣、益血的藥，才可以殺死它）</small>，</p><p class="ed">〔註〕藥名今通作「蕪荑」。「鱉瘕」是古人對腹中能移動的硬塊的稱呼。</p></div></div>
+<div class="seg"><p class="o">痔瘻瘡癬，小兒驚疳冷痢<small>（得訶子、豆蔻良）</small>，胃中有蟲，食即作痛<small>（和麵炒黃為末，米飲下）</small>。形類榆莢。陳久、氣膻者良。</p><div class="tr"><p class="t">治痔瘡、瘻管、瘡癬，小兒驚風疳積、冷痢<small>（配訶子、豆蔻效果好）</small>，胃中有蟲、吃東西就作痛<small>（與麵粉一起炒黃，研末，用米湯送下）</small>。形狀像榆莢。存放久、氣味羶的品質好。</p></div></div>
+</article>
+<article id="沒石子">
+<h2>沒石子 <span>木部 第 72 條</span></h2>
+<div class="seg gang new"><p class="o">澀精，外用染須</p><div class="tr"><p class="t">澀精，外用可染鬍鬚。</p></div></div>
+<div class="seg new"><p class="o">苦溫入腎。須精固氣，收陰汗，烏鬚髮。出大食諸番。顆小、紋細者佳。炒研用，蟲食成孔者揀去。忌銅、鐵器。</p><div class="tr"><p class="t">味苦性溫，入腎經。能澀精固氣，收斂陰部的汗，使鬚髮變黑。出產於大食等外國。顆粒小、紋路細的品質好。炒過研末使用，被蟲蛀成孔的要揀去。忌銅、鐵器。</p><p class="ed">〔註〕原文「須精固氣」，「須」疑為「澀」之誤，譯文依「澀」。</p></div></div>
+</article>
+<article id="衛矛">
+<h2>衛矛 <span>木部 第 73 條</span></h2>
+<div class="seg alias new"><p class="o">一名鬼箭羽</p><div class="tr"><p class="t">又名鬼箭羽。</p></div></div>
+<div class="seg gang new"><p class="o">瀉，破血</p><div class="tr"><p class="t">瀉，破血。</p></div></div>
+<div class="seg new"><p class="o">苦寒<small>（時珍曰：酸澀）</small>。破陳血，通經落胎，殺蟲祛祟。干有三羽，葉似野茶。酥炙用。</p><div class="tr"><p class="t">味苦性寒<small>（李時珍說：味酸澀）</small>。能破除陳舊瘀血，通經、墮胎，殺蟲、驅除邪祟。枝幹上有三片羽狀的薄翅，葉子像野茶。用酥油炙過使用。</p></div></div>
+<p class="care"><b>用藥安全</b>衛矛能破血、墮胎，孕婦忌用。</p>
+</article>
+<article id="漆">
+<h2>漆 <span>木部 第 74 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#乾漆">看卡片：乾漆</a></p>
+<div class="seg gang new"><p class="o">瀉，破血，消積，殺蟲</p><div class="tr"><p class="t">瀉，破血，消積，殺蟲。</p></div></div>
+<div class="seg new"><p class="o">辛溫有毒。功專行血殺蟲，削年深堅結之積滯<small>（丹溪曰：漆性急而飛補，用之中節，積滯去後，補性內行，人不知也）</small>，破日久凝結之瘀血<small>（能化瘀血為水）</small>，續筋骨絕傷<small>（損傷必有瘀血停滯）</small>。</p><div class="tr"><p class="t">味辛性溫，有毒。功效專在行血殺蟲，削除多年深固堅硬的積滯<small>（朱丹溪說：漆性質急而能飛快地補益，用得恰到好處，積滯除去之後，補的作用便在體內運行，只是人們不知道）</small>，破除日久凝結的瘀血<small>（能把瘀血化為水）</small>，接續筋骨的斷傷<small>（損傷必有瘀血停滯）</small>。</p></div></div>
+<div class="seg"><p class="o">治傳屍勞瘵，瘕疝蛔蟲。炒令煙盡入藥，或燒存性，用半夏為使。畏川椒、紫蘇、雞子、蟹<small>（漆得蟹而成水）</small>。</p><div class="tr"><p class="t">治傳屍、勞瘵，瘕疝、蛔蟲。炒到煙散盡後入藥，或燒存性，以半夏為使藥。畏川椒、紫蘇、雞蛋、蟹<small>（漆遇到蟹就化成水）</small>。</p></div></div>
+<p class="care"><b>用藥安全</b>生漆有毒，接觸或服用都可引起嚴重過敏，對漆過敏者禁用；又能破血，孕婦忌用。</p>
+</article>
+<article id="巴豆">
+<h2>巴豆 <span>木部 第 75 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#巴豆">看卡片：巴豆</a></p>
+<div class="seg gang new"><p class="o">大燥，大瀉</p><div class="tr"><p class="t">大燥，大瀉。</p></div></div>
+<div class="seg new"><p class="o">辛熱有大毒。生猛而熟少緩。可升可降，能止能行，開竅宣滯，去臟腑沉寒，最為斬關奪門之將。</p><div class="tr"><p class="t">味辛性熱，有大毒。生的峻猛，熟的稍為和緩。可升可降，能止能行，開通孔竅、宣散壅滯，去除臟腑沉積的寒邪，最稱得上是斬關奪門的猛將。</p></div></div>
+<div class="seg"><p class="o">破痰癖血瘕，氣痞食積，生冷硬物所傷，大腹水腫，瀉痢驚癇，口喎耳聾，牙痛喉痹<small>（纏喉急痹，緩治則死。用解毒丸，雄黃一兩，鬱金一錢，巴豆十四粒，去皮油，為丸。每服五分，津嚥下。雄黃破結氣，鬱金散惡血，巴豆下稠涎，然系厲劑，不可輕用。</small></p><div class="tr"><p class="t">能破除痰癖、血瘕，氣痞、食積，治生冷硬物所傷，腹大水腫，瀉痢、驚癇，口眼歪斜、耳聾，牙痛、喉痹<small>（纏喉急痹，治得慢就會死。用解毒丸，雄黃一兩，鬱金一錢，巴豆十四粒，去掉皮和油，做成丸。每次服五分，用唾液嚥下。雄黃能破結氣，鬱金能散惡血，巴豆能瀉下稠涎，但這是猛烈的方劑，不可輕易使用。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>或用紙拈蘸巴豆油，燃火刺喉；或搗巴豆，綿裹，隨左、右納鼻中，吐出惡涎，紫血即寬。鼻雖小，生瘡無礙）</small>。</p><div class="tr"><p class="t"><small>或用紙捻蘸巴豆油，點火後刺喉；或把巴豆搗爛，用棉裹著，依左、右側塞入鼻中，吐出惡涎、紫血，立即寬鬆。鼻子雖然會生小瘡，也不妨礙）</small>。</p></div></div>
+<div class="seg"><p class="o">其毒性又能解毒、殺蟲，療瘡瘍、蛇蠍諸毒。峻用大可劫病，微用亦可和中。通經爛胎<small>（巴豆稟火烈之氣，爛人肌肉。試以少許擦皮膚，即發一泡，況腸胃耶，不可輕用。</small></p><div class="tr"><p class="t">它的毒性又能解毒、殺蟲，治瘡瘍和蛇、蠍等各種毒。大量峻用可以強力祛病，微量使用也可以調和中焦。能通經、墮胎<small>（巴豆稟受火烈之氣，會腐爛人的肌肉。試用少許擦在皮膚上，立即起一個水泡，何況是腸胃呢，不可輕易使用。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>王好古曰：去心、皮膜、油，生用，為急治水穀道路之劑。炒去煙、令紫黑用。為緩治消堅磨積之劑。可以通暢，可以止瀉，世所不知也。</small></p><div class="tr"><p class="t"><small>王好古說：去掉心、皮膜、油，生用，是急治、疏通水穀道路的藥；炒到煙散盡、使它變成紫黑色使用，是緩治、消磨堅積的藥。可以用來通暢，也可以用來止瀉，這是世人不知道的。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>時珍曰：一婦年六十餘，溏瀉五載，犯生冷油膩肉食，即作痛，服升澀藥，瀉反甚，脈沉而滑，此乃脾胃久傷，積冷凝滯。法當以熱下之。用臘匱巴豆丸五十粒，服二日，不利而愈。自是每用治瀉痢，愈者近百人）</small>。</p><div class="tr"><p class="t"><small>李時珍說：有一位婦人六十多歲，大便溏瀉五年，吃了生冷、油膩、肉食，就腹痛，服升提、收澀的藥，瀉得反而更厲害，脈沉而滑，這是脾胃久傷，冷積凝滯，依法應當用熱藥攻下。用蠟匱巴豆丸五十粒，服了兩天，沒有腹瀉而痊癒。從此常用它治瀉痢，治好的將近百人）</small>。</p></div></div>
+<div class="seg"><p class="o">一名剛子<small>（雷斆曰：緊小、色黃者為巴，三稜、色黑者為豆，小而兩頭尖者為剛子。剛子殺人。時珍曰：此說殊乖。蓋緊小者為雌，有稜及兩頭尖者是雄，雄者更峻耳。用之得宜，皆有功力。</small></p><div class="tr"><p class="t">又名剛子<small>（雷斅說：緊實細小、色黃的是巴，有三稜、色黑的是豆，小而兩頭尖的是剛子。剛子會毒死人。李時珍說：這說法很不對。其實緊實細小的是雌的，有稜以及兩頭尖的是雄的，只是雄的更峻猛罷了。用得適宜，都有功效。</small></p></div></div>
+<div class="seg"><p class="o"><small>不去膜則傷胃，不去心則作嘔。《藏器》法連白膜服）</small>。或用谷、用仁、用油、生用、炒用、醋煮燒存性用。研去油，名巴豆霜。</p><div class="tr"><p class="t"><small>不去膜就會傷胃，不去心就會使人嘔吐。陳藏器的方法是連白膜一起服）</small>。或用殼、用仁、用油，或生用、炒用、用醋煮、燒存性使用。研磨去油，叫巴豆霜。</p><p class="ed">〔註〕原文「用谷」，「谷」為「殼」之誤。</p></div></div>
+<div class="seg"><p class="o">芫花為使。畏大黃、黃連、涼水<small>（中其毒者，以此解之，或黑豆、綠豆汁亦佳）</small>。得火良。</p><div class="tr"><p class="t">以芫花為使藥。畏大黃、黃連、涼水<small>（中了它的毒，用這些來解，或用黑豆、綠豆汁也很好）</small>。配火效果好。</p></div></div>
+<div class="seg new"><p class="o">巴豆油作紙拈燃火，吹息，或熏鼻，或刺喉，能行惡涎惡血。治中風中惡，痰厥氣厥，喉痹不通，一切急病<small>（大黃、巴豆，同為峻下之劑。但大黃性寒，腑病多熱者宜之。巴豆性熱，臟病多寒者宜之。</small></p><div class="tr"><p class="t">巴豆油做成紙捻，點火後吹熄，或熏鼻，或刺喉，能行除惡涎、惡血。治中風、中惡，痰厥、氣厥，喉痹不通，一切急病<small>（大黃、巴豆，同是峻下的藥。但大黃性寒，腑病多熱的適用；巴豆性熱，臟病多寒的適用。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>故仲景治傷寒傳裡多熱者，多用大黃；東垣治五積屬臟者，多用巴豆。與大黃同服，反不瀉人）</small>。</p><div class="tr"><p class="t"><small>所以張仲景治傷寒傳裡而多熱的，多用大黃；李東垣治五積屬於臟的，多用巴豆。巴豆與大黃同服，反而不會使人腹瀉）</small>。</p></div></div>
+<p class="care"><b>用藥安全</b>巴豆有大毒，巴豆油少量即可引起劇烈腹瀉、脫水，甚至死亡，並會使皮膚、黏膜起泡潰爛，孕婦禁用。原文以巴豆刺喉、塞鼻及內服的方法與解毒之法，均不可自行試用；解毒丸中的雄黃含砷，也有毒。</p>
+</article>
+<article id="大風子">
+<h2>大風子 <span>木部 第 76 條</span></h2>
+<div class="seg gang new"><p class="o">燥痰，外用治瘡</p><div class="tr"><p class="t">燥痰，外用治瘡。</p></div></div>
+<div class="seg new"><p class="o">辛熱有毒。取油治瘡癬疥癩，有殺蟲劫毒之功<small>（丹溪曰：粗工治大風病，佐以大風油，殊不知此物性熱，有燥痰之功而傷血，至有病將愈而先失明者）</small>。</p><div class="tr"><p class="t">味辛性熱，有毒。取它的油治瘡癬、疥癩，有殺蟲、攻毒的功效<small>（朱丹溪說：平庸的醫生治大風病，佐用大風油，全然不知這東西性熱，有燥痰的功效卻會傷血，以致有病將好而眼睛先失明的）</small>。</p><p class="ed">〔註〕「大風病」即癘風，今稱漢生病。</p></div></div>
+<div class="seg"><p class="o">出南番。子中有仁，白色，久則油黃，不可用。入丸藥，壓去油。</p><div class="tr"><p class="t">出產於南方外國。子中有仁，白色，存放久了就泛油變黃，不能使用。入丸藥時，要壓榨去油。</p></div></div>
+<p class="care"><b>用藥安全</b>大風子有毒，內服可致噁心嘔吐、頭暈，並可損傷肝腎，孕婦忌用。</p>
+</article>
+<article id="荊瀝">
+<h2>荊瀝 <span>木部 第 77 條</span></h2>
+<div class="seg gang new"><p class="o">宣通經絡，滑痰瀉熱</p><div class="tr"><p class="t">宣通經絡，使痰滑利，瀉熱。</p></div></div>
+<div class="seg new"><p class="o">甘平。除風熱，化痰涎，開經絡，行血氣。治中風失音，驚癇痰迷，眩暈煩悶，消渴熱痢，為去風化痰妙藥。</p><div class="tr"><p class="t">味甘性平。能除風熱，化痰涎，開通經絡，運行血氣。治中風失音，驚癇、痰迷，眩暈、煩悶，消渴、熱痢，是祛風化痰的妙藥。</p></div></div>
+<div class="seg"><p class="o">氣虛、食少者忌之<small>（《延年秘錄》云：熱多用竹瀝，寒多用荊瀝。丹溪曰：虛痰用竹瀝，實痰用荊瀝，並宜薑汁助送，則不凝滯）</small>。</p><div class="tr"><p class="t">氣虛、食量少的人忌用<small>（《延年祕錄》說：熱多的用竹瀝，寒多的用荊瀝。朱丹溪說：虛痰用竹瀝，實痰用荊瀝，都宜用薑汁幫助送服，就不會凝滯）</small>。</p></div></div>
+<div class="seg new"><p class="o">牡荊俗名黃荊，截取尺余，架磚上，中間火炙，兩頭承取汁用。</p><div class="tr"><p class="t">牡荊俗名黃荊，截取一尺多長，架在磚上，中間用火烤，從兩頭承接流出的汁液使用。</p></div></div>
+</article>
+<article id="竹瀝">
+<h2>竹瀝 <span>木部 第 78 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#竹瀝">看卡片：竹瀝</a></p>
+<div class="seg gang new"><p class="o">瀉火，滑痰，潤燥</p><div class="tr"><p class="t">瀉火，使痰滑利，潤燥。</p></div></div>
+<div class="seg new"><p class="o">甘寒而滑。消風降火，潤燥行痰，養血益陰<small>（竹之有瀝，猶人之有血也。故能補陰清火）</small>。利竅明目。</p><div class="tr"><p class="t">味甘性寒而滑。能消風降火，潤燥行痰，養血益陰<small>（竹有瀝，就像人有血一樣。所以能補陰清火）</small>。能通利孔竅、明目。</p></div></div>
+<div class="seg new"><p class="o">治中風口噤，痰迷大熱，風痙癲狂，煩悶<small>（《產乳》方：妊娠苦煩名子煩，竹瀝不限多少細服。梅師加茯苓煎）</small>消渴，血虛自汗。然寒胃滑腸、有寒濕者勿服<small>（《經疏》曰：中風要藥。凡中風未有不因陰虛火旺、痰熱壅結所致，如果外來風邪，安得復用此寒滑之藥治之哉！</small></p><div class="tr"><p class="t">治中風牙關緊閉，痰迷大熱，風痙、癲狂，煩悶<small>（《產乳》的方子：懷孕時苦於心煩，叫子煩，用竹瀝不限多少，慢慢少量服用。梅師方加茯苓煎）</small>，消渴，血虛自汗。但它會使胃寒、腸滑，有寒濕的人不要服<small>（《本草經疏》說：它是治中風的要藥。中風沒有不是因陰虛火旺、痰熱壅結所致的，如果是外來的風邪，怎麼能再用這種寒滑的藥來治呢！</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>丹溪曰：痰在經絡、四肢、皮里、膜外者，非此不能達行。又曰：味甘性緩，能除陰虛之有大熱者。寒而能補，胎後不礙虛，胎前不損子。</small></p><div class="tr"><p class="t"><small>朱丹溪說：痰在經絡、四肢、皮裡、膜外的，非它不能通達運行。又說：它味甘性緩，能消除陰虛而有大熱的病證。性寒而能補，產後用不妨礙體虛，產前用不損傷胎兒。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>世人因本草大寒二字，棄而不用，然人食筍，至老未有因寒而病者。瀝，即筍之液也，又假火而成，何寒如此之甚耶？治法云：竹瀝和米煮粥，能治反胃）</small>。</p><div class="tr"><p class="t"><small>世人因為本草有「大寒」二字，就棄而不用，然而人們吃筍，到老也沒有因它寒而生病的。瀝，就是筍的汁液，又是借火製成的，怎麼會寒得如此厲害呢？《治法》說：竹瀝和米煮粥，能治反胃）</small>。</p></div></div>
+<div class="seg"><p class="o">竹類甚多，淡行肉薄，節間有粉，多汁而甘，最良；䈽竹堅而節促，皮白如霜；苦竹本粗葉大，筍味苦。入藥，惟此三種，功用略同。竹茹即刮取青皮。竹瀝如取荊瀝法。薑汁為使<small>（姜能除痰，且濟其寒）</small>。</p><div class="tr"><p class="t">竹的種類很多，淡竹肉薄，節間有白粉，汁多而味甘，最好；䈽竹堅硬而節密，皮白如霜；苦竹莖粗葉大，筍味苦。入藥只有這三種，功用大略相同。竹茹就是刮取的青皮。取竹瀝的方法與取荊瀝相同。以薑汁為使藥<small>（薑能除痰，並且調劑它的寒性）</small>。</p><p class="ed">〔註〕原文「淡行」，「行」為「竹」之誤。</p></div></div>
+<div class="seg new"><p class="o">筍尖發痘瘡<small>（《本草》未載。昂按：筍蕨多食，皆能燥血，故筍有刮腸篦之名。惟同肉煮食，則無害也）</small>。</p><div class="tr"><p class="t">筍尖能使痘瘡透發<small>（本草沒有記載。汪昂按：筍、蕨多吃，都會使血乾燥，所以筍有「刮腸篦」的名稱。只有與肉一起煮來吃，才沒有害處）</small>。</p></div></div>
+</article>
+<article id="竹茹">
+<h2>竹茹 <span>木部 第 79 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#竹茹">看卡片：竹茹</a></p>
+<div class="seg gang new"><p class="o">瀉上焦煩熱，涼血</p><div class="tr"><p class="t">瀉上焦煩熱，涼血。</p></div></div>
+<div class="seg new"><p class="o">甘而微寒。開胃土之郁，清肺金之燥，涼血除熱。治上焦煩熱<small>（皮入肺，主上焦。溫膽湯用之）</small>，溫氣寒熱，噎膈嘔逆<small>（胃熱）</small>，吐血衄血<small>（清肺涼胃，齒血不止，浸醋含之）</small>，肺痿驚癇<small>（散肝火）</small>，崩中胎動<small>（涼胎氣）</small>。</p><div class="tr"><p class="t">味甘而性微寒。能開解胃土的鬱結，清除肺金的燥熱，涼血除熱。治上焦煩熱<small>（皮能入肺，主治上焦。溫膽湯用它）</small>，溫病寒熱，噎膈、嘔逆<small>（因胃熱）</small>，吐血、衄血<small>（能清肺涼胃。牙齦出血不止，用醋浸後含著）</small>，肺痿、驚癇<small>（散肝火）</small>，崩漏、胎動不安<small>（涼胎氣）</small>。</p></div></div>
+</article>
+<article id="淡竹葉">
+<h2>淡竹葉 <span>木部 第 80 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#竹葉">看卡片：竹葉</a></p>
+<div class="seg gang new"><p class="o">瀉上焦煩熱</p><div class="tr"><p class="t">瀉上焦煩熱。</p><p class="ed">〔註〕本條所說是竹（淡竹）的葉子，與今日藥市稱「淡竹葉」的另一種草本植物不同。</p></div></div>
+<div class="seg new"><p class="o">辛淡甘寒。涼心暖脾，消痰止渴。除上焦風邪煩熱<small>（葉生竹上，故治上焦。仲景治傷寒發熱、大渴，有竹葉石膏湯。乃假其辛寒，以散陽明之邪熱也）</small>，咳逆喘促，嘔噦吐血，中風失音，小兒驚癇。竹生一年以上者，嫩而有力。</p><div class="tr"><p class="t">味辛、淡、甘，性寒。能清涼心、溫暖脾，消痰止渴。能除上焦的風邪煩熱<small>（葉生在竹的上部，所以治上焦。張仲景治傷寒發熱、口大渴，有竹葉石膏湯，就是借它的辛寒，來發散陽明的邪熱）</small>，咳逆喘促，嘔吐、吐血，中風失音，小兒驚癇。竹子生長一年以上的，葉嫩而有藥力。</p></div></div>
+</article>
+<article id="天竹黃">
+<h2>天竹黃 <span>木部 第 81 條</span></h2>
+<p class="go"><a href="https://kwhou.github.io/tcm-study/cards/herbs/#天竺黃">看卡片：天竺黃</a></p>
+<div class="seg gang new"><p class="o">瀉熱，豁痰，涼心</p><div class="tr"><p class="t">瀉熱，豁痰，涼心。</p></div></div>
+<div class="seg new"><p class="o">甘而微寒。涼心經，去風熱，利竅豁痰，鎮肝明目。功同竹瀝，而性和緩，無寒滑之患。治大人中風不語，小兒客忤驚癇為尤宜。</p><div class="tr"><p class="t">味甘而性微寒。能清涼心經，去風熱，利竅豁痰，鎮肝明目。功效與竹瀝相同，但性質和緩，沒有寒滑的弊病。治大人中風不能說話、小兒客忤驚癇，尤其適宜。</p></div></div>
+<div class="seg"><p class="o">出南海。大竹之津氣結成<small>（即竹內黃粉）</small>，片片如竹節者真。</p><div class="tr"><p class="t">出產於南海。由大竹的津液之氣凝結而成<small>（就是竹內的黃粉）</small>，片片像竹節的是真品。</p></div></div>
+</article>
+<article id="雷丸">
+<h2>雷丸 <span>木部 第 82 條</span></h2>
+<div class="seg gang new"><p class="o">瀉，消積，殺蟲</p><div class="tr"><p class="t">瀉，消積，殺蟲。</p></div></div>
+<div class="seg new"><p class="o">苦寒有小毒。入胃、大腸經。功專消積殺蟲<small>（楊勔得異疾，每發語，腹中有小聲應之，久漸聲大。有道士曰：此應聲蟲也，但讀本草，取不應者治之。讀至雷丸，不應，服之而愈）</small>。</p><div class="tr"><p class="t">味苦性寒，有小毒。入胃、大腸經。功效專在消積殺蟲<small>（楊勔得了怪病，每次說話，腹中就有小聲應和，久了聲音漸漸變大。有位道士說：這是應聲蟲，只要朗讀本草，取牠不應聲的藥來治。讀到雷丸，牠不應聲，服了就痊癒）</small>。</p></div></div>
+<div class="seg"><p class="o">竹之餘氣，得霹靂而生，故名。大小如慄，竹刀刮去黑皮。甘草水浸一宿，酒拌蒸，或炮用。厚朴、芫花為使。惡葛根。</p><div class="tr"><p class="t">它是竹的餘氣，得到雷霆而生，所以得名。大小像栗子，用竹刀刮去黑皮。用甘草水浸一夜，拌酒蒸過，或炮製後使用。以厚朴、芫花為使藥。惡葛根。</p><p class="ed">〔註〕原文「大小如慄」，「慄」即「栗」。</p></div></div>
+</article>
+<article id="赤檉柳">
+<h2>赤檉柳 <span>木部 第 83 條</span></h2>
+<div class="seg alias new"><p class="o">一名西河柳</p><div class="tr"><p class="t">又名西河柳。</p></div></div>
+<div class="seg gang new"><p class="o">宣，解毒</p><div class="tr"><p class="t">宣散，解毒。</p></div></div>
+<div class="seg new"><p class="o">能使疹毒外出。末服四錢，治痧疹不出，喘嗽悶亂。沙糖調服，治疹後痢。</p><div class="tr"><p class="t">能使疹毒向外透出。研末服四錢，治痧疹透發不出、喘咳悶亂。用砂糖調服，治出疹後的痢疾。</p></div></div>
+</article>
+<nav class="pn" aria-label="前後頁"><a href="caobu.html">← 草部</a><a href="guobu.html">果部 →</a></nav></main>
+<footer><p>原文取自<a href="https://jicheng.tw/">中醫笈成</a>（編輯部分以 CC0 釋出），底本為《增批本草備要》1947 年廣益書局刊本。白話譯文僅供學習，以原文為準。</p></footer>
+<script>
+{const b=document.body,V=[...document.querySelectorAll('[data-v]')].filter(e=>e!==b),N=document.querySelector('button[data-n]');
+const get=(k,d)=>{try{return localStorage.getItem(k)||d}catch(e){return d}},put=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const show=()=>{V.forEach(e=>e.setAttribute('aria-pressed',e.dataset.v===b.dataset.v));N.setAttribute('aria-pressed',b.dataset.n==='1')};
+const top=e=>e.getBoundingClientRect().top;
+const keep=f=>{const s=[...document.querySelectorAll('h2,.seg')],i=s.findIndex(e=>e.offsetHeight&&e.getBoundingClientRect().bottom>72),y=i<0?0:top(s[i]),far=scrollY>200;
+ f();show();const a=s.slice(Math.max(i,0)).find(e=>e.offsetHeight);if(far&&i>=0&&a)scrollBy(0,top(a)-y)};
+document.querySelector('.up').onclick=()=>{document.querySelector('.toc').open=true};
+b.dataset.v=get('book-v','b');b.dataset.n=get('book-n','1');show();
+V.forEach(e=>e.onclick=()=>keep(()=>{b.dataset.v=e.dataset.v;put('book-v',e.dataset.v)}));
+N.onclick=()=>keep(()=>{b.dataset.n=b.dataset.n==='1'?'0':'1';put('book-n',b.dataset.n)})}
+</script>
+</body>
+</html>

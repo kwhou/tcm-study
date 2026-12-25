@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>本草備要・人部</title>
+<meta name="description" content="清．汪昂《本草備要》人部，原文與白話譯文逐節對照。">
+<!-- 由 tools/build_books.py 產生，請勿直接修改 -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;900&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf8f3,#15191a);--ink:light-dark(#1d1c1a,#e9e6df);--mute:light-dark(#6b665e,#a29d93);
+ --red:light-dark(#b02a24,#ec8078);--line:light-dark(#e4ded2,#33393a);--wash:light-dark(#e4eee8,#1f302a);--tmute:light-dark(#53625a,#a3b3aa);--care:light-dark(#fbeee0,#33271a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;overflow-anchor:none}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+header,main,footer{max-width:760px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left))}
+header{padding-top:28px}
+.crumb{font-size:14px!important}.crumb a{color:var(--mute);display:inline-block;padding:6px 0}
+.toc{margin:14px 0;border:1px solid var(--line);border-radius:8px}summary{padding:10px 14px;cursor:pointer;font-weight:500}.toc nav{margin:4px 14px 14px}
+.up{margin-left:auto;color:var(--ink);font-size:15px;padding:8px 0}
+.pn{justify-content:space-between;margin:28px 0 0}
+.alias .o{font-size:16px;color:var(--mute)}
+h1{font:900 clamp(28px,6vw,40px)/1.2 "Noto Serif TC",serif;margin:8px 0}
+header p{margin:0 0 6px;color:var(--mute);font-size:15px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+nav a,.go a{color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:15px;text-decoration:none}
+.go a{color:var(--red);font-size:14px;margin-right:8px;display:inline-block}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-block:1px solid var(--line)}
+.bar div{max-width:760px;margin:0 auto;padding:8px 16px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.bar button{font:500 15px/1 "Noto Sans TC",sans-serif;color:var(--ink);background:none;border:1px solid var(--line);padding:0 14px;min-height:40px;cursor:pointer}
+.bar span{display:inline-flex}.bar span button{margin-left:-1px}
+.bar span button:first-child{border-radius:8px 0 0 8px;margin-left:0}.bar span button:last-child{border-radius:0 8px 8px 0}
+.bar>div>button{border-radius:8px}
+.bar button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+article{padding:36px 0 28px;border-bottom:1px solid var(--line)}
+h2{font:900 30px/1.3 "Noto Serif TC",serif;margin:0 0 6px;letter-spacing:.06em}
+h2 span{font:400 14px/1 "Noto Sans TC",sans-serif;color:var(--mute);letter-spacing:0}
+.go{margin:0 0 18px}
+.seg{margin:0 0 28px}.seg p{margin:0}
+.o{font:400 18px/1.9 "Noto Serif TC",serif}
+.o small{font-size:15px;color:var(--mute)}
+.tr{background:var(--wash);border-radius:8px;padding:10px 14px;margin-top:8px}
+.t{font-size:16px}.t small{font-size:15px;color:var(--tmute)}
+.gang .o{font-weight:600;font-size:20px;color:var(--red)}
+.seg .ed{margin-top:6px;padding-top:6px;border-top:1px solid var(--line);font-size:14px;color:var(--tmute)}
+.care{background:var(--care);border-radius:8px;padding:12px 16px;margin:8px 0 0;font-size:15px}.care b{display:block;font-weight:500}
+body[data-v=o] .tr,body[data-v=t] .o{display:none}
+body[data-v=t] .tr{background:none;padding:0;margin:0}body[data-v=t] .t{font-size:17px}
+body[data-v=o] .seg:not(.new),body[data-v=t] .seg:not(.new){margin-top:-18px}
+body[data-n="0"] small,body[data-n="0"] .allnote{display:none}
+footer{padding-block:24px 48px;color:var(--mute);font-size:14px}footer a{color:inherit}
+@media print{:root{color-scheme:light}.tr{print-color-adjust:exact;-webkit-print-color-adjust:exact}.bar,nav,.crumb,.toc,.go{display:none}article{break-inside:auto}}
+</style>
+</head>
+<body data-v="b" data-n="1">
+<header id="top">
+<p class="crumb"><a href="https://kwhou.github.io/tcm-study/">中醫學習</a> › <a href="../">古籍閱讀</a> › <a href="./">本草備要</a></p>
+<h1>人部</h1>
+<p>清．汪昂《本草備要》，共 9 條。</p>
+<p>白話譯文僅供學習，以原文為準。對照時，有底色的是譯文，沒有底色的是原文；括號內較小的字是原書小註，〔〕是譯文補充。</p>
+<details class="toc"><summary>目錄</summary><nav aria-label="目錄"><a href="#發">發</a><a href="#人牙">人牙</a><a href="#人乳">人乳</a><a href="#紫河車">紫河車</a><a href="#童便">童便</a><a href="#秋石">秋石</a><a href="#人中黃">人中黃</a><a href="#糞清">糞清</a><a href="#人中白">人中白</a></nav></details>
+</header>
+<div class="bar"><div>
+<span role="group" aria-label="顯示方式"><button data-v="b">對照</button><button data-v="o">原文</button><button data-v="t">譯文</button></span>
+<button data-n>小註</button>
+<a class="up" href="#top" aria-label="回到目錄">目錄</a>
+</div></div>
+<main>
+<article id="發">
+<h2>發 <span>人部 第 1 條</span></h2>
+<div class="seg alias new"><p class="o">一名血餘</p><div class="tr"><p class="t">又名血餘。</p><p class="ed">〔註〕條名「發」即「髮」，指頭髮。</p></div></div>
+<div class="seg gang new"><p class="o">補，和血</p><div class="tr"><p class="t">補益，和血。</p></div></div>
+<div class="seg new"><p class="o">發者血之餘。味苦微寒，入足少陰、厥陰<small>（腎、肝）</small>。補陰消瘀，通關格，利二便。治諸血疾<small>（能去心竅之血，故亦治驚癇）</small>，血痢血淋，舌血<small>（煅末，茅根湯服）</small>鼻血<small>（燒灰吹鼻）</small>，</p><div class="tr"><p class="t">頭髮是血的多餘部分。味苦，性微寒，入足少陰、足厥陰經<small>（腎、肝）</small>。能補陰消瘀，治大小便不通而嘔逆，通利大小便。治各種血病<small>（能去除心竅的血，所以也治驚癇）</small>，血痢、血淋，舌頭出血<small>（煅成末，用茅根湯送服）</small>鼻出血<small>（燒成灰吹入鼻中）</small>，</p></div></div>
+<div class="seg"><p class="o">轉胞不通<small>（燒灰，服）</small>，小兒驚熱<small>（合雞子黃，煎為汁服，雞子能去風痰）</small>。合諸藥煎膏，涼血去瘀長肉<small>（發屬心，稟火氣而上生；眉屬肝，稟木氣而側生；須屬腎，稟水氣而下生。</small></p><div class="tr"><p class="t">治轉胞而小便不通<small>（燒成灰，服用）</small>，小兒受驚發熱<small>（加雞蛋黃，煎成汁服用，雞蛋能去風痰）</small>。配合各種藥熬膏，能涼血去瘀、長肌肉<small>（頭髮屬心，稟受火氣而向上生長；眉毛屬肝，稟受木氣而向旁側生長；鬍鬚屬腎，稟受水氣而向下生長。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>或曰發屬肝，稟木氣而直生；眉屬金，稟金氣而橫生，金無餘氣，故短而不長，至老金氣鈍，則眉長矣。昂按：肺主皮毛，毛亦短而不長者也，何以獨無所屬乎？</small></p><div class="tr"><p class="t"><small>有人說頭髮屬肝，稟受木氣而直向生長；眉毛屬金，稟受金氣而橫向生長，金沒有多餘的氣，所以短而不長，到老了金氣衰鈍，眉毛就長了。汪昂按：肺主皮毛，毛也是短而不長的，為什麼唯獨它沒有歸屬呢？</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>毛既為肺之合，自當屬肺、屬金。眉當屬肝、屬木，以其側生象木枝也。此乃臆說，附質明者。</small></p><div class="tr"><p class="t"><small>毛既然與肺相合，自然應當屬肺、屬金；眉毛應當屬肝、屬木，因為它向旁側生長，像樹木的枝條。這是我臆測的說法，附記在此，請教高明的人。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>經曰：腎者，精之處也，其華在發。王冰注曰：腎主髓，腦者，髓之海，發者。腦之華，腦髓減，則發素。</small></p><div class="tr"><p class="t"><small>《內經》說：腎是精所在的地方，它的光華表現在頭髮。王冰注釋說：腎主髓，腦是髓的海，頭髮是腦的光華，腦髓減少，頭髮就變白。</small></p><p class="ed">〔註〕原文「發者。腦之華」，句號應在「髓之海」之後，譯文依文意斷句。</p></div></div>
+<div class="seg allnote"><p class="o"><small>時珍曰：發入土，千年不朽；以火煅之，凝為血質；煎煉至枯，復有液出；誤吞入腹，化為症蟲；煅煉服食，使發不白，故《本經》有自還神化之稱。</small></p><div class="tr"><p class="t"><small>李時珍說：頭髮埋入土中，千年不腐朽；用火煅燒，凝結成血質；煎熬到枯乾，又有液體流出；誤吞入腹中，會變成蟲積；煅煉後服食，能使頭髮不白，所以《神農本草經》有「自還神化」的說法。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>陳藏器曰：生人發掛果樹上，則烏鳥不敢來。又人逃走，取其發於緯車上縛之，則迷亂不知所適，此皆神化。</small></p><div class="tr"><p class="t"><small>陳藏器說：活人的頭髮掛在果樹上，烏鴉等鳥就不敢來。又有人逃走，取他的頭髮綁在紡車上，逃的人就迷亂而不知往哪裡去，這些都是神奇的變化。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>《子母秘錄》：亂髮燒灰，亦治屍疰。豬脂調塗小兒燕口，即兩角生瘡也。宋丞相王郇公，小腹切痛，備治不效。用附子、硫黃、五夜叉丸之類，亦不瘥。張駙馬取婦人油頭髮，燒灰研篩，酒服二錢，其痛立止。</small></p><div class="tr"><p class="t"><small>《子母秘錄》：亂髮燒成灰，也治屍疰。用豬油調塗小兒燕口，就是兩邊嘴角生瘡。宋朝丞相王郇公，小腹劇痛，各種治法都無效。用附子、硫黃、五夜叉丸之類，也不好。張駙馬取婦人的油頭髮，燒成灰研細過篩，用酒送服二錢，疼痛立刻停止。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>《內經》：腦為髓海，沖為血海，命門為精海，丹田為氣海，胃為水穀之海）</small>。</p><div class="tr"><p class="t"><small>《內經》：腦是髓海，衝脈是血海，命門是精海，丹田是氣海，胃是水穀之海）</small>。</p></div></div>
+<div class="seg"><p class="o">皂莢水洗淨，黶罐固煅存性用。胎髮尤良，補衰涸。頭垢，治淋及噎膈勞復。</p><div class="tr"><p class="t">用皂莢水洗淨，放入罐中封固，煅燒存性後使用。胎兒的頭髮尤其好，能補益衰竭枯涸。頭垢，治淋病以及噎膈、病後勞復。</p><p class="ed">〔註〕原文「黶罐」，「黶」字於義不通，疑有誤字，譯文只作放入罐中，存疑。</p></div></div>
+</article>
+<article id="人牙">
+<h2>人牙 <span>人部 第 2 條</span></h2>
+<div class="seg gang new"><p class="o">宣，發痘</p><div class="tr"><p class="t">宣散，透發痘瘡。</p></div></div>
+<div class="seg new"><p class="o">鹹溫有毒。治痘瘡倒黶<small>（《痘疹論》：出不快而黑陷者，豶豬血調下一錢；服涼藥而血澀倒陷者，麝香酒調服。</small></p><div class="tr"><p class="t">味鹹，性溫，有毒。治痘瘡倒陷變黑<small>（《痘疹論》：痘出不暢而發黑凹陷的，用閹豬血調服一錢；服涼藥而血澀滯、倒陷的，用麝香酒調服。</small></p></div></div>
+<div class="seg"><p class="o"><small>時珍曰：欲其竄入腎經，發出毒氣，蓋劫劑也。若伏毒在心，不省人事，氣虛色白、癢塌無膿，及熱痱紫泡之證，只宜補虛解毒。苟誤服此，則鬱悶聲啞，反成不救）</small>。煅退火毒，研用。</p><div class="tr"><p class="t"><small>李時珍說：是要它竄入腎經，把毒氣發散出來，屬於峻烈劫奪的藥劑。如果伏毒在心，不省人事，氣虛色白、痘癢而塌陷無膿，以及熱痱、紫泡等證，只宜補虛解毒。假如誤服了它，就會鬱悶、聲音沙啞，反而變成無法挽救）</small>。煅燒去掉火毒，研細使用。</p></div></div>
+</article>
+<article id="人乳">
+<h2>人乳 <span>人部 第 3 條</span></h2>
+<div class="seg gang new"><p class="o">補虛，潤燥</p><div class="tr"><p class="t">補虛，潤燥。</p></div></div>
+<div class="seg new"><p class="o">甘鹹。潤五臟，補血液，止消渴，澤皮膚，治風火證<small>（昂按：老人便秘，人乳最良）</small>。本血所化，目得血而能視，用點赤澀多淚<small>（熱者，黃連浸點）</small>。</p><div class="tr"><p class="t">味甘、鹹。能潤五臟，補血液，止消渴，潤澤皮膚，治風火的病證<small>（汪昂按：老人便秘，用人乳最好）</small>。人乳本是血所化生，眼睛得到血才能看見，所以用來點治眼睛紅澀多淚<small>（有熱的，用黃連浸泡後點眼）</small>。</p></div></div>
+<div class="seg"><p class="o">然性寒滑，臟寒胃弱人不宜多服<small>（時珍曰：人乳無定性。其人和平，飲食沖淡，其乳必平。其人躁暴，飲酒食辛，或有火病，其乳必熱。又有孕之乳，為忌乳，最有毒，小兒食之吐瀉，成疳魃之病，內亦損胎。</small></p><div class="tr"><p class="t">然而它性寒而滑，臟腑虛寒、胃弱的人不宜多服<small>（李時珍說：人乳沒有固定的性質。乳母性情平和，飲食清淡，她的乳汁必定平和。乳母性情急躁暴烈，喝酒吃辛辣，或有火病，她的乳汁必定偏熱。又有懷孕婦女的乳汁，稱為忌乳，最有毒，小兒吃了會吐瀉，變成疳病、魃病，在內也損傷胎兒。</small></p><p class="ed">〔註〕魃病，古人指母親又懷孕時，正在哺乳的小兒因此消瘦生病。</p></div></div>
+<div class="seg allnote"><p class="o"><small>昂按：乳乃陰血所化，生於脾胃，攝於衝任。未受孕則下為月水，既受孕則留而養胎，已產則變赤為白，上為乳汁，以食小兒，乃造化之玄微也。服之益氣血，補腦髓，乃謂以人養人也。</small></p><div class="tr"><p class="t"><small>汪昂按：乳汁是陰血所化生，生於脾胃，由衝任二脈統攝。還沒有受孕時就下行為月經，受孕之後就留下來養胎，生產之後就由紅變白，上行成為乳汁，用來餵養小兒，這是大自然造化的玄妙精微。服用它能補益氣血，補腦髓，就是所謂以人養人。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>然能滑腸、濕脾、膩膈，天設之以為小兒，非壯者所當常服。唯製為粉，則有益無損，又須旋用，久則油膻。須用一婦人之乳為佳，乳雜則其氣雜。乳粉、參末等分蜜丸，名參乳丸，大補氣血）</small>。</p><div class="tr"><p class="t"><small>然而它能滑腸、使脾受濕、使胸膈滯膩，是上天為小兒準備的，不是成年人應當常服的。只有製成粉，才有益而無害，又必須現製現用，放久了就會有油膩羶味。須用同一位婦人的乳汁為好，乳汁混雜，氣也就混雜。乳粉、人參末等分，用蜜製成丸，名叫參乳丸，能大補氣血）</small>。</p></div></div>
+<div class="seg"><p class="o">取年少無病婦人乳、白而稠者，如兒食良。黃赤清色、氣腥穢者，並不堪用。或曝曬、用茯苓粉收，或水頓、取粉尤良。</p><div class="tr"><p class="t">取年輕無病的婦人的乳汁，色白而稠的，像小兒那樣直接吸食就好。顏色黃、紅、清，氣味腥穢的，都不能用。或曝曬、用茯苓粉收乾，或隔水燉、取粉，尤其好。</p></div></div>
+<div class="seg"><p class="o">取粉法，小鍋燒水滾，用銀瓢如碗大<small>（錫瓢亦可）</small>。傾乳少許入瓢，浮滾水上頓，再浮冷水上立干，刮取粉用，再頓再刮，如攤粉皮法。</p><div class="tr"><p class="t">取粉的方法：用小鍋把水燒滾，用像碗那麼大的銀瓢<small>（錫瓢也可以）</small>。倒少許乳汁入瓢，浮在滾水上燉，再浮在冷水上，立刻就乾，刮下取粉使用，再燉再刮，像攤粉皮的方法一樣。</p></div></div>
+</article>
+<article id="紫河車">
+<h2>紫河車 <span>人部 第 4 條</span></h2>
+<div class="seg alias new"><p class="o">即胞衣，一名混沌皮</p><div class="tr"><p class="t">就是胞衣，又名混沌皮。</p></div></div>
+<div class="seg gang new"><p class="o">大補氣血</p><div class="tr"><p class="t">大補氣血。</p></div></div>
+<div class="seg new"><p class="o">甘鹹性溫。本人之血氣所生，故能大補氣血，治一切虛勞損極<small>（虛損：一損肺，皮槁毛落；二損心，血脈衰少；三損脾，肌肉消脫；四損肝，筋緩不收；五損腎，骨痿不起。六極，曰氣極、血極、筋極、肌極、骨極、精極）</small>，恍惚失志癲癇。</p><div class="tr"><p class="t">味甘、鹹，性溫。本是人的血氣所生，所以能大補氣血，治一切虛勞損極<small>（虛損：一損肺，皮膚枯槁、毛髮脫落；二損心，血脈衰少；三損脾，肌肉消瘦；四損肝，筋弛緩不能收縮；五損腎，骨痿軟不能起身。六極，是氣極、血極、筋極、肌極、骨極、精極）</small>，以及精神恍惚、失志、癲癇。</p></div></div>
+<div class="seg"><p class="o">以初胎及無病婦人者良。有胎毒者害人<small>（以銀器插入，焙煮，不黑則無毒）</small>。長流水洗極淨，酒蒸焙乾研末。或煮爛搗碎入藥<small>（如新瓦炙者，反損其精汁）</small>，亦可調和煮食<small>（李時珍曰：</small></p><div class="tr"><p class="t">以頭胎以及無病婦人的為好。有胎毒的會害人<small>（用銀器插入，焙煮，銀器不變黑就是沒有毒）</small>。用長流水洗得極乾淨，以酒蒸後焙乾研成粉末。或煮爛搗碎入藥<small>（如果用新瓦炙，反而損耗它的精汁）</small>，也可以調味煮來吃<small>（李時珍說：</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>崔行功《小兒方》云：胞衣宜藏天德月德吉方，深埋緊築。若為豬、狗食，令兒癲狂；螻蟻食，令兒瘡癬；鳥雀食，令兒惡死；棄火中，令兒瘡爛；近社廟、井、灶、街巷，皆有所忌。</small></p><div class="tr"><p class="t"><small>崔行功《小兒方》說：胞衣宜藏在天德、月德的吉利方位，深埋並築實。如果被豬、狗吃了，會使孩子癲狂；被螻蛄、螞蟻吃了，會使孩子生瘡癬；被鳥雀吃了，會使孩子死於非命；丟進火中，會使孩子生瘡潰爛；靠近社廟、井、灶、街巷，都有禁忌。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>此亦銅山西崩，洛鐘東應，自然之理。今人以之炮炙入藥，雖曰以人補人，然食其同類，獨不犯崔氏之戒乎？以故本集如天靈蓋等，概不入錄）</small>。</p><div class="tr"><p class="t"><small>這也就像銅山在西邊崩塌，洛陽的鐘在東邊應和，是自然的道理。現在的人把它炮炙入藥，雖說是以人補人，然而吃自己的同類，難道就不違犯崔氏的告誡嗎？因此本書對天靈蓋等藥，一概不收錄）</small>。</p><p class="ed">〔註〕末句「本集」云云，文意像是汪昂自述，底本未標明起處，照原文連譯。</p></div></div>
+</article>
+<article id="童便">
+<h2>童便 <span>人部 第 5 條</span></h2>
+<div class="seg alias new"><p class="o">一名還元水。飲自己溺，名輪迴酒</p><div class="tr"><p class="t">又名還元水。喝自己的尿，叫做輪迴酒。</p></div></div>
+<div class="seg gang new"><p class="o">平，瀉火，補陰，散瘀血</p><div class="tr"><p class="t">平和，瀉火，補陰，散瘀血。</p></div></div>
+<div class="seg new"><p class="o">鹹寒<small>（時珍曰溫）</small>。能引肺火下行從膀胱出，乃其舊路，降火滋陰甚速。潤肺散瘀<small>（咸走血）</small>，治肺痿失音，吐衄損傷<small>（凡跌打損傷、血悶欲死者，擘開口以熱尿灌之，下咽即醒。</small></p><div class="tr"><p class="t">味鹹，性寒<small>（李時珍說性溫）</small>。能引導肺火下行，從膀胱排出，這本是它的舊路，降火滋陰非常迅速。能潤肺散瘀<small>（鹹味走血分）</small>，治肺痿不能出聲，吐血、鼻出血、損傷<small>（凡是跌打損傷、血瘀悶亂將死的，掰開口用熱尿灌服，一嚥下就醒。</small></p></div></div>
+<div class="seg"><p class="o"><small>一切金瘡受杖，並宜用之，不傷臟腑。若用他藥，恐無瘀者，反致誤人矣）</small>，胞胎不下<small>（皆散瘀之功）</small>。凡產後血暈，敗血入肺，陰虛久嗽，火蒸如燎者，惟此可以治之<small>（晉褚澄《勞極論》曰：降火甚速，降血甚神。飲溲溺百無一死，服寒涼藥百無一生）</small></p><div class="tr"><p class="t"><small>一切刀劍創傷、受杖刑的，都適合用它，不會傷害臟腑。如果用其他藥，恐怕沒有瘀血的，反而會誤人）</small>，胞衣胎兒不下<small>（都是散瘀的功效）</small>。凡是產後血暈，敗血入肺，陰虛久咳，火熱蒸騰如燒的，只有它可以治<small>（晉代褚澄《勞極論》說：降火非常迅速，降血非常神效。喝尿的一百人沒有一個死，服寒涼藥的一百人沒有一個活）</small></p></div></div>
+<div class="seg"><p class="o">取十二歲以下童子<small>（少知識，無相火）</small>，不食葷、腥、酸、咸者佳。去頭尾，取中間一節清沏如水者，用當熱飲。熱則真氣尚存，其行自速，冷則惟有鹹寒之性。</p><div class="tr"><p class="t">取十二歲以下的童子<small>（知識少，沒有相火）</small>，不吃葷、腥、酸、鹹的為好。去掉頭尾，取中間一段清澈如水的，應當趁熱喝。熱則真氣還在，運行自然迅速，冷了就只有鹹寒的性質。</p></div></div>
+<div class="seg"><p class="o">入薑汁<small>（行痰）</small>、韭汁<small>（散痰）</small>更好。冬月用湯溫之<small>（李士材曰：煉成秋石，真元之氣漸失，不及童便多矣。《普濟方》：治目赤腫痛，用自己小便，乘熱抹洗，即閉目少頃。此以真氣退其邪熱也）</small>。</p><div class="tr"><p class="t">加入薑汁<small>（能行痰）</small>、韭菜汁<small>（能散痰）</small>更好。冬天用熱水把它溫熱<small>（李士材說：煉成秋石，真元之氣逐漸喪失，遠遠比不上童便。《普濟方》：治眼睛紅腫疼痛，用自己的小便，趁熱擦洗，隨即閉眼片刻。這是用真氣來退除邪熱）</small>。</p></div></div>
+</article>
+<article id="秋石">
+<h2>秋石 <span>人部 第 6 條</span></h2>
+<div class="seg gang new"><p class="o">補腎水，潤三焦</p><div class="tr"><p class="t">補腎水，潤三焦。</p></div></div>
+<div class="seg new"><p class="o">鹹溫。滋腎水，潤三焦，養丹田，安五臟，退骨蒸，軟堅塊。治虛勞咳嗽，白濁遺精，為滋陰降火之聖藥。</p><div class="tr"><p class="t">味鹹，性溫。能滋腎水，潤三焦，養丹田，安五臟，退骨蒸，軟化堅塊。治虛勞咳嗽，白濁、遺精，是滋陰降火的聖藥。</p></div></div>
+<div class="seg"><p class="o">若煎煉失道，多服誤服，反生燥喝之患<small>（咸能走血，且經煅煉，中寓暖氣，使虛陽妄作，則真水愈虧。）</small></p><div class="tr"><p class="t">如果煎煉不得法，過量服用或誤服，反而會產生燥渴的禍患<small>（鹹味能走血，而且經過煅煉，其中含有暖氣，使虛陽妄動，真水就更加虧損。）</small></p><p class="ed">〔註〕原文「燥喝」，「喝」疑為「渴」之誤，譯文依「渴」。</p></div></div>
+<div class="seg"><p class="o">《蒙筌》曰：每月取童便，每缸用石膏七錢，桑條攪澄，傾去清液，如此二三次，乃入秋露水攪澄<small>（故名秋石）</small>如此數次，滓穢淨，鹹味減，以重紙鋪灰上曬乾，刮去在下重濁，取輕清者為秋石。</p><div class="tr"><p class="t">《本草蒙筌》說：每月取童便，每缸用石膏七錢，用桑枝攪動後澄清，倒掉清液，這樣做二三次，才加入秋露水攪動澄清<small>（所以名叫秋石）</small>這樣反覆多次，渣滓穢物清淨，鹹味減少，用厚紙鋪在灰上曬乾，刮去下面重濁的部分，取輕清的部分作為秋石。</p></div></div>
+<div class="seg"><p class="o">世醫不取秋時，雜收人溺，以皂莢水澄曬為陰煉，火煅為陽煉，盡失於道，安能應病？況經火煉，性卻變溫耶<small>（秋石再研入罐，鐵盞蓋定，鹽泥固濟升打，升起盞上者名秋冰。味淡而香，乃秋石之精英也。</small></p><div class="tr"><p class="t">世俗的醫生不在秋天取，混雜收集人尿，用皂莢水澄清曬乾的稱為陰煉，用火煅的稱為陽煉，完全喪失了正法，怎麼能治病有效呢？況且經過火煉，性質卻變溫了<small>（秋石再研細放入罐中，用鐵盞蓋好，以鹽泥封固，加熱升煉，升到盞上的名叫秋冰。味淡而香，是秋石的精華。</small></p></div></div>
+<div class="seg allnote"><p class="o"><small>《保壽堂方》：用童男童女小便，各煉成秋石，其色如雪，和勻加乳汁，日曬夜露，取日精月華，干即加乳。待四十九日足，收貯配藥。《摘玄》曰：腫脹忌鹽，只以秋石拌飲食佳）</small>。</p><div class="tr"><p class="t"><small>《保壽堂方》：用童男、童女的小便，各自煉成秋石，顏色像雪一樣，混合均勻後加乳汁，白天曬、夜晚承露，吸取日月的精華，乾了就加乳汁。等滿四十九天，收藏起來配藥。《摘玄》說：腫脹病忌鹽，只用秋石拌在飲食裡，很好）</small>。</p></div></div>
+</article>
+<article id="人中黃">
+<h2>人中黃 <span>人部 第 7 條</span></h2>
+<div class="seg gang new"><p class="o">瀉熱</p><div class="tr"><p class="t">瀉熱。</p></div></div>
+<div class="seg new"><p class="o">甘寒入胃。清痰火，消食積，大解五臟實熱。治天行熱狂，痘瘡血熱，黑陷不起。</p><div class="tr"><p class="t">味甘，性寒，入胃。能清痰火，消食積，大解五臟的實熱。治流行疫病發熱狂亂，痘瘡因血熱而黑陷不起。</p></div></div>
+<div class="seg"><p class="o">納甘草末於竹筒中，緊塞其孔，冬月浸糞缸中。至春取出洗，懸風處陰乾，取甘草用<small>（亦有用皂莢末者，竹須削去青皮）</small>。一云即糞缸多年黃垽，煅存性用。</p><div class="tr"><p class="t">把甘草末裝進竹筒中，緊緊塞住筒口，冬天浸在糞缸中。到春天取出洗淨，懸掛在通風處陰乾，取出甘草使用<small>（也有用皂莢末的，竹筒必須削去青皮）</small>。另一說，就是糞缸裡多年的黃色沉積物，煅燒存性後使用。</p></div></div>
+</article>
+<article id="糞清">
+<h2>糞清 <span>人部 第 8 條</span></h2>
+<div class="seg alias new"><p class="o">一名金汁</p><div class="tr"><p class="t">又名金汁。</p></div></div>
+<div class="seg gang new"><p class="o">瀉火熱</p><div class="tr"><p class="t">瀉火熱。</p></div></div>
+<div class="seg new"><p class="o">主治同人中黃。用棕皮棉紙，上鋪黃土，淋糞濾汁，入新甕，碗復埋土中一年，清若泉水，全無穢氣用。年久者彌佳<small>（野間殘糞下土，篩敷癰疽，如冰著背）</small>。</p><div class="tr"><p class="t">主治與人中黃相同。用棕皮、棉紙，上面鋪黃土，把糞淋上去濾取汁液，裝入新甕，用碗覆蓋，埋在土中一年，就清得像泉水，完全沒有穢氣，才可使用。年代久的更好<small>（野外殘糞下面的土，篩過敷治癰疽，就像冰貼在背上）</small>。</p></div></div>
+</article>
+<article id="人中白">
+<h2>人中白 <span>人部 第 9 條</span></h2>
+<div class="seg gang new"><p class="o">瀉火</p><div class="tr"><p class="t">瀉火。</p></div></div>
+<div class="seg new"><p class="o">鹹平。降火散瘀，治肺瘀鼻衄<small>（刮人中白，新瓦火上逼干，調服即止）</small>，勞熱消渴，痘瘡倒陷，牙疳口瘡。即溺垽，煅研用<small>（以蒙館童子便桶、山中老僧溺器刮下者，尤佳）</small>。</p><div class="tr"><p class="t">味鹹，性平。能降火散瘀，治肺有瘀血、鼻出血<small>（刮取人中白，放在新瓦上用火烤乾，調服就止）</small>，虛勞發熱、消渴，痘瘡倒陷，牙疳、口瘡。就是尿的沉澱物，煅燒研細後使用<small>（用私塾童子的便桶、山中老僧的尿器上刮下來的，尤其好）</small>。</p></div></div>
+</article>
+<nav class="pn" aria-label="前後頁"><a href="linjie.html">← 鱗介魚蟲部</a></nav></main>
+<footer><p>原文取自<a href="https://jicheng.tw/">中醫笈成</a>（編輯部分以 CC0 釋出），底本為《增批本草備要》1947 年廣益書局刊本。白話譯文僅供學習，以原文為準。</p></footer>
+<script>
+{const b=document.body,V=[...document.querySelectorAll('[data-v]')].filter(e=>e!==b),N=document.querySelector('button[data-n]');
+const get=(k,d)=>{try{return localStorage.getItem(k)||d}catch(e){return d}},put=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const show=()=>{V.forEach(e=>e.setAttribute('aria-pressed',e.dataset.v===b.dataset.v));N.setAttribute('aria-pressed',b.dataset.n==='1')};
+const top=e=>e.getBoundingClientRect().top;
+const keep=f=>{const s=[...document.querySelectorAll('h2,.seg')],i=s.findIndex(e=>e.offsetHeight&&e.getBoundingClientRect().bottom>72),y=i<0?0:top(s[i]),far=scrollY>200;
+ f();show();const a=s.slice(Math.max(i,0)).find(e=>e.offsetHeight);if(far&&i>=0&&a)scrollBy(0,top(a)-y)};
+document.querySelector('.up').onclick=()=>{document.querySelector('.toc').open=true};
+b.dataset.v=get('book-v','b');b.dataset.n=get('book-n','1');show();
+V.forEach(e=>e.onclick=()=>keep(()=>{b.dataset.v=e.dataset.v;put('book-v',e.dataset.v)}));
+N.onclick=()=>keep(()=>{b.dataset.n=b.dataset.n==='1'?'0':'1';put('book-n',b.dataset.n)})}
+</script>
+</body>
+</html>
