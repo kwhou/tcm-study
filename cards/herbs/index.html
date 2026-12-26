@@ -17,7 +17,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC"
 header{padding:clamp(24px,4vw,48px) max(5vw,16px) 8px}
 header h1{font:900 clamp(30px,5vw,44px)/1.05 "Noto Serif TC",serif;margin:0 0 8px}
 header p{margin:0;color:var(--mute)}
-.home{display:inline-block;margin-bottom:10px;color:var(--mute);font-size:14px;text-decoration:none}.home:hover{color:var(--ink)}
+header .crumb{font-size:14px;margin:0 0 8px}.crumb a{color:var(--mute);display:inline-block;padding:6px 0}
 .totop{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));width:48px;height:48px;border-radius:50%;
  display:grid;place-items:center;background:rgba(36,51,43,.88);color:#f3f1ea;border:1px solid rgba(243,241,234,.35);box-shadow:0 6px 18px rgba(0,0,0,.35);
  font:500 22px/1 "Noto Sans TC",sans-serif;text-decoration:none;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
@@ -66,7 +66,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 </head>
 <body>
 <header id="top">
- <a class="home" href="https://kwhou.github.io/tcm-study/">← 中醫學習首頁</a>
+ <p class="crumb"><a href="https://kwhou.github.io/tcm-study/">中醫學習</a></p>
  <h1>中藥卡片</h1>
  <p>共 338 張，依清．汪昂《本草備要》的分部與條目順序排列。正面為藥名與插畫，背面為明．龔廷賢《萬病回春》或《壽世保元》的藥性歌訣，與《本草備要》摘錄；兩書沒有歌訣的 32 味，用後人增補入〈藥性歌括〉的歌訣，背面標明「後人增補，非龔廷賢原作」。部分卡片背面下方有現代用藥提醒，非古籍原文；未標示者不表示沒有風險。列印時每面一頁（A6），依正、背面順序雙面列印。</p>
  <h2>草部 <span>170 張</span></h2>
@@ -20413,7 +20413,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
   <div class="poem"><p>青礞石寒。硝煅金色。<br>墜痰消食。神妙莫測。</p><small>（用焰硝同入鍋內。火煅如金色者。）</small></div>
   <h3 class="src">本草備要 <span>金石水土部・礞石</span><a class="full" href="https://kwhou.github.io/tcm-study/books/bencao-beiyao/jinshi.html#礞石">讀全文 →</a></h3>
   <dl><dt>綱要</dt><dd>重，瀉痰</dd><dt>性味</dt><dd>有毒，體重沉墜。</dd><dt>功用</dt><dd>色青入肝，制以硝石，能平肝下氣，為治驚利痰之聖藥</dd><dt>禁忌</dt><dd>氣弱脾虛者禁用。</dd><dt>選品</dt><dd>堅細青黑，中有白星點。……如無金星者不入藥。</dd><dt>炮製</dt><dd>硝石、礞石等分，打碎拌勻，入坩鍋煅至硝盡、石色如金為度。……研末水飛，去硝毒用。</dd></dl>
-  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>質重攻痰，瀉下力強，孕婦忌用。</p></aside>
+  <aside class="warn care"><b>慎</b><p><small>現代用藥提醒（非古籍原文）</small>質重攻痰，孕婦忌用；礞石滾痰丸含大黃，瀉下力強。</p></aside>
  </section>
 </article>
 <article class="pair" id="代赭石">
@@ -23476,7 +23476,7 @@ dd{margin:0;border-top:1px solid var(--line);padding-top:1.14cqi}
 {const b=document.querySelector('.totop'),f=()=>b.classList.toggle('on',scrollY>600);
 addEventListener('scroll',f,{passive:true});f();
 b.addEventListener('click',e=>{e.preventDefault();const r=matchMedia('(prefers-reduced-motion: reduce)').matches;
-scrollTo({top:0,behavior:r?'auto':'smooth'});document.querySelector('.home').focus({preventScroll:true})})}
+scrollTo({top:0,behavior:r?'auto':'smooth'});document.querySelector('.crumb a').focus({preventScroll:true})})}
 </script>
 </body>
 </html>
