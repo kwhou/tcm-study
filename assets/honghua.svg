@@ -1,59 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="紅花插畫：邊緣帶刺齒的葉與頂生頭狀花序的植株，花序下為綠色刺狀總苞、上為黃至橙紅的管狀花；旁邊是一堆乾燥的紅色管狀花">
-  <defs>
-    <g id="lf"><path d="M0 0 C9 -8 11 -24 2 -42 C-8 -26 -8 -8 0 0 Z"/><path d="M5 -10 l4 1 M7 -18 l4 0 M6 -26 l4 -1 M4 -33 l3 -2 M-4 -10 l-4 1 M-5 -18 l-4 0 M-5 -26 l-4 -1 M-3 -33 l-3 -2" stroke="#4f6b3a" stroke-width=".9" stroke-linecap="round"/></g>
-    <g id="hd">
-      <g stroke-width="1.5" stroke-linecap="round">
-        <path d="M0 -10 l-14 -16 M0 -10 l-10 -20 M0 -10 l-5 -23 M0 -10 l0 -24 M0 -10 l5 -23 M0 -10 l10 -20 M0 -10 l14 -16 M0 -10 l-16 -10 M0 -10 l16 -10" stroke="#f2a51c"/>
-        <path d="M0 -10 l-12 -18 M0 -10 l-7 -22 M0 -10 l-2 -24 M0 -10 l3 -24 M0 -10 l8 -21 M0 -10 l12 -18" stroke="#e5631d"/>
-        <path d="M0 -10 l-9 -14 M0 -10 l-3 -17 M0 -10 l3 -17 M0 -10 l9 -14" stroke="#d2401c"/>
-      </g>
-      <path d="M-8 -9 C-10 -1 -6 6 0 7 C6 6 10 -1 8 -9 C5 -12 -5 -12 -8 -9 Z" fill="#7d9c55" stroke="#5f7d3e" stroke-width=".8"/>
-      <path d="M-8 -7 l-5 2 M-9 -2 l-5 3 M-6 3 l-4 4 M8 -7 l5 2 M9 -2 l5 3 M6 3 l4 4" stroke="#5f7d3e" stroke-width=".9" stroke-linecap="round"/>
-    </g>
-    <g id="fr">
-      <path d="M0 0 C1 -8 1 -16 0 -22" stroke="#c9341f" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-      <path d="M0 -22 l-3 -6 M0 -22 l-1 -7 M0 -22 l1 -7 M0 -22 l3 -6 M0 -22 l0 -8" stroke="#e1582a" stroke-width=".9" stroke-linecap="round"/>
-    </g>
-  </defs>
-  <!-- 植株 -->
-  <g stroke="#4f6b3a" stroke-width="2" fill="none" stroke-linecap="round">
-    <path d="M80 238 C80 200 78 160 80 120"/>
-    <path d="M80 140 C70 120 60 104 50 88"/><path d="M80 130 C92 112 102 98 110 82"/><path d="M80 120 C80 104 80 88 80 72"/>
-  </g>
-  <g fill="#6f8f4e" stroke="#567a3c" stroke-width=".5">
-    <use href="#lf" transform="translate(79 210) rotate(-62)"/><use href="#lf" transform="translate(80 192) rotate(58)"/>
-    <use href="#lf" transform="translate(79 170) rotate(-55) scale(.9)"/><use href="#lf" transform="translate(80 152) rotate(52) scale(.85)"/>
-    <use href="#lf" transform="translate(64 112) rotate(-50) scale(.6)" fill="#7f9e5c"/><use href="#lf" transform="translate(97 106) rotate(50) scale(.6)" fill="#7f9e5c"/>
-    <use href="#lf" transform="translate(80 96) rotate(-35) scale(.5)" fill="#7f9e5c"/>
-  </g>
-  <use href="#hd" transform="translate(50 88) rotate(-14)"/>
-  <use href="#hd" transform="translate(110 82) rotate(12)"/>
-  <use href="#hd" transform="translate(80 72) scale(1.15)"/>
-  <!-- 藥材 -->
-  <ellipse cx="240" cy="212" rx="74" ry="9" fill="#000" opacity=".07"/>
-  <g>
-    <use href="#fr" transform="translate(219 181) rotate(24) scale(0.72)"/> <use href="#fr" transform="translate(239 187) rotate(-71) scale(0.85)"/> <use href="#fr" transform="translate(229 201) rotate(-60) scale(0.77)"/> <use href="#fr" transform="translate(248 204) rotate(12) scale(0.82)"/>
-    <use href="#fr" transform="translate(218 200) rotate(-51) scale(0.87)"/> <use href="#fr" transform="translate(249 187) rotate(8) scale(0.72)"/> <use href="#fr" transform="translate(253 189) rotate(-30) scale(0.88)"/> <use href="#fr" transform="translate(232 185) rotate(47) scale(0.91)"/>
-    <use href="#fr" transform="translate(211 193) rotate(4) scale(0.96)"/> <use href="#fr" transform="translate(258 185) rotate(77) scale(0.74)"/> <use href="#fr" transform="translate(228 199) rotate(-56) scale(0.85)"/> <use href="#fr" transform="translate(192 196) rotate(42) scale(0.87)"/>
-    <use href="#fr" transform="translate(255 194) rotate(13) scale(0.84)"/> <use href="#fr" transform="translate(269 204) rotate(-4) scale(0.90)"/> <use href="#fr" transform="translate(194 197) rotate(24) scale(1.00)"/> <use href="#fr" transform="translate(267 185) rotate(-18) scale(0.90)"/>
-    <use href="#fr" transform="translate(194 199) rotate(-59) scale(0.77)"/> <use href="#fr" transform="translate(226 202) rotate(-67) scale(0.83)"/> <use href="#fr" transform="translate(241 203) rotate(51) scale(0.96)"/> <use href="#fr" transform="translate(215 188) rotate(-23) scale(0.97)"/>
-    <use href="#fr" transform="translate(210 191) rotate(14) scale(0.78)"/> <use href="#fr" transform="translate(223 193) rotate(72) scale(0.91)"/> <use href="#fr" transform="translate(237 195) rotate(28) scale(0.72)"/> <use href="#fr" transform="translate(274 199) rotate(60) scale(0.94)"/>
-    <use href="#fr" transform="translate(226 188) rotate(-63) scale(0.89)"/> <use href="#fr" transform="translate(221 178) rotate(-80) scale(0.75)"/> <use href="#fr" transform="translate(190 202) rotate(18) scale(0.74)"/> <use href="#fr" transform="translate(212 186) rotate(-22) scale(0.74)"/>
-    <use href="#fr" transform="translate(269 206) rotate(-5) scale(0.85)"/> <use href="#fr" transform="translate(221 184) rotate(53) scale(0.75)"/> <use href="#fr" transform="translate(190 205) rotate(5) scale(0.74)"/> <use href="#fr" transform="translate(240 177) rotate(4) scale(0.99)"/>
-    <use href="#fr" transform="translate(271 197) rotate(-38) scale(0.81)"/> <use href="#fr" transform="translate(204 199) rotate(5) scale(0.93)"/> <use href="#fr" transform="translate(220 183) rotate(50) scale(1.00)"/> <use href="#fr" transform="translate(270 200) rotate(51) scale(0.92)"/>
-    <use href="#fr" transform="translate(210 192) rotate(-23) scale(0.71)"/> <use href="#fr" transform="translate(213 197) rotate(73) scale(0.83)"/> <use href="#fr" transform="translate(278 206) rotate(73) scale(0.81)"/> <use href="#fr" transform="translate(209 183) rotate(-49) scale(0.76)"/>
-    <use href="#fr" transform="translate(248 203) rotate(54) scale(0.84)"/> <use href="#fr" transform="translate(251 200) rotate(-66) scale(0.90)"/> <use href="#fr" transform="translate(275 199) rotate(40) scale(0.84)"/> <use href="#fr" transform="translate(205 200) rotate(-27) scale(0.94)"/>
-    <use href="#fr" transform="translate(227 204) rotate(36) scale(0.75)"/> <use href="#fr" transform="translate(275 200) rotate(-57) scale(0.95)"/> <use href="#fr" transform="translate(222 192) rotate(-59) scale(0.70)"/> <use href="#fr" transform="translate(239 204) rotate(-11) scale(0.96)"/>
-    <use href="#fr" transform="translate(212 185) rotate(-42) scale(0.88)"/> <use href="#fr" transform="translate(213 189) rotate(-59) scale(0.97)"/> <use href="#fr" transform="translate(222 190) rotate(13) scale(0.97)"/> <use href="#fr" transform="translate(228 204) rotate(0) scale(0.86)"/>
-    <use href="#fr" transform="translate(238 177) rotate(-10) scale(0.75)"/> <use href="#fr" transform="translate(205 190) rotate(36) scale(0.87)"/> <use href="#fr" transform="translate(219 192) rotate(9) scale(0.94)"/> <use href="#fr" transform="translate(198 193) rotate(-40) scale(0.78)"/>
-    <use href="#fr" transform="translate(262 191) rotate(10) scale(0.93)"/> <use href="#fr" transform="translate(276 189) rotate(18) scale(0.85)"/> <use href="#fr" transform="translate(237 197) rotate(-8) scale(0.86)"/> <use href="#fr" transform="translate(234 204) rotate(32) scale(0.96)"/>
-    <use href="#fr" transform="translate(242 204) rotate(54) scale(0.74)"/> <use href="#fr" transform="translate(200 189) rotate(-68) scale(0.77)"/> <use href="#fr" transform="translate(195 196) rotate(45) scale(0.97)"/> <use href="#fr" transform="translate(203 197) rotate(26) scale(0.74)"/>
-  </g>
-  <g transform="translate(296 196) rotate(12) scale(.9)">
-    <path d="M0 0 C1 -14 1 -30 0 -44" stroke="#c9341f" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-    <path d="M0 -44 C-3 -52 -6 -58 -8 -64 M0 -44 C-1 -54 -2 -60 -3 -67 M0 -44 C1 -54 2 -60 3 -67 M0 -44 C3 -52 6 -58 8 -64" stroke="#e1582a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-    <path d="M0 -44 L0 -70" stroke="#f0a020" stroke-width="1.4" stroke-linecap="round"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" role="img" aria-label="紅花插畫：莖直立、葉長橢圓形無柄而邊緣有尖刺，枝頂的頭狀花序有葉狀帶刺的總苞、開橙黃至橙紅色管狀花的植株；旁邊是一堆紅色至橙紅色的乾燥管狀花，上方一朵放大，可見細長花冠筒與五枚狹長裂片">
+  <!-- 圖形由程式依照片特徵計算產生，非描圖 -->
+  <defs><g id="lhh-a"><path d="M0-4l6.3-3.9 2.7-3.6.3 4.5 6-2.3 2.7-3.6.3 4.7 6-1.2 2.7-3.6.3 4.8 6 .1 2.7-3.6.3 4.6 6 1.5 2.7-3.6.3 4.3 6 3.1 5.9 1.8-5.9 1.8-6 3.1-.3 4.3-2.7-3.6-6 1.5-.3 4.6-2.7-3.6-6 .1-.3 4.8-2.7-3.6-6-1.2-.3 4.7-2.7-3.6-6-2.3-.3 4.5-2.7-3.6-6.3-3.9z" fill="#7f9e5c" stroke="#4f6b3a" stroke-width=".7"/><path d="M0 0h51.3m-44.8 0 8.1-6.9m-8.1 6.9 8.1 6.9m.5-6.9 8.1-7.1m-8.1 7.1 8.1 7.1m.6-7.1 8.1-6.3m-8.1 6.3 8.1 6.3m.5-6.3 8.1-4.7m-8.1 4.7 8.1 4.7" fill="none" stroke="#4f6b3a" stroke-width=".6" opacity=".75"/></g>
+    <g id="lhh-b"><path d="M0-4l6.3-3.9 2.7-3.6.3 4.5 6-2.3 2.7-3.6.3 4.7 6-1.2 2.7-3.6.3 4.8 6 .1 2.7-3.6.3 4.6 6 1.5 2.7-3.6.3 4.3 6 3.1 5.9 1.8-5.9 1.8-6 3.1-.3 4.3-2.7-3.6-6 1.5-.3 4.6-2.7-3.6-6 .1-.3 4.8-2.7-3.6-6-1.2-.3 4.7-2.7-3.6-6-2.3-.3 4.5-2.7-3.6-6.3-3.9z" fill="#5f8a48" stroke="#3d5a2c" stroke-width=".7"/><path d="M0 0h51.3m-44.8 0 8.1-6.9m-8.1 6.9 8.1 6.9m.5-6.9 8.1-7.1m-8.1 7.1 8.1 7.1m.6-7.1 8.1-6.3m-8.1 6.3 8.1 6.3m.5-6.3 8.1-4.7m-8.1 4.7 8.1 4.7" fill="none" stroke="#3d5a2c" stroke-width=".6" opacity=".75"/></g>
+    <g id="lhh-ra"><path d="M0-4l5-1.4 3-2.6 1 3 5 .8 2.4-1.8.6 2.8 8 3.2-8 3.2-.6 2.8-2.4-1.8-5 .8-1 3-3-2.6-5-1.4z" fill="#7f9e5c" stroke="#4f6b3a" stroke-width=".7"/><path d="M1 0h19" fill="none" stroke="#4f6b3a" stroke-width=".6" opacity=".75"/></g>
+    <g id="lhh-rb"><path d="M0-4l5-1.4 3-2.6 1 3 5 .8 2.4-1.8.6 2.8 8 3.2-8 3.2-.6 2.8-2.4-1.8-5 .8-1 3-3-2.6-5-1.4z" fill="#5f8a48" stroke="#3d5a2c" stroke-width=".7"/><path d="M1 0h19" fill="none" stroke="#3d5a2c" stroke-width=".6" opacity=".75"/></g>
+    <g id="lhh-t"><path d="M-4.6 0q-13.6-7.7-28.3-2.4m28.9 2.4q-10.4-10.7-23.8-11.1m24.6 11.1q-10-16.3-23.6-22.4m25.1 22.4q-4.8-18.4-12-29.5m13.1 29.5q-1.7-19.2-4.2-31.8m5.5 31.8q1.8-17.9 4.7-29.6m-3.2 29.6q5.3-15.1 13.4-23.4m-12.1 23.4q7.7-11.4 18.9-14.5m-18.2 14.5q11.1-10.1 24.9-9.3" fill="none" stroke="#8f3a12" stroke-width="2.9"/><path d="M-4.3 0q-10.4-8.5-23.3-6.5m24.1 6.5q-8.5-11.9-20.4-15m21.3 15q-5.8-14-14.8-21m16.3 21q-2.4-15.6-6.4-25.6m7.4 25.6q-.2-19.5-.6-32.5m2 32.5q3.7-19.4 9.3-31.7m-7.9 31.7q6.7-14.6 16.6-21.6m-15.5 21.6q9.6-11.7 22.5-13.8m-21.8 13.8q11.6-7.6 25-3.7" fill="none" stroke="#8f3a12" stroke-width="2.9"/><path d="M-4.3 0q-13.4-10.2-28.9-7.7m30 7.7q-8.6-14.4-20.7-19.8m21.9 19.8q-6.2-18.4-15.3-28.9m16.6 28.9q-1.9-19.3-4.8-32m6.1 32q1.5-18.7 3.9-31m-2.5 31q6.1-18.5 14.9-29.1m-13.7 29.1q7.5-13 18.5-17.8m-17.7 17.8q10.5-11 24-11.6m-23.4 11.6q14-7.8 29-2.4" fill="none" stroke="#8f3a12" stroke-width="2.9"/><path d="M-4.6 0q-13.6-7.7-28.3-2.4m28.9 2.4q-10.4-10.7-23.8-11.1m24.6 11.1q-10-16.3-23.6-22.4m25.1 22.4q-4.8-18.4-12-29.5m13.1 29.5q-1.7-19.2-4.2-31.8m5.5 31.8q1.8-17.9 4.7-29.6m-3.2 29.6q5.3-15.1 13.4-23.4m-12.1 23.4q7.7-11.4 18.9-14.5m-18.2 14.5q11.1-10.1 24.9-9.3" fill="none" stroke="#e8902a" stroke-width="1.9"/><path d="M-4.3 0q-10.4-8.5-23.3-6.5m24.1 6.5q-8.5-11.9-20.4-15m21.3 15q-5.8-14-14.8-21m16.3 21q-2.4-15.6-6.4-25.6m7.4 25.6q-.2-19.5-.6-32.5m2 32.5q3.7-19.4 9.3-31.7m-7.9 31.7q6.7-14.6 16.6-21.6m-15.5 21.6q9.6-11.7 22.5-13.8m-21.8 13.8q11.6-7.6 25-3.7" fill="none" stroke="#f0a92e" stroke-width="1.9"/><path d="M-4.3 0q-13.4-10.2-28.9-7.7m30 7.7q-8.6-14.4-20.7-19.8m21.9 19.8q-6.2-18.4-15.3-28.9m16.6 28.9q-1.9-19.3-4.8-32m6.1 32q1.5-18.7 3.9-31m-2.5 31q6.1-18.5 14.9-29.1m-13.7 29.1q7.5-13 18.5-17.8m-17.7 17.8q10.5-11 24-11.6m-23.4 11.6q14-7.8 29-2.4" fill="none" stroke="#dd6a22" stroke-width="1.9"/></g>
+    <g id="lhh-1"><path d="M-20-3.7q12 5.9 22 3.7" fill="none" stroke="#7a1f10" stroke-width="2.6"/><path d="M2 0q9.1-4.9 18.1-7.7m-18.1 7.7q9.1-2.6 17.7-2.8m-17.7 2.8q8.5.4 16.1-1.2m-16.1 1.2q8.9 3.1 17.2 5.2m-17.2-5.2q8.4 4.3 16.7 6.6" fill="none" stroke="#7a1f10" stroke-width="3.4"/><path d="M-20-3.7q12 5.9 22 3.7" fill="none" stroke="#d2452a" stroke-width="1.4"/><path d="M2 0q9.1-4.9 18.1-7.7m-18.1 7.7q9.1-2.6 17.7-2.8m-17.7 2.8q8.5.4 16.1-1.2m-16.1 1.2q8.9 3.1 17.2 5.2m-17.2-5.2q8.4 4.3 16.7 6.6" fill="none" stroke="#d2452a" stroke-width="2.1"/><path d="M2 0q9.1-4.9 18.1-7.7" fill="none" stroke="#e5822e" stroke-width="2.1"/></g>
+    <g id="lhh-2"><path d="M-20 4.6q12-7.3 22-4.6" fill="none" stroke="#7a1f10" stroke-width="2.6"/><path d="M2 0q7.5-3.9 14.6-6.7m-14.6 6.7q10-2.2 19.4-2.2m-19.4 2.2q9.9-.3 18.9 0m-18.9 0q8.3 2.5 16.2 3.1m-16.2-3.1q8.8 5.3 17.2 9.1" fill="none" stroke="#7a1f10" stroke-width="3.4"/><path d="M-20 4.6q12-7.3 22-4.6" fill="none" stroke="#bf3520" stroke-width="1.4"/><path d="M2 0q7.5-3.9 14.6-6.7m-14.6 6.7q10-2.2 19.4-2.2m-19.4 2.2q9.9-.3 18.9 0m-18.9 0q8.3 2.5 16.2 3.1m-16.2-3.1q8.8 5.3 17.2 9.1" fill="none" stroke="#bf3520" stroke-width="2.1"/><path d="M2 0q7.5-3.9 14.6-6.7" fill="none" stroke="#d2452a" stroke-width="2.1"/></g>
+    <g id="lhh-3"><path d="M-20-2.6q12 4.2 22 2.6" fill="none" stroke="#7a1f10" stroke-width="2.6"/><path d="M2 0q7.9-4.9 16.2-6m-16.2 6q8.2-2.1 15.4-4.6m-15.4 4.6q8.9.5 17-.4m-17 .4q8.9 3.4 17.2 5.9m-17.2-5.9q8.5 5.3 17.6 5.5" fill="none" stroke="#7a1f10" stroke-width="3.4"/><path d="M-20-2.6q12 4.2 22 2.6" fill="none" stroke="#dd5a2a" stroke-width="1.4"/><path d="M2 0q7.9-4.9 16.2-6m-16.2 6q8.2-2.1 15.4-4.6m-15.4 4.6q8.9.5 17-.4m-17 .4q8.9 3.4 17.2 5.9m-17.2-5.9q8.5 5.3 17.6 5.5" fill="none" stroke="#dd5a2a" stroke-width="2.1"/><path d="M2 0q7.9-4.9 16.2-6" fill="none" stroke="#eba03a" stroke-width="2.1"/></g>
+    <g id="lhh-4"><path d="M-20-2.6q12 4.2 22 2.6" fill="none" stroke="#7a1f10" stroke-width="2.6"/><path d="M2 0q7.6-5.5 15.4-8.7m-15.4 8.7q8.8-3.3 17.2-2.6m-17.2 2.6q10.3.5 19.7-.6m-19.7.6q8.6 2.5 16.8 2m-16.8-2q7.8 4.2 15.3 7.1" fill="none" stroke="#7a1f10" stroke-width="3.4"/><path d="M-20-2.6q12 4.2 22 2.6" fill="none" stroke="#c93c24" stroke-width="1.4"/><path d="M2 0q7.6-5.5 15.4-8.7m-15.4 8.7q8.8-3.3 17.2-2.6m-17.2 2.6q10.3.5 19.7-.6m-19.7.6q8.6 2.5 16.8 2m-16.8-2q7.8 4.2 15.3 7.1" fill="none" stroke="#c93c24" stroke-width="2.1"/><path d="M2 0q7.6-5.5 15.4-8.7" fill="none" stroke="#e5822e" stroke-width="2.1"/></g></defs>
+  <g stroke-linecap="round" stroke-linejoin="round"><path d="M81 150c-15-16-33-26-41-46" fill="none" stroke="#5e7a3a" stroke-width="2.2"/>
+  <path d="M80 140c18-18 34-28 41-48" fill="none" stroke="#5e7a3a" stroke-width="2.2"/>
+  <use href="#lhh-a" transform="translate(80.6 224)rotate(-14)scale(1.18 1.18)"/>
+  <use href="#lhh-b" transform="translate(80.9 208.3)rotate(196)scale(1.20 -1.20)"/>
+  <use href="#lhh-b" transform="translate(80.9 182.2)rotate(-20)scale(1.08 1.08)"/>
+  <use href="#lhh-a" transform="translate(80.7 165)rotate(200)scale(1.02 -1.02)"/>
+  <use href="#lhh-b" transform="translate(53.6 124.2)rotate(186)scale(.56 -.56)"/>
+  <use href="#lhh-a" transform="translate(108.7 112.4)rotate(-6)scale(.56 .56)"/>
+  <use href="#lhh-a" transform="translate(79.6 115.6)rotate(-38)scale(.50 .50)"/>
+  <use href="#lhh-b" transform="translate(79.7 121.9)rotate(218)scale(.50 -.50)"/>
+  <path d="M80 238c3-58-2-118 0-164" fill="none" stroke="#5e7a3a" stroke-width="3.2"/>
+  <g transform="translate(39 102)rotate(-10)scale(.74)"><use href="#lhh-t" transform="translate(0 -13)rotate(0)scale(1.00 1.00)"/><use href="#lhh-rb" transform="translate(-9 2)rotate(205)scale(1.10 1.10)"/><use href="#lhh-rb" transform="translate(9 2)rotate(-25)scale(1.10 1.10)"/><use href="#lhh-ra" transform="translate(-8 -4)rotate(236)scale(1.00 1.00)"/><use href="#lhh-ra" transform="translate(8 -4)rotate(-56)scale(1.00 1.00)"/><path d="M-12-14c-5 8-2 20 7 23h10c9-3 12-15 7-23-7 3-17 3-24 0z" fill="#7f9e5c" stroke="#4f6b3a" stroke-width=".8"/><use href="#lhh-rb" transform="translate(-5 6)rotate(250)scale(.74 .74)"/><use href="#lhh-rb" transform="translate(5 6)rotate(-70)scale(.74 .74)"/><use href="#lhh-ra" transform="translate(0 7)rotate(-90)scale(.78 .78)"/></g>
+  <g transform="translate(122 90)rotate(10)scale(.74)"><use href="#lhh-t" transform="translate(0 -13)rotate(0)scale(1.00 1.00)"/><use href="#lhh-rb" transform="translate(-9 2)rotate(205)scale(1.10 1.10)"/><use href="#lhh-rb" transform="translate(9 2)rotate(-25)scale(1.10 1.10)"/><use href="#lhh-ra" transform="translate(-8 -4)rotate(236)scale(1.00 1.00)"/><use href="#lhh-ra" transform="translate(8 -4)rotate(-56)scale(1.00 1.00)"/><path d="M-12-14c-5 8-2 20 7 23h10c9-3 12-15 7-23-7 3-17 3-24 0z" fill="#7f9e5c" stroke="#4f6b3a" stroke-width=".8"/><use href="#lhh-rb" transform="translate(-5 6)rotate(250)scale(.74 .74)"/><use href="#lhh-rb" transform="translate(5 6)rotate(-70)scale(.74 .74)"/><use href="#lhh-ra" transform="translate(0 7)rotate(-90)scale(.78 .78)"/></g>
+  <g transform="translate(80 70)rotate(0)scale(1)"><use href="#lhh-t" transform="translate(0 -13)rotate(0)scale(1.00 1.00)"/><use href="#lhh-rb" transform="translate(-9 2)rotate(205)scale(1.10 1.10)"/><use href="#lhh-rb" transform="translate(9 2)rotate(-25)scale(1.10 1.10)"/><use href="#lhh-ra" transform="translate(-8 -4)rotate(236)scale(1.00 1.00)"/><use href="#lhh-ra" transform="translate(8 -4)rotate(-56)scale(1.00 1.00)"/><path d="M-12-14c-5 8-2 20 7 23h10c9-3 12-15 7-23-7 3-17 3-24 0z" fill="#7f9e5c" stroke="#4f6b3a" stroke-width=".8"/><use href="#lhh-rb" transform="translate(-5 6)rotate(250)scale(.74 .74)"/><use href="#lhh-rb" transform="translate(5 6)rotate(-70)scale(.74 .74)"/><use href="#lhh-ra" transform="translate(0 7)rotate(-90)scale(.78 .78)"/></g></g>
+  <ellipse cx="240" cy="220" rx="68" ry="7" fill="#000" opacity=".07"/>
+  <g stroke-linecap="round" stroke-linejoin="round"><g transform="translate(240 92)rotate(-26)scale(1.35)"><path d="M-44 6c10-6 24-2 40-8l1 5c-15 6-31 1-40 6z" fill="#c93c24" stroke="#7a1f10" stroke-width=".9"/><g transform="translate(-4 0)rotate(-34)"><path d="M0-2c10.8-2.4 27-1.4 36-2.1-10.8 6.5-25.2 7.5-36 6.5z" fill="#c93c24" stroke="#7a1f10" stroke-width=".85"/></g><g transform="translate(-4 0)rotate(30)"><path d="M0-2c11.1-2.4 27.8-1.4 37 5.6-11.1-1.2-25.9-.2-37-1.2z" fill="#c93c24" stroke="#7a1f10" stroke-width=".85"/></g><g transform="translate(-4 0)rotate(-16)"><path d="M0-2c12.6-2.4 31.5-1.4 42 .1-12.6 4.3-29.4 5.3-42 4.3z" fill="#dd5a2a" stroke="#7a1f10" stroke-width=".85"/></g><g transform="translate(-4 0)rotate(14)"><path d="M0-2c12.3-2.4 30.8-1.4 41 3.7-12.3.7-28.7 1.7-41 .7z" fill="#dd5a2a" stroke="#7a1f10" stroke-width=".85"/></g><g transform="translate(-4 0)rotate(0)"><path d="M0-2c12-2.4 30-1.4 40 2-12 2.4-28 3.4-40 2.4z" fill="#e8903a" stroke="#7a1f10" stroke-width=".85"/></g></g>
+  <use href="#lhh-2" transform="translate(232.1 157.6)rotate(27)scale(1.00 1.00)"/>
+  <use href="#lhh-4" transform="translate(243.1 150.7)rotate(133)scale(1.00 -1.00)"/>
+  <use href="#lhh-1" transform="translate(252.1 153.4)rotate(208)scale(1.00 1.00)"/>
+  <use href="#lhh-4" transform="translate(270.1 164.3)rotate(11)scale(1.00 1.00)"/>
+  <use href="#lhh-2" transform="translate(253.7 168.9)rotate(4)scale(1.00 1.00)"/>
+  <use href="#lhh-1" transform="translate(225.8 163.4)rotate(125)scale(1.00 -1.00)"/>
+  <use href="#lhh-3" transform="translate(211.2 162.3)rotate(228)scale(1.00 -1.00)"/>
+  <use href="#lhh-2" transform="translate(237.7 167.9)rotate(-29)scale(1.00 -1.00)"/>
+  <use href="#lhh-4" transform="translate(230.4 176.3)rotate(124)scale(1.00 -1.00)"/>
+  <use href="#lhh-2" transform="translate(268.8 180.5)rotate(175)scale(1.00 1.00)"/>
+  <use href="#lhh-1" transform="translate(217.1 179.7)rotate(-48)scale(1.00 1.00)"/>
+  <use href="#lhh-3" transform="translate(283.2 181.4)rotate(-48)scale(1.00 -1.00)"/>
+  <use href="#lhh-3" transform="translate(243.8 175.4)rotate(19)scale(1.00 -1.00)"/>
+  <use href="#lhh-1" transform="translate(252.5 175.2)rotate(23)scale(1.00 -1.00)"/>
+  <use href="#lhh-4" transform="translate(198.5 179.4)rotate(-11)scale(1.00 -1.00)"/>
+  <use href="#lhh-2" transform="translate(247.5 193.3)rotate(19)scale(1.00 -1.00)"/>
+  <use href="#lhh-3" transform="translate(290.7 189)rotate(-2)scale(1.00 -1.00)"/>
+  <use href="#lhh-3" transform="translate(221.7 191)rotate(48)scale(1.00 -1.00)"/>
+  <use href="#lhh-4" transform="translate(258.9 193.5)rotate(201)scale(1.00 -1.00)"/>
+  <use href="#lhh-3" transform="translate(236.6 189.6)rotate(217)scale(1.00 -1.00)"/>
+  <use href="#lhh-2" transform="translate(203.7 193.5)rotate(170)scale(1.00 -1.00)"/>
+  <use href="#lhh-3" transform="translate(187.9 194)rotate(166)scale(1.00 1.00)"/>
+  <use href="#lhh-3" transform="translate(274.8 192.6)rotate(-47)scale(1.00 -1.00)"/>
+  <use href="#lhh-1" transform="translate(204.1 205.1)rotate(57)scale(1.00 1.00)"/>
+  <use href="#lhh-2" transform="translate(236.1 208.1)rotate(137)scale(1.00 -1.00)"/>
+  <use href="#lhh-3" transform="translate(186.3 206.5)rotate(8)scale(1.00 1.00)"/>
+  <use href="#lhh-3" transform="translate(291 208.9)rotate(-56)scale(1.00 1.00)"/>
+  <use href="#lhh-2" transform="translate(219.6 205)rotate(56)scale(1.00 -1.00)"/>
+  <use href="#lhh-3" transform="translate(261.5 205.9)rotate(146)scale(1.00 -1.00)"/>
+  <use href="#lhh-2" transform="translate(244.1 209.5)rotate(238)scale(1.00 1.00)"/>
+  <use href="#lhh-4" transform="translate(275.9 209.7)rotate(-13)scale(1.00 1.00)"/></g>
   <g font-family="Noto Sans TC, sans-serif" font-size="13" fill="#8a8378" text-anchor="middle">
     <text x="80" y="252">植株</text><text x="240" y="252">藥材（管狀花）</text>
   </g>
