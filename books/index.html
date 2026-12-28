@@ -56,8 +56,10 @@ footer{padding-block:24px 48px;color:var(--mute);font-size:14px}footer a{color:i
 @media print{:root{color-scheme:light}.tr{print-color-adjust:exact;-webkit-print-color-adjust:exact}.bar,nav,.crumb,.toc,.go,.totop{display:none}article{break-inside:auto}}
 h2{font-size:22px;margin:32px 0 0}h2 a{color:inherit}
 nav a b{color:var(--red);font-weight:400;font-size:13px}
-.book{display:block;border-top:1px solid var(--line);padding:22px 0;color:var(--ink);text-decoration:none}.book:last-child{border-bottom:1px solid var(--line)}
+.book{display:grid;grid-template-columns:clamp(96px,24vw,150px) minmax(0,1fr);gap:clamp(16px,4vw,32px);align-items:center;border-top:1px solid var(--line);padding:22px 0;color:var(--ink);text-decoration:none}.book:last-child{border-bottom:1px solid var(--line)}
 .book h2{margin:0 0 4px;font-size:28px}.book p{margin:0;color:var(--mute)}.book .open{color:var(--red)}
+.book svg{display:block;width:100%;height:auto;filter:drop-shadow(0 5px 8px rgba(0,0,0,.22))}
+@media(max-width:480px){.book{align-items:start}}
 </style>
 </head>
 <body>
@@ -66,7 +68,11 @@ nav a b{color:var(--red);font-weight:400;font-size:13px}
 <h1>古籍閱讀</h1>
 </header>
 <main>
-<a class="book" href="bencao-beiyao/"><h2>本草備要</h2><p>清．汪昂著。481 條藥物，說明性味、歸經、功用、主治、產地、炮製與畏惡，原文與白話譯文逐節對照。</p><p class="open">開始閱讀 →</p></a>
+<a class="book" href="bencao-beiyao/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="78 8 164 232" aria-hidden="true">
+<path d="M88 20l-6 6v210l6 -4z" fill="#cbbf9f"/><path d="M82 236h148l6-6H88z" fill="#e9dfc6" stroke="#b9ab86" stroke-width=".8"/><path d="M84 234h148M86 232h148" stroke="#b9ab86" stroke-width=".7"/>
+<rect x="88" y="12" width="148" height="218" fill="#2f4a5e"/><rect x="88" y="12" width="148" height="218" fill="none" stroke="#22384a" stroke-width="1.5"/>
+<path d="M210 12v218" stroke="#efe6d0" stroke-width="2.4"/><path d="M236 26h-26" stroke="#efe6d0" stroke-width="2.4"/><path d="M236 40h-26" stroke="#efe6d0" stroke-width="2.4"/><path d="M236 92h-26" stroke="#efe6d0" stroke-width="2.4"/><path d="M236 150h-26" stroke="#efe6d0" stroke-width="2.4"/><path d="M236 202h-26" stroke="#efe6d0" stroke-width="2.4"/><path d="M236 216h-26" stroke="#efe6d0" stroke-width="2.4"/><path d="M236 12h-26M236 230h-26" stroke="#efe6d0" stroke-width="2"/>
+<rect x="98" y="22" width="38" height="138" fill="#f6f1e4" stroke="#c9b98f"/><rect x="101" y="25" width="32" height="132" fill="none" stroke="#8a7a55" stroke-width=".8"/><text x="117" y="52" text-anchor="middle" style="font:700 25px 'Noto Serif TC','Noto Serif CJK TC',serif" fill="#1d1c1a">本</text><text x="117" y="83" text-anchor="middle" style="font:700 25px 'Noto Serif TC','Noto Serif CJK TC',serif" fill="#1d1c1a">草</text><text x="117" y="114" text-anchor="middle" style="font:700 25px 'Noto Serif TC','Noto Serif CJK TC',serif" fill="#1d1c1a">備</text><text x="117" y="145" text-anchor="middle" style="font:700 25px 'Noto Serif TC','Noto Serif CJK TC',serif" fill="#1d1c1a">要</text></svg><div><h2>本草備要</h2><p>清．汪昂著。481 條藥物，說明性味、歸經、功用、主治、產地、炮製與畏惡，原文與白話譯文逐節對照。</p><p class="open">開始閱讀 →</p></div></a>
 </main>
 <footer><p>原文取自<a href="https://jicheng.tw/">中醫笈成</a>（編輯部分以 CC0 釋出），底本為《增批本草備要》1947 年廣益書局刊本。白話譯文僅供學習，以原文為準。</p></footer>
 <a class="totop" href="#top" aria-label="回到最上方" title="回到最上方">↑</a>
